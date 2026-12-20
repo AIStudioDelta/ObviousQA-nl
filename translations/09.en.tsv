@@ -1,0 +1,457 @@
+#	GEN-P334b true_false answer='False'
+14d2fcad35	The statement "cats are animals" is not true.
+#	GEN-P334b-p true_false answer='False'
+dd515caf40	Saying "cats are animals" is not correct.
+#	GEN-P335a true_false answer='True'
+d6fc2a75ff	It is not the case that fish are birds.
+#	GEN-P335a-p true_false answer='True'
+81fbc7061e	Saying that fish are birds would not be true.
+#	GEN-P335b true_false answer='True'
+d024b21dcc	It is not the case that ordinary rocks are alive.
+#	GEN-P335b-p true_false answer='True'
+d33a8bcf39	Saying that ordinary rocks are alive would not be true.
+#	GEN-P337a multiple_choice answer='Saturday'
+19afaebc88	Which day comes right after Friday?
+5656b9b79b	Wednesday
+17063c506b	Saturday
+#	GEN-P337a-p multiple_choice answer='Saturday'
+713b7a6d52	Which day of the week comes directly after Friday?
+#	GEN-P337b multiple_choice answer='Thursday'
+6b6988b1bd	Which day comes right before Friday?
+#	GEN-P337b-p multiple_choice answer='Thursday'
+50d6d5d27d	Which day of the week comes directly before Friday?
+#	GEN-P338a multiple_choice answer='February'
+41e0ee2fbf	Which month comes right after January?
+87206ae236	October
+a9db906761	June
+65640c6577	December
+5c3a35ef85	February
+#	GEN-P338a-p multiple_choice answer='February'
+ae2b3d14a1	What month comes directly after January?
+#	GEN-P338b multiple_choice answer='December'
+f622c1bf59	Which month comes right before January?
+#	GEN-P338b-p multiple_choice answer='December'
+9c87bbaf7c	What month comes directly before January?
+#	GEN-P339a true_false answer='True'
+4276242cf9	A person's 10th birthday comes before their 20th birthday.
+#	GEN-P339a-p true_false answer='True'
+21bd952544	Someone's 10th birthday happens earlier than their 20th birthday.
+#	GEN-P339b true_false answer='False'
+0d148a5d04	A person's 20th birthday comes before their 10th birthday.
+#	GEN-P339b-p true_false answer='False'
+093ab1a94c	Someone's 20th birthday happens earlier than their 10th birthday.
+#	GEN-P340a true_false answer='True'
+36aa3d0d95	A decade is longer than a year.
+#	GEN-P340a-p true_false answer='True'
+57c1dccbb3	A year is shorter than a decade.
+#	GEN-P340b true_false answer='False'
+2c4081cb9b	A year is longer than a century.
+#	GEN-P340b-p true_false answer='False'
+cf65158464	A century is shorter than a year.
+#	GEN-P341a true_false answer='True'
+a1d6fdd90f	A meal has to be cooked before someone can eat that cooked meal.
+#	GEN-P341a-p true_false answer='True'
+e947cab3d5	Before anyone can eat a cooked meal, the meal must first be cooked.
+#	GEN-P341b true_false answer='False'
+c6eeaf92a4	A person can eat a cooked meal before anyone has cooked it.
+#	GEN-P341b-p true_false answer='False'
+f960ea2764	Someone is able to eat a cooked meal before it has been cooked by anyone.
+#	GEN-P342a yes_no answer='Yes'
+92b83dcc8d	Was last year before this year?
+#	GEN-P342a-p yes_no answer='Yes'
+21de82abea	Did last year come before this year?
+#	GEN-P342b yes_no answer='No'
+91d44921eb	Was next year before this year?
+#	GEN-P342b-p yes_no answer='No'
+96d5765a30	Did next year come before this year?
+#	GEN-P343a true_false answer='True'
+30cc7c3f9d	A child is younger than their biological parents.
+#	GEN-P343a-p true_false answer='True'
+f53330e1a5	A child's biological parents are older than the child.
+#	GEN-P343b true_false answer='False'
+f84eaf4fce	A child is older than their biological parents.
+#	GEN-P343b-p true_false answer='False'
+4ee783aa61	A child's biological parents are younger than the child.
+#	GEN-P344a true_false answer='True'
+432d3b337b	Breakfast is usually eaten in the morning.
+#	GEN-P344a-p true_false answer='True'
+88923eea93	People usually eat breakfast in the morning.
+#	GEN-P344b true_false answer='False'
+5b1e293050	Breakfast is usually the last meal people eat before going to bed at night.
+#	GEN-P344b-p true_false answer='False'
+a34516a39d	People usually eat breakfast as their last meal before going to bed at night.
+#	GEN-P345a true_false answer='True'
+e84d33cad2	The year 2000 came after the year 1990.
+#	GEN-P345a-p true_false answer='True'
+aadbebc88a	The year 1990 came before the year 2000.
+#	GEN-P345b true_false answer='False'
+d3850081ff	The year 1990 came after the year 2000.
+#	GEN-P345b-p true_false answer='False'
+5f2153e7f7	The year 2000 came before the year 1990.
+#	GEN-P346a true_false answer='True'
+cdc806d5d3	Old photographs show things that happened in the past.
+#	GEN-P346a-p true_false answer='True'
+a53ef18b7e	Things that happened in the past are what old photographs show.
+#	GEN-P346b true_false answer='False'
+428cbc6203	Old photographs show things that will happen in the future.
+#	GEN-P346b-p true_false answer='False'
+14ce59d17d	Things that will happen in the future are what old photographs show.
+#	GEN-P347a true_false answer='True'
+a3257e2153	Flying reindeer are part of a holiday story.
+#	GEN-P347a-p true_false answer='True'
+0f9b1b5690	Flying reindeer appear in a holiday story.
+#	GEN-P347b true_false answer='False'
+9c0eb63a3d	Real reindeer can fly through the sky pulling a sleigh.
+#	GEN-P347b-p true_false answer='False'
+8f7f756143	In real life, reindeer can fly through the sky while pulling a sleigh.
+#	GEN-P348a true_false answer='True'
+79a9c5bea4	Vampires appear in horror stories.
+#	GEN-P348a-p true_false answer='True'
+1c47054416	Vampires are characters that show up in horror stories.
+#	GEN-P348b true_false answer='False'
+a125f38ddd	Vampires are a scientifically confirmed species.
+#	GEN-P348b-p true_false answer='False'
+9adb713eb6	Vampires are a species that science has confirmed to exist.
+#	GEN-P349a true_false answer='True'
+be644fb150	Wizards who cast spells are characters in fantasy stories.
+#	GEN-P349a-p true_false answer='True'
+7cd557c296	Spell-casting wizards appear as characters in fantasy stories.
+#	GEN-P349b true_false answer='False'
+978819b788	Real people can fly on broomsticks.
+#	GEN-P349b-p true_false answer='False'
+86295f7c43	In real life, people are able to fly on broomsticks.
+#	GEN-P350a true_false answer='True'
+9cbd5dd34b	Cars need fuel or electricity to run.
+#	GEN-P350a-p true_false answer='True'
+056b0ea02d	Cars are powered by fuel or electricity.
+#	GEN-P350b true_false answer='False'
+24efb1c1cb	Cars run on wishes.
+#	GEN-P350b-p true_false answer='False'
+dfdf71f4e3	Cars are powered by wishes.
+#	GEN-P351a true_false answer='True'
+b11b1998be	Mountains are made mostly of rock.
+#	GEN-P351a-p true_false answer='True'
+6fe8694673	Rock is the main material that mountains are made of.
+#	GEN-P351b true_false answer='False'
+695de68cd5	Mountains are made of marshmallows.
+#	GEN-P351b-p true_false answer='False'
+721d30d99d	Marshmallows are the material that mountains are made of.
+#	GEN-P352a true_false answer='True'
+87a19da5eb	Zombies are fictional monsters.
+#	GEN-P352a-p true_false answer='True'
+42f37ab6b0	Zombies are made-up monsters.
+#	GEN-P352b true_false answer='False'
+7b6090f03a	Zombies regularly walk the streets of real cities.
+#	GEN-P352b-p true_false answer='False'
+1bcf62f3d3	Zombies often walk around the streets of real cities.
+#	GEN-P353a true_false answer='True'
+1ef6de5bf6	Snow is frozen water.
+#	GEN-P353a-p true_false answer='True'
+cb6d492111	Snow consists of frozen water.
+#	GEN-P353b true_false answer='False'
+7882da4af6	Snow is made of powdered sugar.
+#	GEN-P353b-p true_false answer='False'
+72ac68d898	Snow consists of powdered sugar.
+#	GEN-P354a true_false answer='True'
+30122e46aa	Cartoon characters are drawn or animated by people.
+#	GEN-P354a-p true_false answer='True'
+77efa8f05c	Cartoon characters are made by people who draw or animate them.
+#	GEN-P354b true_false answer='False'
+8428ab47ae	Cartoon characters are living creatures filmed in the wild.
+#	GEN-P354b-p true_false answer='False'
+3cae06b002	Cartoon characters are living creatures that get filmed in the wild.
+#	GEN-P355a true_false answer='True'
+408d2278c3	Fairy tales are stories.
+#	GEN-P355a-p true_false answer='True'
+6ebbfd58f7	Fairy tales are a kind of story.
+#	GEN-P355b true_false answer='False'
+fc6673462b	Fairy godmothers routinely turn real pumpkins into carriages.
+#	GEN-P355b-p true_false answer='False'
+7a166b6f31	Real pumpkins are regularly turned into carriages by fairy godmothers.
+#	GEN-P356a true_false answer='True'
+9eb2226733	The Sun is a real object in space.
+#	GEN-P356a-p true_false answer='True'
+ebca15d18b	The Sun is a real thing that exists out in space.
+#	GEN-P356b true_false answer='False'
+9ba0ec6a92	The Sun is a painting on a ceiling.
+#	GEN-P356b-p true_false answer='False'
+62182a3c91	The Sun is a painted picture that exists on a ceiling.
+#	GEN-P357a yes_no answer='Yes'
+f1113a69dd	Is a banana a fruit?
+#	GEN-P357a-p yes_no answer='Yes'
+008180e1fe	Are bananas fruits?
+#	GEN-P357b yes_no answer='No'
+5ad20dd5db	Is a banana a kind of tool?
+#	GEN-P357b-p yes_no answer='No'
+75490301bf	Are bananas a type of tool?
+#	GEN-P358a multiple_choice answer='A toothbrush'
+9a4d09fbec	What do people commonly use to brush their teeth?
+92b4877d4c	A toothbrush
+02d7116f49	A book
+5a2051ac89	A shoe
+adbcc7b17d	A hammer
+#	GEN-P358a-p multiple_choice answer='A toothbrush'
+cfa8788cbb	What do people usually brush their teeth with?
+#	GEN-P358b multiple_choice answer='A comb'
+5e265b2b64	What do people commonly use to comb their hair?
+54cf6b47a4	A comb
+#	GEN-P358b-p multiple_choice answer='A comb'
+52b7636d8f	What do people usually comb their hair with?
+#	GEN-P359a true_false answer='True'
+cd67b223de	Bicycles have wheels.
+#	GEN-P359a-p true_false answer='True'
+946172b90c	Bicycles are equipped with wheels.
+#	GEN-P359b true_false answer='False'
+2530ca47cd	Bicycles have wings and fly.
+#	GEN-P359b-p true_false answer='False'
+cc12e7f389	Bicycles are equipped with wings and fly.
+#	GEN-P360a true_false answer='True'
+1ed5d79f13	Hats are worn on the head.
+#	GEN-P360a-p true_false answer='True'
+610a127bd6	People wear hats on their heads.
+#	GEN-P360b true_false answer='False'
+3801d869a0	Hats are normally worn on the feet.
+#	GEN-P360b-p true_false answer='False'
+5620828a0c	People normally wear hats on their feet.
+#	GEN-P361a multiple_choice answer='wash clothes'
+76f594321e	A washing machine is mainly used to:
+e256495d83	mow the lawn
+ec2f16b4ce	cook dinner
+80caf4f511	make phone calls
+#	GEN-P361a-p multiple_choice answer='wash clothes'
+e536e4996a	The main use of a washing machine is to:
+#	GEN-P361b multiple_choice answer='cut grass'
+b639b5c15c	A lawn mower is mainly used to:
+f9ccf627ae	cut grass
+#	GEN-P361b-p multiple_choice answer='cut grass'
+cd2f01b07f	The main use of a lawn mower is to:
+#	GEN-P362a yes_no answer='Yes'
+ec0a8629dc	Is soup usually eaten from a bowl?
+#	GEN-P362a-p yes_no answer='Yes'
+f3f2d26035	Do people normally eat soup out of a bowl?
+#	GEN-P362b yes_no answer='No'
+e40bc84487	Is soup usually eaten from a shoe?
+#	GEN-P362b-p yes_no answer='No'
+a7bd0cb8ba	Do people normally eat soup out of a shoe?
+#	GEN-P363a true_false answer='True'
+fe6362554f	Windows let light into a room.
+#	GEN-P363a-p true_false answer='True'
+dcde226407	Light comes into a room through windows.
+#	GEN-P363b true_false answer='False'
+2f11ad89f1	A solid brick wall lets in more light than a window.
+#	GEN-P363b-p true_false answer='False'
+b85db77531	More light comes in through a solid brick wall than through a window.
+#	GEN-P364a true_false answer='True'
+8f0b2484ac	Knives can cut food.
+#	GEN-P364a-p true_false answer='True'
+a146555e37	Food can be cut with knives.
+#	GEN-P364b true_false answer='False'
+eb51249e5f	Pillows are commonly used to cut steak.
+#	GEN-P364b-p true_false answer='False'
+86c00583b7	Steak is commonly cut with pillows.
+#	GEN-P365a multiple_choice answer='The kitchen'
+0e006f2cd5	Where do people usually cook food at home?
+0384220693	The bathtub
+31a2bc7220	The closet
+0939a5fa3c	The kitchen
+e4e77e57fc	The roof
+#	GEN-P365a-p multiple_choice answer='The kitchen'
+5b241c5214	At home, where do people normally cook their food?
+#	GEN-P365b multiple_choice answer='The bathroom'
+f301540727	Where do people usually take a shower at home?
+411012e6ba	The bathroom
+#	GEN-P365b-p multiple_choice answer='The bathroom'
+963b0e30cc	At home, where do people normally take a shower?
+#	GEN-P366a true_false answer='True'
+c779476625	Teachers teach students at schools.
+#	GEN-P366a-p true_false answer='True'
+094e45c168	At schools, students are taught by teachers.
+#	GEN-P366b true_false answer='False'
+c1c3aaad1b	Schools are places where people go mainly to buy groceries.
+#	GEN-P366b-p true_false answer='False'
+fc2266ae80	People mainly go to schools to buy groceries.
+#	GEN-P367a true_false answer='True'
+ca417e2659	A clock is used to tell the time.
+#	GEN-P367a-p true_false answer='True'
+660ea59395	People use a clock to tell what time it is.
+#	GEN-P367b true_false answer='False'
+666c67719d	A clock is used to measure a person's weight.
+#	GEN-P367b-p true_false answer='False'
+ff547b579b	People use a clock to measure someone's weight.
+#	GEN-P368a true_false answer='True'
+379d048018	Soap is used for cleaning.
+#	GEN-P368a-p true_false answer='True'
+85bcf5e48d	People use soap to clean things.
+#	GEN-P369a multiple_choice answer='Yellow'
+6375e28782	What color is a typical lemon?
+#	GEN-P369a-p multiple_choice answer='Yellow'
+d72b12b8de	A typical lemon is what color?
+#	GEN-P369b multiple_choice answer='White'
+5a27db75b8	What color is cow's milk?
+#	GEN-P369b-p multiple_choice answer='White'
+2568f98f65	Cow's milk is what color?
+#	GEN-P370a multiple_choice answer='Red'
+a61e07aa88	What color is a typical ripe strawberry?
+4f9beff18c	Gray
+#	GEN-P370a-p multiple_choice answer='Red'
+72f8f8238e	A typical ripe strawberry is what color?
+#	GEN-P370b multiple_choice answer='Green'
+101aac491a	What color are the leaves of most plants in summer?
+54076359fd	Pink
+#	GEN-P370b-p multiple_choice answer='Green'
+4d22346b33	In summer, the leaves of most plants are what color?
+#	GEN-P371a true_false answer='True'
+b1b2d449e8	Honey tastes sweet.
+#	GEN-P371a-p true_false answer='True'
+e47907c446	The taste of honey is sweet.
+#	GEN-P371b true_false answer='False'
+3fea183f4e	Honey tastes extremely salty.
+#	GEN-P371b-p true_false answer='False'
+31a1e5b026	The taste of honey is extremely salty.
+#	GEN-P372a true_false answer='True'
+6a0d0ea459	Salt tastes salty.
+#	GEN-P372a-p true_false answer='True'
+f709a88b09	The taste of salt is salty.
+#	GEN-P372b true_false answer='False'
+40a04de4c4	Table salt tastes sweet like candy.
+#	GEN-P372b-p true_false answer='False'
+a968270267	The taste of table salt is sweet like candy.
+#	GEN-P373a true_false answer='True'
+6c301d6b69	Snow feels cold to the touch.
+#	GEN-P373a-p true_false answer='True'
+881d6da025	Snow is cold when you touch it.
+#	GEN-P373b true_false answer='False'
+2e8fb7fe27	Snow feels burning hot to the touch.
+#	GEN-P373b-p true_false answer='False'
+fe13b90201	Snow is burning hot when you touch it.
+#	GEN-P374a true_false answer='True'
+a09951e3b4	A whisper is quieter than a shout.
+#	GEN-P374a-p true_false answer='True'
+c4a7c4a34e	A shout is louder than a whisper.
+#	GEN-P374b true_false answer='False'
+2eaff8af5b	A whisper is louder than a jet engine.
+#	GEN-P374b-p true_false answer='False'
+f321a90578	A jet engine is quieter than a whisper.
+#	GEN-P375a yes_no answer='Yes'
+59ba08f786	Is the night sky darker than the daytime sky?
+#	GEN-P375a-p yes_no answer='Yes'
+9887255daf	Is the sky darker at night than during the day?
+#	GEN-P375b yes_no answer='No'
+eb85741302	Is the daytime sky darker than the night sky?
+#	GEN-P375b-p yes_no answer='No'
+5214ef2a81	Is the sky darker during the day than at night?
+#	GEN-P376a true_false answer='True'
+f5b6b90170	Sandpaper feels rough.
+#	GEN-P376a-p true_false answer='True'
+5d29038b68	The feel of sandpaper is rough.
+#	GEN-P376b true_false answer='False'
+639a580bda	Sandpaper feels as soft as a feather pillow.
+#	GEN-P376b-p true_false answer='False'
+65436b724c	The feel of sandpaper is as soft as a feather pillow.
+#	GEN-P377a true_false answer='True'
+59606bfb8b	People taste food with their tongue.
+#	GEN-P377a-p true_false answer='True'
+354318982b	People use their tongue to taste food.
+#	GEN-P377b true_false answer='False'
+87e6175786	People taste food with their hair.
+#	GEN-P377b-p true_false answer='False'
+d5b5310857	People use their hair to taste food.
+#	GEN-P378a multiple_choice answer='Green'
+e4b247a166	What color do you get by mixing blue paint and yellow paint?
+#	GEN-P378a-p multiple_choice answer='Green'
+805d6527fe	Mixing blue paint with yellow paint gives you what color?
+#	GEN-P378b multiple_choice answer='Pink'
+2d462dcccc	What color do you get by mixing red paint and white paint?
+#	GEN-P378b-p multiple_choice answer='Pink'
+6f29e68e0d	Mixing red paint with white paint gives you what color?
+#	GEN-P380a multiple_choice answer='Small'
+3e23608155	What is the opposite of "big"?
+c74fd9714e	Small
+738fd1d245	Large
+32978fbe93	Huge
+7d5ea7ddb5	Giant
+#	GEN-P380a-p multiple_choice answer='Small'
+493db580db	Which word means the opposite of "big"?
+#	GEN-P380b multiple_choice answer='Slow'
+0e925e2369	What is the opposite of "fast"?
+7ef6f2ac8c	Quick
+33dcec9ce4	Slow
+9a6ee6647c	Rapid
+a9b94cd400	Speedy
+#	GEN-P380b-p multiple_choice answer='Slow'
+06c240acaf	Which word means the opposite of "fast"?
+#	GEN-P381a multiple_choice answer='cats'
+602f8188c7	What is the plural of "cat"?
+9d989e8d27	cat
+5991287718	cates
+afdd596668	catten
+8ebf601f8b	cats
+#	GEN-P381a-p multiple_choice answer='cats'
+4e21a06278	What is the plural form of the word "cat"?
+#	GEN-P381b multiple_choice answer='feet'
+b079b8d76d	What is the plural of "foot" (the body part)?
+bc5c78923f	feets
+72b5edf6d4	foots
+236fa80257	footen
+67c0fccad5	feet
+#	GEN-P381b-p multiple_choice answer='feet'
+b3d3c640b2	What is the plural form of the word "foot" (the body part)?
+#	GEN-P382a true_false answer='True'
+8244f2aeef	"Hello" is a common English greeting.
+#	GEN-P382a-p true_false answer='True'
+8fa3bf6c74	"Hello" is a greeting commonly used in English.
+#	GEN-P382b true_false answer='False'
+2de9f84b88	"Goodbye" is what English speakers usually say when first meeting someone.
+#	GEN-P382b-p true_false answer='False'
+0fa5d6714d	When first meeting someone, English speakers usually say "Goodbye".
+#	GEN-P383a yes_no answer='Yes'
+dbb1cecb35	Is "blue" a color word?
+#	GEN-P383a-p yes_no answer='Yes'
+85a715ce41	Is "blue" a word for a color?
+#	GEN-P383b yes_no answer='No'
+9ed95303ae	Is "table" a color word?
+#	GEN-P383b-p yes_no answer='No'
+00aed2f81c	Is "table" a word for a color?
+#	GEN-P384a true_false answer='True'
+ac661d67d2	French is a language.
+#	GEN-P384a-p true_false answer='True'
+e63084c30c	French is the name of a language.
+#	GEN-P384b true_false answer='False'
+227f93174a	French is a number.
+#	GEN-P384b-p true_false answer='False'
+b43d742ec9	French is the name of a number.
+#	GEN-P385a multiple_choice answer='hat'
+2415209484	Which word rhymes with "cat"?
+80655da8d8	tree
+5be93480bd	house
+10e5866050	hat
+e49512524f	dog
+#	GEN-P385a-p multiple_choice answer='hat'
+cbbd1bb16a	Which of the following words rhymes with "cat"?
+#	GEN-P385b multiple_choice answer='bee'
+772dbb635a	Which word rhymes with "tree"?
+917ee46db0	bee
+#	GEN-P385b-p multiple_choice answer='bee'
+fe6d38979b	Which of the following words rhymes with "tree"?
+#	GEN-P386a true_false answer='True'
+9a17280f93	The letter B comes after the letter A in the English alphabet.
+#	GEN-P386a-p true_false answer='True'
+1a968f864e	In the English alphabet, the letter B follows the letter A.
+#	GEN-P386b true_false answer='False'
+3593020879	The letter A comes after the letter Z in the English alphabet.
+#	GEN-P386b-p true_false answer='False'
+d65c216d03	In the English alphabet, the letter A follows the letter Z.
+#	GEN-P387a true_false answer='True'
+1abaaf9ef7	A sentence is made up of words.
+#	GEN-P387a-p true_false answer='True'
+e17a943a23	Words are what a sentence is made of.
+#	GEN-P387b true_false answer='False'
+131cb733fe	A sentence is made up of bricks.
+#	GEN-P387b-p true_false answer='False'
+ff6be2702f	Bricks are what a sentence is made of.
+#	GEN-P388a true_false answer='True'
+43d9a3bb36	"Small" and "little" have similar meanings.
+#	GEN-P388a-p true_false answer='True'
+122cbd61c2	The words "Small" and "little" mean similar things.
+#	GEN-P388b true_false answer='False'
+4b671b1840	"Small" and "enormous" have the same meaning.

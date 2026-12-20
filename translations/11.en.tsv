@@ -1,0 +1,421 @@
+#	MEM-P443b true_false answer='True'
+d9ffa672db	A book is not a liquid.
+#	MEM-P443b-p true_false answer='True'
+3c314bba2f	Books are not liquids.
+#	MEM-P444a true_false answer='True'
+79fe036464	Water is a liquid at room temperature.
+#	MEM-P444a-p true_false answer='True'
+20955bf09a	At room temperature, water is a liquid.
+#	MEM-P444b true_false answer='False'
+f98b2aa342	Water is not a liquid at room temperature.
+#	MEM-P444b-p true_false answer='False'
+4965fc2e57	At room temperature, water is not a liquid.
+#	MEM-P445a true_false answer='True'
+b17cd933e0	A screwdriver is a tool.
+#	MEM-P445a-p true_false answer='True'
+ef25e58c28	Screwdrivers are tools.
+#	MEM-P445b true_false answer='False'
+08a6b1eb70	A screwdriver is not a tool.
+#	MEM-P445b-p true_false answer='False'
+702f9b59f8	Screwdrivers are not tools.
+#	MEM-P446a true_false answer='True'
+6ee5bbb9a3	Gold is a metal.
+#	MEM-P446a-p true_false answer='True'
+a6c1408213	Gold is a kind of metal.
+#	MEM-P446b true_false answer='False'
+15bd14812e	Gold is not a metal.
+#	MEM-P446b-p true_false answer='False'
+37ac4edfc7	Gold is not a kind of metal.
+#	MEM-P447a true_false answer='True'
+cfe7b0d83a	A triangle is a shape.
+#	MEM-P447a-p true_false answer='True'
+dad722d52a	Triangles are shapes.
+#	MEM-P447b true_false answer='False'
+f9e20120ed	A triangle is not a shape.
+#	MEM-P447b-p true_false answer='False'
+2d56ed6a1c	Triangles are not shapes.
+#	MEM-P448a true_false answer='True'
+17d07794d7	A shirt is a piece of clothing.
+#	MEM-P448a-p true_false answer='True'
+5eff0a2a91	Shirts are a type of clothing.
+#	MEM-P448b true_false answer='False'
+53ad94a8e8	A shirt is not a piece of clothing.
+#	MEM-P448b-p true_false answer='False'
+cc7010a0c9	Shirts are not a type of clothing.
+#	MEM-P449a true_false answer='True'
+903bde7438	Soccer is a sport.
+#	MEM-P449a-p true_false answer='True'
+34a5d6d521	Soccer is a type of sport.
+#	MEM-P449b true_false answer='False'
+360844f7c7	Soccer is not a sport.
+#	MEM-P449b-p true_false answer='False'
+696a95e5d1	Soccer is not a type of sport.
+#	MEM-P450a true_false answer='True'
+6850c6a7a8	Red is a color.
+#	MEM-P450a-p true_false answer='True'
+5ee2dfbd86	Red is one of the colors.
+#	MEM-P450b true_false answer='False'
+38e164b083	Red is not a color.
+#	MEM-P450b-p true_false answer='False'
+f6359ac0a9	Red is not one of the colors.
+#	SCN-P201-1 multiple_choice answer='The water stays in the bottle.'
+7018a92115	Mia holds a full bottle upside down over an empty sink. The cap is screwed on tight. What happens next?
+2819766e61	Water flows from the drain into the bottle.
+871a75d3bc	The water stays in the bottle.
+360e5ce5e2	Water pours into the sink.
+600393fe22	The cap fills the sink with water.
+#	SCN-P201-1-p multiple_choice answer='The water stays in the bottle.'
+1d3db18e8c	Mia turns a full bottle upside down above an empty sink. Its cap is tightly screwed on. What happens next?
+#	SCN-P201-2 multiple_choice answer='Water pours into the sink.'
+b5b7522224	Mia holds a full bottle upside down over an empty sink. The cap is off. What happens next?
+#	SCN-P201-2-p multiple_choice answer='Water pours into the sink.'
+2902cd5f2a	Mia turns a full bottle upside down above an empty sink. Its cap has been taken off. What happens next?
+#	SCN-P202-1 multiple_choice answer='The car bumps into the brick.'
+b8a85ca1f2	Leo rolls a toy car down a ramp toward a cardboard tunnel. The entrance is blocked by a heavy brick. What happens next?
+b023b22cce	The car rolls into the tunnel.
+1817ea3ac7	The tunnel rolls down the ramp.
+fe27f6b4c5	The car bumps into the brick.
+7a4e9d324c	The car rolls through solid brick.
+#	SCN-P202-1-p multiple_choice answer='The car bumps into the brick.'
+82f5ae11c6	Leo sends a toy car rolling down a ramp toward a cardboard tunnel. A heavy brick is blocking the entrance. What happens next?
+#	SCN-P202-2 multiple_choice answer='The car rolls into the tunnel.'
+3697cceb89	Leo rolls a toy car down a ramp toward a cardboard tunnel. The entrance is wide open. What happens next?
+#	SCN-P202-2-p multiple_choice answer='The car rolls into the tunnel.'
+087c04fd3f	Leo sends a toy car rolling down a ramp toward a cardboard tunnel. The entrance is completely open. What happens next?
+#	SCN-P203-1 multiple_choice answer='The sponge soaks up water.'
+10da6070c6	Ava is doing the dishes. She holds a dry sponge under the running faucet for ten seconds. What happens next?
+20e1611bb1	The sponge turns the faucet off.
+ff15953374	The water washes the sponge down the drain.
+20c17e28b0	The sponge stays dry.
+a1f0857748	The sponge soaks up water.
+#	SCN-P203-1-p multiple_choice answer='The sponge soaks up water.'
+8a9a66303f	Ava is washing the dishes. For ten seconds, she holds a dry sponge under the running faucet. What happens next?
+#	SCN-P203-2 multiple_choice answer='The sponge stays dry.'
+488b77a55c	Ava is doing the dishes. She holds a dry sponge beside the sink, away from the water for ten seconds. What happens next?
+#	SCN-P203-2-p multiple_choice answer='The sponge stays dry.'
+e675278967	Ava is washing the dishes. For ten seconds, she holds a dry sponge next to the sink, away from the water. What happens next?
+#	SCN-P204-1 multiple_choice answer='The ball gets caught in the net.'
+058e2e5e4e	Ben tosses a basketball straight down through a hoop. The bottom of the net is tied shut with a strong knot. What happens next?
+b31e564ad8	The ball rolls along the top of the backboard.
+3a632e3edf	The ball falls out below the net.
+87e16db33f	The ball gets caught in the net.
+af1132bbe5	The hoop falls through the ball.
+#	SCN-P204-1-p multiple_choice answer='The ball gets caught in the net.'
+dc29f50dd0	Ben throws a basketball straight down through a hoop. The net's bottom is tied closed with a strong knot. What happens after that?
+#	SCN-P204-2 multiple_choice answer='The ball falls out below the net.'
+573b71bf5d	Ben tosses a basketball straight down through a hoop. The bottom of the net is open as usual. What happens next?
+#	SCN-P204-2-p multiple_choice answer='The ball falls out below the net.'
+921882726d	Ben throws a basketball straight down through a hoop. The net's bottom is open, as it normally is. What happens after that?
+#	SCN-P205-1 multiple_choice answer='She finds liquid water in the tray.'
+7965fd1b4e	Nora puts a tray of ice cubes on a warm kitchen counter and checks it the next morning. What happens next?
+494cfad6fa	She finds the ice cubes stacked on the floor.
+b8a6b4badb	She finds a tray full of boiling water.
+49d4732a01	She finds liquid water in the tray.
+f6374f1654	She finds solid ice cubes in the tray.
+#	SCN-P205-1-p multiple_choice answer='She finds liquid water in the tray.'
+6f16a0f5e1	Nora sets a tray of ice cubes down on a warm kitchen counter. The next morning, she checks on it. What happens next?
+#	SCN-P205-2 multiple_choice answer='She finds solid ice cubes in the tray.'
+9b9441b2e5	Nora puts a tray of ice cubes back in a working freezer and checks it the next morning. What happens next?
+#	SCN-P205-2-p multiple_choice answer='She finds solid ice cubes in the tray.'
+415ffdcd27	Nora sets a tray of ice cubes back in a working freezer. The next morning, she checks on it. What happens next?
+#	SCN-P206-2 multiple_choice answer='Most of the sunlight passes through the sheet.'
+8d6fbe961e	A boy stands in bright sunshine. He holds a clear sheet of window glass above his head and looks at the ground. What happens next?
+fa62f0b0d1	A dark rectangular shadow appears around him.
+36873d2b39	Most of the sunlight passes through the sheet.
+2155f78b06	The entire yard goes dark.
+63ba1dabc1	The sheet projects a picture of the moon.
+#	SCN-P206-2-p multiple_choice answer='Most of the sunlight passes through the sheet.'
+f1383abd8c	A boy is standing in bright sunlight. He looks at the ground while holding a clear sheet of window glass over his head. What happens next?
+#	SCN-P207-1 multiple_choice answer='The coin strikes the lid.'
+22f5d3c41e	Sam holds a coin above the mouth of a jar. The jar has its lid screwed on. He lets go of the coin. What happens next?
+941d525149	The coin rolls up his sleeve.
+068ea4c550	The coin falls inside the jar.
+cbcc18e8ac	The coin stays suspended in the air.
+d844d24af5	The coin strikes the lid.
+#	SCN-P207-1-p multiple_choice answer='The coin strikes the lid.'
+09e6f58acd	Sam is holding a coin over the opening of a jar, and the jar's lid is screwed on. He drops the coin. What happens next?
+#	SCN-P207-2 multiple_choice answer='The coin falls inside the jar.'
+bf4c328034	Sam holds a coin above the mouth of a jar. The jar is open. He lets go of the coin. What happens next?
+#	SCN-P207-2-p multiple_choice answer='The coin falls inside the jar.'
+ca712fe734	Sam is holding a coin over the opening of a jar, and the jar is open. He drops the coin. What happens next?
+#	SCN-P208-1 multiple_choice answer='The towel gets wetter.'
+861d94df70	Ella hangs a white towel outside. It is completely dry at the start of a heavy rainstorm. She leaves it there for an hour. What happens next?
+030f8e4212	The towel gets drier.
+612f725cb7	The towel gets wetter.
+ae40c43f36	The towel folds itself neatly.
+b0e4750049	The towel turns into a raincoat.
+#	SCN-P208-1-p multiple_choice answer='The towel gets wetter.'
+7eb1f6a2bb	Ella puts a white towel outside to hang. At the start of a heavy rainstorm, it is totally dry. She leaves it out there for an hour. What happens then?
+#	SCN-P208-2 multiple_choice answer='The towel gets drier.'
+311884bce2	Ella hangs a white towel outside. It is soaking wet on a hot, dry, breezy afternoon. She leaves it there for an hour. What happens next?
+#	SCN-P208-2-p multiple_choice answer='The towel gets drier.'
+c213554a33	Ella puts a white towel outside to hang. On a hot, dry, breezy afternoon, it is soaking wet. She leaves it out there for an hour. What happens then?
+#	SCN-P209-1 multiple_choice answer='Milk lands on the cereal.'
+dd8213bddc	Ivy has a bowl of cereal and a carton of milk. She tips the open carton directly over the bowl. What happens next?
+abf897b7bf	The bowl fills the carton with milk.
+383d1d76ad	The cereal pours into the carton.
+ad30e2534a	Milk lands on the cereal.
+6db6870245	Milk fills part of the glass.
+#	SCN-P209-1-p multiple_choice answer='Milk lands on the cereal.'
+c5badad675	Ivy has a carton of milk and a bowl of cereal. She tilts the open carton right over the bowl. What happens after that?
+#	SCN-P209-2 multiple_choice answer='Milk fills part of the glass.'
+33a711912e	Ivy has a bowl of cereal and a carton of milk. She tips the open carton directly over an empty glass beside the bowl. What happens next?
+#	SCN-P209-2-p multiple_choice answer='Milk fills part of the glass.'
+fcac519a87	Ivy has a carton of milk and a bowl of cereal. She tilts the open carton right over an empty glass next to the bowl. What happens after that?
+#	SCN-P210-1 multiple_choice answer='He takes the letter out and signs it.'
+beb21757ba	Omar slips a letter into an envelope. He realizes he forgot to sign the letter and wants to fix it before sealing the envelope. What happens next?
+8863c6cfc7	He drops the envelope into a mailbox.
+c71bd441e6	He sticks the stamp on his pen.
+2ea7024e17	He takes the letter out and signs it.
+6b0301bfb9	He writes his signature on the mailbox.
+#	SCN-P210-1-p multiple_choice answer='He takes the letter out and signs it.'
+6afe42c156	Omar puts a letter inside an envelope. Before sealing the envelope, he notices he forgot to sign the letter and wants to fix that. What happens next?
+#	SCN-P210-2 multiple_choice answer='He drops the envelope into a mailbox.'
+bfcf41410b	Omar slips a letter into an envelope. He seals the flap and puts a stamp on it to mail it. What happens next?
+#	SCN-P210-2-p multiple_choice answer='He drops the envelope into a mailbox.'
+d39f3ba1d2	Omar puts a letter inside an envelope. He seals the flap and adds a stamp so he can mail it. What happens next?
+#	SCN-P211-1 multiple_choice answer='She gently pats her hair with the towel.'
+14958e46ca	Zoe has finished washing her hair. She picks up a towel to dry it. What happens next?
+381142ab67	She uses the towel to fill the tub.
+9324efa0de	She gently pats her hair with the towel.
+18df2f622b	She works the comb through the knots.
+0176eccfc0	She brushes her teeth with the comb.
+#	SCN-P211-1-p multiple_choice answer='She gently pats her hair with the towel.'
+4acaa5fd7a	After washing her hair, Zoe grabs a towel to dry it. What does she do next?
+#	SCN-P211-2 multiple_choice answer='She works the comb through the knots.'
+e9d2ca31a3	Zoe has finished washing her hair. She picks up a comb to untangle it. What happens next?
+#	SCN-P211-2-p multiple_choice answer='She works the comb through the knots.'
+0cad6f46ad	After washing her hair, Zoe grabs a comb to untangle it. What does she do next?
+#	SCN-P212-1 multiple_choice answer='He slips his feet into his sneakers.'
+92e789d537	Max is getting dressed. He has just put on his socks and wants to go outside in his sneakers. What happens next?
+25dc421969	He puts both sneakers on his hands.
+dede8f3f81	He pulls his socks over the muddy soles.
+1241b0279c	He takes off his sneakers at the door.
+9c48e48d79	He slips his feet into his sneakers.
+#	SCN-P212-1-p multiple_choice answer='He slips his feet into his sneakers.'
+6db106ca8d	Max is putting on his clothes. He has just pulled on his socks and wants to head outside in his sneakers. What happens next?
+#	SCN-P212-2 multiple_choice answer='He takes off his sneakers at the door.'
+31b07ac8d6	Max is getting dressed. He has just come home in muddy sneakers and wants to keep the carpet clean. What happens next?
+#	SCN-P212-2-p multiple_choice answer='He takes off his sneakers at the door.'
+bd47e30dba	Max is putting on his clothes. He has just come home in muddy sneakers and wants the carpet to stay clean. What happens next?
+#	SCN-P213-1 multiple_choice answer='She lays the second slice of bread on top.'
+ad0b746442	Lina is making a sandwich. She has finished adding the fillings and wants to close the sandwich. What happens next?
+6c88f1b359	She spreads peanut butter on the outside of the jar.
+95373b0856	She wraps the empty plate in plastic wrap.
+e31da1d122	She lays the second slice of bread on top.
+bbdf3820fe	She opens the jelly jar and spreads some jelly.
+#	SCN-P213-1-p multiple_choice answer='She lays the second slice of bread on top.'
+44c11c681f	Lina is putting together a sandwich. She is done adding the fillings and wants to close it up. What happens next?
+#	SCN-P213-2 multiple_choice answer='She opens the jelly jar and spreads some jelly.'
+433c5dc9c6	Lina is making a sandwich. She has just spread peanut butter on one slice and wants to add jelly. What happens next?
+#	SCN-P213-2-p multiple_choice answer='She opens the jelly jar and spreads some jelly.'
+92a7ca094f	Lina is putting together a sandwich. She just spread peanut butter on one slice and wants to put jelly on. What happens next?
+#	SCN-P214-1 multiple_choice answer='He walks across in the crosswalk.'
+60ce853695	Kai is standing at a crosswalk. The walk signal comes on and he checks that the road is clear. He wants to cross safely. What happens next?
+ba1d8c1e4c	He sits in the middle of the road.
+51190d9192	He walks across in the crosswalk.
+b58f680f90	He walks into the side of a passing car.
+683e44a9e4	He stays on the sidewalk and waits.
+#	SCN-P214-1-p multiple_choice answer='He walks across in the crosswalk.'
+93edb01c24	Kai is waiting at a crosswalk. The walk signal turns on, and he makes sure the road is clear. He wants to get across safely. What happens next?
+#	SCN-P214-2 multiple_choice answer='He stays on the sidewalk and waits.'
+fd641146ed	Kai is standing at a crosswalk. Cars are passing in front of him and the signal says WAIT. He wants to cross safely. What happens next?
+#	SCN-P214-2-p multiple_choice answer='He stays on the sidewalk and waits.'
+00c1973067	Kai is waiting at a crosswalk. Cars are going by in front of him, and the signal says WAIT. He wants to get across safely. What happens next?
+#	SCN-P215-1 multiple_choice answer='She rinses the toothbrush under the tap.'
+456d0ff844	Rae is at the bathroom sink. She has finished brushing and wants to clean the toothpaste off the bristles. What happens next?
+bf41b5ee0b	She rinses the toothbrush under the tap.
+f1260eb99d	She puts the toothbrush back inside the toothpaste tube.
+87cf5a99dd	She scrubs the mirror with the toothpaste cap.
+eff2550c9b	She starts brushing her teeth.
+#	SCN-P215-1-p multiple_choice answer='She rinses the toothbrush under the tap.'
+39a9e629be	Rae is standing at the bathroom sink. She is done brushing and wants to get the toothpaste off the bristles. What does she do next?
+#	SCN-P216-1 multiple_choice answer='Jo checks out the book at the desk.'
+78ee4c4f21	At the library, Jo wants to borrow a novel from the shelf. What happens next?
+1daab61132	Jo checks out the book at the desk.
+3de2b7b222	Jo slides the book into the return slot.
+dbc409ec5e	Jo mails the bookshelf to the author.
+b05a346dd8	Jo puts a library card between every page.
+#	SCN-P216-1-p multiple_choice answer='Jo checks out the book at the desk.'
+7fe0875414	Jo is at the library and wants to borrow a novel from the shelf. What does Jo do next?
+#	SCN-P216-2 multiple_choice answer='Jo slides the book into the return slot.'
+b177888ff0	At the library, Jo has finished a borrowed novel and wants to give it back. What happens next?
+#	SCN-P216-2-p multiple_choice answer='Jo slides the book into the return slot.'
+5aaf79e892	Jo is at the library, has finished a borrowed novel, and wants to return it. What does Jo do next?
+#	SCN-P217-1 multiple_choice answer='The elevator carries him up two floors.'
+9c5c211998	Ari walks into an elevator on the third floor. He wants to visit a friend on the fifth floor. He presses the correct button and the doors close. The elevator goes directly to his stop. What happens next?
+bd7a90acf6	The elevator carries him up two floors.
+87ac4fa453	The elevator takes him sideways into the parking lot.
+af874b6072	The elevator carries him down two floors.
+bf3e353352	The elevator stays on the third floor for the whole trip.
+#	SCN-P217-1-p multiple_choice answer='The elevator carries him up two floors.'
+9bc7a655ba	Ari gets into an elevator on the third floor. He wants to see a friend who is on the fifth floor. He pushes the right button and the doors shut. The elevator travels straight to his stop. What happens next?
+#	SCN-P217-2 multiple_choice answer='The elevator carries him down two floors.'
+c9ca48708a	Ari walks into an elevator on the third floor. He wants to visit a friend on the first floor. He presses the correct button and the doors close. The elevator goes directly to his stop. What happens next?
+#	SCN-P217-2-p multiple_choice answer='The elevator carries him down two floors.'
+5385419cbd	Ari gets into an elevator on the third floor. He wants to see a friend who is on the first floor. He pushes the right button and the doors shut. The elevator travels straight to his stop. What happens next?
+#	SCN-P218-1 multiple_choice answer='The picture freezes and the dialogue stops.'
+e24577ce13	A movie is playing on Kim’s laptop. She presses the pause button. What happens next?
+112b971a99	The laptop prints the next frame on paper.
+1ac77e7904	The picture freezes and the dialogue stops.
+af1106fd2c	The picture keeps moving but the dialogue goes silent.
+c0b02eff8b	The movie starts playing on the wall behind her.
+#	SCN-P218-1-p multiple_choice answer='The picture freezes and the dialogue stops.'
+64b430ae9f	Kim’s laptop is playing a movie. She hits the pause button. What happens then?
+#	SCN-P218-2 multiple_choice answer='The picture keeps moving but the dialogue goes silent.'
+898513734f	A movie is playing on Kim’s laptop. She drags the volume slider all the way down while the movie keeps playing. What happens next?
+#	SCN-P218-2-p multiple_choice answer='The picture keeps moving but the dialogue goes silent.'
+61f58c0cf2	Kim’s laptop is playing a movie. She drags the volume slider all the way down while the movie continues to play. What happens then?
+#	SCN-P219-1 multiple_choice answer='She twists the pencil until it has a new point.'
+4213320da4	Rosa is drawing with a pencil. She breaks the pencil tip and picks up a sharpener. What happens next?
+e6357c24e9	She uses the sharpener to glue the tip back on.
+12550e8801	She rubs out the unwanted line.
+f8ca7bd8ee	She erases the paper with the pencil tip.
+fe4eafbf05	She twists the pencil until it has a new point.
+#	SCN-P219-1-p multiple_choice answer='She twists the pencil until it has a new point.'
+2b223dc409	While drawing with a pencil, Rosa breaks its tip and grabs a sharpener. What does she do next?
+#	SCN-P219-2 multiple_choice answer='She rubs out the unwanted line.'
+3e4d738829	Rosa is drawing with a pencil. She makes a mistake and picks up an eraser. What happens next?
+#	SCN-P219-2-p multiple_choice answer='She rubs out the unwanted line.'
+900495f0dd	While drawing with a pencil, Rosa makes a mistake and grabs an eraser. What does she do next?
+#	SCN-P220-1 multiple_choice answer='Water splashes around the dog’s paws.'
+4effc65247	A child throws a ball for a dog to fetch. The ball lands in a shallow puddle. The dog pounces on it. What happens next?
+2ef0f0eeb5	Water splashes around the dog’s paws.
+aa812ee93c	The ball lands back in the child’s pocket.
+ea33a76198	The dog’s paws leave tracks in fresh snow.
+e8481ae7a9	The dog kicks up a spray of dry sand.
+#	SCN-P220-1-p multiple_choice answer='Water splashes around the dog’s paws.'
+ec742efc38	A child tosses a ball for a dog to fetch, and it lands in a shallow puddle. The dog jumps on the ball. What happens next?
+#	SCN-P220-2 multiple_choice answer='The dog kicks up a spray of dry sand.'
+edb500cb7f	A child throws a ball for a dog to fetch. The ball lands in a patch of dry, loose sand. The dog pounces on it. What happens next?
+#	SCN-P220-2-p multiple_choice answer='The dog kicks up a spray of dry sand.'
+3212ba0c7d	A child tosses a ball for a dog to fetch, and it lands in a patch of dry, loose sand. The dog jumps on the ball. What happens next?
+#	V12-P001-1 true_false answer='True'
+50a2171ab4	On a clear day, away from sunrise or sunset, Earth's sky usually appears blue to an observer on the ground.
+#	V12-P001-1-p true_false answer='True'
+f93834bd3f	To someone on the ground on a clear day, away from sunrise or sunset, Earth's sky usually looks blue.
+#	V12-P001-2 true_false answer='False'
+a5b73de2d9	On a clear day, away from sunrise or sunset, Earth's sky usually appears magenta to an observer on the ground.
+#	V12-P001-2-p true_false answer='False'
+3a919b1d3b	To someone on the ground on a clear day, away from sunrise or sunset, Earth's sky usually looks magenta.
+#	V12-P002-2 true_false answer='False'
+4ca9b5f64b	Earth is a flat, circular disk.
+#	V12-P002-2-p true_false answer='False'
+133593080f	Earth is shaped like a flat, round disk.
+#	V12-P003-1 true_false answer='False'
+9ba5d8da0b	Saturn orbits Earth.
+#	V12-P003-1-p true_false answer='False'
+4f01f1d687	Saturn goes around Earth in its orbit.
+#	V12-P003-2 true_false answer='True'
+a60aee80db	Saturn orbits the Sun.
+#	V12-P003-2-p true_false answer='True'
+37b0257f08	Saturn goes around the Sun in its orbit.
+#	V12-P004-1 true_false answer='True'
+b105dbe8a0	The Moon is Earth's natural satellite.
+#	V12-P004-1-p true_false answer='True'
+f12322e403	Earth's natural satellite is the Moon.
+#	V12-P005-1 true_false answer='False'
+b0edb54af5	The Sun is a planet.
+#	V12-P005-1-p true_false answer='False'
+fb0d669426	The Sun counts as a planet.
+#	V12-P005-2-p true_false answer='True'
+61ec44b4cb	The Sun counts as a star.
+#	V12-P006-1 true_false answer='True'
+5a638268a6	Earth rotates on its axis.
+#	V12-P006-1-p true_false answer='True'
+4140fe8703	Earth spins around its axis.
+#	V12-P006-2 true_false answer='False'
+b63917885c	Earth never rotates on its axis.
+#	V12-P006-2-p true_false answer='False'
+84aa51ddb0	Earth never spins around its axis.
+#	V12-P007-1 true_false answer='False'
+bd87034352	The Sun travels around Earth once per year as a physical orbit.
+#	V12-P007-1-p true_false answer='False'
+ff95e77177	The Sun follows a physical orbit around Earth, once each year.
+#	V12-P007-2 true_false answer='True'
+430a437538	Earth travels around the Sun.
+#	V12-P007-2-p true_false answer='True'
+5129b586eb	Earth follows a path around the Sun.
+#	V12-P008-1 true_false answer='True'
+04b1fb58a5	The Moon reflects light from the Sun.
+#	V12-P008-1-p true_false answer='True'
+9369008d53	Light from the Sun is reflected by the Moon.
+#	V12-P008-2 true_false answer='False'
+e14b03ce4c	The Moon produces its visible moonlight entirely by burning fuel.
+#	V12-P008-2-p true_false answer='False'
+5b244f1db3	All of the visible moonlight from the Moon comes from it burning fuel.
+#	V12-P009-1 true_false answer='True'
+f95d38a944	Mars is a planet in our solar system.
+#	V12-P009-1-p true_false answer='True'
+c2f070836f	Mars is one of the planets in our solar system.
+#	V12-P009-2 true_false answer='False'
+e36e870347	Mars is a galaxy outside our solar system.
+#	V12-P009-2-p true_false answer='False'
+ed9a812921	Mars is a galaxy that lies outside our solar system.
+#	V12-P010-1 true_false answer='False'
+978851b469	Earth has no atmosphere at all.
+#	V12-P010-1-p true_false answer='False'
+733c7e3303	There is no atmosphere around Earth at all.
+#	V12-P010-2 true_false answer='True'
+4185c96d20	Earth has an atmosphere containing gases.
+#	V12-P010-2-p true_false answer='True'
+4b414b533d	There is an atmosphere made of gases around Earth.
+#	V12-P011-1 true_false answer='False'
+59b86a70f5	The Milky Way is a single planet.
+#	V12-P011-1-p true_false answer='False'
+01fcc2645b	The Milky Way counts as a single planet.
+#	V12-P011-2 true_false answer='True'
+2cf5abaa52	The Milky Way is a galaxy.
+#	V12-P011-2-p true_false answer='True'
+6b3fb9e46b	The Milky Way counts as a galaxy.
+#	V12-P012-1 true_false answer='True'
+23d726f828	The Sun is much larger than Earth.
+#	V12-P012-1-p true_false answer='True'
+202e4f09ae	Earth is much smaller than the Sun.
+#	V12-P012-2 true_false answer='False'
+41caa930b4	Earth is much larger than the Sun.
+#	V12-P012-2-p true_false answer='False'
+37a276eab2	The Sun is much smaller than Earth.
+#	V12-P013-1 true_false answer='True'
+71fca4d75e	Stars exist beyond our solar system.
+#	V12-P013-1-p true_false answer='True'
+cdf16fc4fb	There are stars outside our solar system.
+#	V12-P013-2 true_false answer='False'
+01946adeb5	All stars are located inside our solar system.
+#	V12-P013-2-p true_false answer='False'
+5842eaa50c	Every star is found within our solar system.
+#	V12-P014-1 true_false answer='True'
+05561e7df4	A solar eclipse can occur when the Moon passes between Earth and the Sun.
+#	V12-P014-1-p true_false answer='True'
+240f6ad2d3	When the Moon moves between Earth and the Sun, a solar eclipse can happen.
+#	V12-P014-2 true_false answer='False'
+8487d3dcdc	A solar eclipse occurs because the Moon turns off the Sun.
+#	V12-P014-2-p true_false answer='False'
+fdc8af729d	A solar eclipse happens because the Moon switches the Sun off.
+#	V12-P015-1 true_false answer='False'
+55e745aa63	Rain on Earth always comes directly from outer space.
+#	V12-P015-1-p true_false answer='False'
+55f5c3eded	The direct source of rain on Earth is always outer space.
+#	V12-P015-2 true_false answer='True'
+bba63bf9e3	Rain can fall from clouds.
+#	V12-P015-2-p true_false answer='True'
+c630765bcf	Clouds are a place that rain can fall from.
+#	V12-P016-1 true_false answer='False'
+43c1b02f4e	The Earth's surface is entirely dry land.
+#	V12-P016-1-p true_false answer='False'
+8b6f38652e	Dry land covers all of the Earth's surface.
+#	V12-P016-2 true_false answer='True'
+85683e76f5	The Earth's surface includes large bodies of liquid water.
+#	V12-P016-2-p true_false answer='True'
+eb612acb02	There are large bodies of liquid water on the Earth's surface.
+#	V12-P017-1 multiple_choice answer='White'
+5aa8dae859	What color is clean, fresh snow usually in daylight?
+#	V12-P017-1-p multiple_choice answer='White'
+92aef98faf	In daylight, clean, fresh snow is usually what color?
+#	V12-P017-2 multiple_choice answer='Yellow'
+c889b7bbb4	What color is an ordinary ripe banana peel usually?
+#	V12-P017-2-p multiple_choice answer='Yellow'
+81028f7d5e	An ordinary ripe banana peel is usually what color?
+#	V12-P018-1 multiple_choice answer='Sun'
+1da7147129	Which object does Saturn primarily orbit?
+48c98cab78	Sun

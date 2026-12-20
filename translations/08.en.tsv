@@ -1,0 +1,474 @@
+#	GEN-P277b true_false answer='False'
+f0230cdd81	Ordinary paper cannot be burned by fire.
+#	GEN-P277b-p true_false answer='False'
+b6231e984b	Fire cannot burn ordinary paper.
+#	GEN-P278a true_false answer='True'
+f24a214014	Sunlight can warm things up.
+#	GEN-P278a-p true_false answer='True'
+15db51b5f0	Things can be warmed up by sunlight.
+#	GEN-P278b true_false answer='False'
+2ce297e73c	Sunlight makes everything it touches freeze.
+#	GEN-P278b-p true_false answer='False'
+d4d74acb8e	Everything that sunlight touches freezes.
+#	GEN-P279a multiple_choice answer='Reflects light'
+6d662c280a	What does a mirror mainly do?
+54b2bea8da	Stores water
+0feb216e76	Reflects light
+765f8081ce	Makes food
+46d009d1ad	Produces sound
+#	GEN-P279a-p multiple_choice answer='Reflects light'
+e0323043b3	What is the main job of a mirror?
+#	GEN-P279b multiple_choice answer='Light and heat'
+8fa05d0121	What does a lit candle give off?
+f50d733db9	Light and heat
+9c8238f655	Snow
+131260cbfb	Music
+b36fbc6e8d	Sand
+#	GEN-P279b-p multiple_choice answer='Light and heat'
+d75dd3fb7d	What is given off by a candle that is lit?
+#	GEN-P280a true_false answer='True'
+051a893723	Iron is a metal.
+#	GEN-P280a-p true_false answer='True'
+f8b52489c4	Iron is a kind of metal.
+#	GEN-P280b true_false answer='False'
+ba6c479406	Wood is a metal.
+#	GEN-P280b-p true_false answer='False'
+3889ea80fa	Wood is a kind of metal.
+#	GEN-P281a yes_no answer='Yes'
+bbe81d196d	Does liquid water flow?
+#	GEN-P281a-p yes_no answer='Yes'
+c394d1796b	Does water in liquid form flow?
+#	GEN-P281b yes_no answer='No'
+0ba78c205a	Does a solid brick flow like water at room temperature?
+#	GEN-P281b-p yes_no answer='No'
+5172d15d94	At room temperature, does a solid brick flow the way water does?
+#	GEN-P282a multiple_choice answer='1'
+b57fc2e4e2	How many noses does a typical human have?
+#	GEN-P282a-p multiple_choice answer='1'
+e51c8b7300	A typical human has how many noses?
+#	GEN-P282b multiple_choice answer='2'
+38240e3ffc	How many ears does a typical human have?
+#	GEN-P282b-p multiple_choice answer='2'
+8eed098c5a	A typical human has how many ears?
+#	GEN-P283a true_false answer='True'
+47ba4e8057	Humans use their teeth to chew food.
+#	GEN-P283a-p true_false answer='True'
+b561733630	Humans chew food with their teeth.
+#	GEN-P283b true_false answer='False'
+008d3eab36	Humans use their eyelashes to chew food.
+#	GEN-P283b-p true_false answer='False'
+70bc4b698a	Humans chew food with their eyelashes.
+#	GEN-P284a true_false answer='True'
+827ce471d8	Humans walk on their feet.
+#	GEN-P284a-p true_false answer='True'
+a9751621cf	Feet are what humans walk on.
+#	GEN-P284b true_false answer='False'
+1c04e856af	Humans normally walk on their ears.
+#	GEN-P284b-p true_false answer='False'
+5a98c1b592	Ears are what humans normally walk on.
+#	GEN-P285a yes_no answer='Yes'
+c3a89c4603	Do humans have skin?
+#	GEN-P285a-p yes_no answer='Yes'
+8b3e95839d	Is there skin on the human body?
+#	GEN-P285b yes_no answer='No'
+8be44e2c34	Do humans have feathers covering their bodies?
+#	GEN-P285b-p yes_no answer='No'
+ac6a827467	Is the human body covered in feathers?
+#	GEN-P286a true_false answer='True'
+e269fdd7b4	A fever means the body's temperature is higher than normal.
+#	GEN-P286a-p true_false answer='True'
+b8cdf55687	Having a fever means your body temperature is above normal.
+#	GEN-P286b true_false answer='False'
+c71affcbb4	A fever means the body is frozen solid.
+#	GEN-P286b-p true_false answer='False'
+3cf0e52f2f	Having a fever means your body is frozen solid.
+#	GEN-P287a true_false answer='True'
+b18cb00ffc	Humans are mammals.
+#	GEN-P287a-p true_false answer='True'
+f4c6acbb85	People are a kind of mammal.
+#	GEN-P287b true_false answer='False'
+0b9e589d57	Humans are insects.
+#	GEN-P287b-p true_false answer='False'
+29ad94c86e	People are a kind of insect.
+#	GEN-P288a true_false answer='True'
+939e8ee33e	Doctors help treat sick people.
+#	GEN-P288a-p true_false answer='True'
+7982f74d03	Doctors help with treating people who are sick.
+#	GEN-P288b true_false answer='False'
+8099727269	A doctor's main job is to make healthy people sick.
+#	GEN-P288b-p true_false answer='False'
+fbf93004ce	The main job of a doctor is making healthy people sick.
+#	GEN-P289a true_false answer='True'
+82e10a93e1	Human babies are smaller than adults.
+#	GEN-P289a-p true_false answer='True'
+becc17b1d8	Adults are larger than human babies.
+#	GEN-P289b true_false answer='False'
+2c637c8f7d	Human babies are born taller than their parents.
+#	GEN-P289b-p true_false answer='False'
+9577ad216f	Human babies are taller than their parents when they are born.
+#	GEN-P290a yes_no answer='Yes'
+366ecd7038	Can a typical person hold their breath for a few seconds?
+#	GEN-P290a-p yes_no answer='Yes'
+f3f82acf43	Is an average person able to hold their breath for a few seconds?
+#	GEN-P290b yes_no answer='No'
+cc35cb774e	Can humans breathe underwater for hours without any equipment?
+#	GEN-P290b-p yes_no answer='No'
+6fcdc9fa5c	Are people able to breathe underwater for hours without any equipment?
+#	GEN-P291a true_false answer='False'
+1a2e763cbe	It is false that humans have brains.
+#	GEN-P291a-p true_false answer='False'
+8709ccab3f	It is not true that people have brains.
+#	GEN-P291b true_false answer='False'
+a612e9170d	It is false that humans have hearts.
+#	GEN-P291b-p true_false answer='False'
+7949348807	It is not true that people have hearts.
+#	GEN-P292a yes_no answer='Yes'
+dd9aa4af1c	Is a horse an animal?
+#	GEN-P292a-p yes_no answer='Yes'
+f5c4a56771	Are horses animals?
+#	GEN-P292b yes_no answer='No'
+97fba46d7d	Is a horse a vegetable?
+#	GEN-P292b-p yes_no answer='No'
+010ce5f7cd	Are horses vegetables?
+#	GEN-P293a true_false answer='True'
+5bb2e7bcd5	Birds lay eggs.
+#	GEN-P293a-p true_false answer='True'
+e1429314d7	Eggs are laid by birds.
+#	GEN-P293b true_false answer='False'
+92e32f52fb	Dogs lay eggs.
+#	GEN-P293b-p true_false answer='False'
+cff8060188	Eggs are laid by dogs.
+#	GEN-P294a true_false answer='True'
+34aec726c6	Ducks can swim.
+#	GEN-P294a-p true_false answer='True'
+916acb2090	Ducks are able to swim.
+#	GEN-P294b true_false answer='False'
+7ca1259d52	Ducks can drive cars.
+#	GEN-P294b-p true_false answer='False'
+4f7090d6e5	Ducks are able to drive cars.
+#	GEN-P295a multiple_choice answer='Giraffe'
+0e3c6cd72b	Which animal is known for its very long neck?
+70dd942bcb	Giraffe
+075e4feb42	Frog
+573dd2c2ed	Mouse
+02cc2a6972	Ant
+#	GEN-P295a-p multiple_choice answer='Giraffe'
+8e44206755	Which animal is famous for having a very long neck?
+#	GEN-P295b multiple_choice answer='Elephant'
+50ae7a5986	Which animal is known for its trunk?
+#	GEN-P295b-p multiple_choice answer='Elephant'
+cddad17de8	Which animal is famous for having a trunk?
+#	GEN-P296a true_false answer='True'
+1899fa5b86	Lions eat meat.
+#	GEN-P296a-p true_false answer='True'
+c7a6c4278d	Meat is a food that lions eat.
+#	GEN-P296b true_false answer='False'
+c0a1de53d0	Lions eat only metal.
+#	GEN-P296b-p true_false answer='False'
+bb6c511746	Metal is the only food that lions eat.
+#	GEN-P297a true_false answer='True'
+ac025b4af5	Flowers are part of plants.
+#	GEN-P297a-p true_false answer='True'
+0caee79dab	Flowers are one of the parts of a plant.
+#	GEN-P297b true_false answer='False'
+65200398ad	Flowers are a type of animal.
+#	GEN-P297b-p true_false answer='False'
+43e3213b8b	Flowers are one of the kinds of animal.
+#	GEN-P298a yes_no answer='Yes'
+527c64123b	Do frogs jump?
+#	GEN-P298a-p yes_no answer='Yes'
+34a2a29984	Are frogs able to jump?
+#	GEN-P298b yes_no answer='No'
+620af3e2a7	Do trees jump?
+#	GEN-P298b-p yes_no answer='No'
+c51dae520a	Are trees able to jump?
+#	GEN-P299a true_false answer='True'
+ae59a9f1b8	Monkeys can climb trees.
+#	GEN-P299a-p true_false answer='True'
+68cb9b8dcd	Trees can be climbed by monkeys.
+#	GEN-P299b true_false answer='False'
+fbdb6f085c	Goldfish can climb trees.
+#	GEN-P299b-p true_false answer='False'
+21e8413961	Trees can be climbed by goldfish.
+#	GEN-P300a true_false answer='True'
+64f1add6f2	Owls are birds.
+#	GEN-P300a-p true_false answer='True'
+18d01ce43b	Owls are a type of bird.
+#	GEN-P300b true_false answer='False'
+db467264d3	Owls are insects.
+#	GEN-P300b-p true_false answer='False'
+b4024b36ac	Owls are a type of insect.
+#	GEN-P301a multiple_choice answer='Eagle'
+c9b923c69f	Which of these animals can fly?
+#	GEN-P301a-p multiple_choice answer='Eagle'
+6eeda7df0c	Which of these animals is able to fly?
+#	GEN-P301b multiple_choice answer='Octopus'
+c5c1f9ca30	Which of these animals lives underwater?
+c10a60e4da	Octopus
+4151715f8e	Camel
+#	GEN-P301b-p multiple_choice answer='Octopus'
+5f32efa496	Which of these animals makes its home underwater?
+#	GEN-P302a true_false answer='True'
+e5bdc8fd25	Apples grow on trees.
+#	GEN-P302a-p true_false answer='True'
+cc3167e411	Trees are where apples grow.
+#	GEN-P302b true_false answer='False'
+1ce6a3653f	Apples grow on cows.
+#	GEN-P302b-p true_false answer='False'
+f9e70a68f9	Cows are where apples grow.
+#	GEN-P303a yes_no answer='Yes'
+b201634700	Is London in England?
+#	GEN-P303a-p yes_no answer='Yes'
+94b583bba9	Is London a city in England?
+#	GEN-P303b yes_no answer='No'
+526f1fa07d	Is London in Brazil?
+#	GEN-P303b-p yes_no answer='No'
+b0d64f88e1	Is London a city in Brazil?
+#	GEN-P304a true_false answer='True'
+2f9796e19b	Africa is a continent.
+#	GEN-P304a-p true_false answer='True'
+72420fba32	Africa is one of the continents.
+#	GEN-P304b true_false answer='False'
+5785bb58bd	Africa is a planet.
+#	GEN-P304b-p true_false answer='False'
+10f2369fe0	Africa is one of the planets.
+#	GEN-P305a multiple_choice answer='Washington, D.C.'
+41baf39c37	What is the capital of the United States?
+22390ad11c	Paris
+66829a57db	Washington, D.C.
+#	GEN-P305a-p multiple_choice answer='Washington, D.C.'
+5960d1bcbc	Which city is the capital of the United States?
+#	GEN-P305b multiple_choice answer='London'
+765dd0a5bf	What is the capital of the United Kingdom?
+4c57f0c88d	London
+#	GEN-P305b-p multiple_choice answer='London'
+1549144fe4	Which city is the capital of the United Kingdom?
+#	GEN-P306a true_false answer='True'
+1508fa7fb3	Mexico is a country.
+#	GEN-P306a-p true_false answer='True'
+b2fb1f227f	Mexico is one of the world's countries.
+#	GEN-P306b true_false answer='False'
+2b41bc4f9a	Mexico is an ocean.
+#	GEN-P306b-p true_false answer='False'
+496b5cfef3	Mexico is one of the world's oceans.
+#	GEN-P307a yes_no answer='Yes'
+e5b9463b1f	Is the Atlantic an ocean?
+#	GEN-P307a-p yes_no answer='Yes'
+2dcaa7702a	Is the Atlantic the name of an ocean?
+#	GEN-P307b yes_no answer='No'
+065b079379	Is the Atlantic a mountain range?
+#	GEN-P307b-p yes_no answer='No'
+3ac90bca82	Is the Atlantic the name of a mountain range?
+#	GEN-P308a true_false answer='True'
+e2da450361	Deserts are usually dry.
+#	GEN-P308a-p true_false answer='True'
+aa726c82bf	Most of the time, deserts are dry.
+#	GEN-P308b true_false answer='False'
+6b0334f671	Deserts are usually the wettest places on Earth.
+#	GEN-P308b-p true_false answer='False'
+c8992d82ad	Most of the time, deserts are the wettest places on Earth.
+#	GEN-P309a true_false answer='True'
+9c56cc5729	Islands are surrounded by water.
+#	GEN-P309a-p true_false answer='True'
+3e120df44b	Islands have water all around them.
+#	GEN-P309b true_false answer='False'
+8ca4bb07a2	Islands are surrounded on all sides by dry desert.
+#	GEN-P309b-p true_false answer='False'
+4371e44747	Islands have dry desert all around them.
+#	GEN-P310a multiple_choice answer='United States'
+5b23f3d747	In which country is New York City?
+768685ca58	United States
+1c39abf68e	Egypt
+#	GEN-P310a-p multiple_choice answer='United States'
+c95995706f	New York City is located in which country?
+#	GEN-P310b multiple_choice answer='Italy'
+32ea3b2a59	In which country is the Colosseum of ancient Rome?
+ad79ef0f07	Italy
+#	GEN-P310b-p multiple_choice answer='Italy'
+5506c2ce60	The Colosseum of ancient Rome is located in which country?
+#	GEN-P311a yes_no answer='Yes'
+934743b153	Is India a country in Asia?
+#	GEN-P311a-p yes_no answer='Yes'
+836a7fc94f	Is the country of India in Asia?
+#	GEN-P311b yes_no answer='No'
+5bfaa062ee	Is India a country in Antarctica?
+#	GEN-P311b-p yes_no answer='No'
+20cfa663b3	Is the country of India in Antarctica?
+#	GEN-P312a true_false answer='True'
+7c418f22ac	Lakes are bodies of water.
+#	GEN-P312a-p true_false answer='True'
+7fcb68dfe3	A lake is a body of water.
+#	GEN-P312b true_false answer='False'
+e507343f5a	Lakes are large piles of sand.
+#	GEN-P312b-p true_false answer='False'
+4816f95dfb	A lake is a large pile of sand.
+#	GEN-P313a multiple_choice answer='2'
+ed434a97b9	What is 1 + 1?
+17ba079149	11
+#	GEN-P313a-p multiple_choice answer='2'
+3f45aced8b	What does 1 + 1 equal?
+#	GEN-P313b multiple_choice answer='3'
+df8db7c5cd	What is 1 + 2?
+#	GEN-P313b-p multiple_choice answer='3'
+9342d26168	What does 1 + 2 equal?
+#	GEN-P314a yes_no answer='Yes'
+6447b1fdd2	Is 100 greater than 99?
+#	GEN-P314a-p yes_no answer='Yes'
+768ed0108b	Is 100 a bigger number than 99?
+#	GEN-P314b yes_no answer='No'
+feb5f2fc0d	Is 99 greater than 100?
+#	GEN-P314b-p yes_no answer='No'
+55a6285f8d	Is 99 a bigger number than 100?
+#	GEN-P315a yes_no answer='Yes'
+11cd97bce7	Is 4 an even number?
+#	GEN-P315a-p yes_no answer='Yes'
+a16d41feba	Is the number 4 even?
+#	GEN-P315b yes_no answer='No'
+8861039acf	Is 5 an even number?
+#	GEN-P315b-p yes_no answer='No'
+1aa464dab7	Is the number 5 even?
+#	GEN-P316a multiple_choice answer='0'
+165269a14a	What is 5 minus 5?
+8effee409c	55
+#	GEN-P316a-p multiple_choice answer='0'
+99eba34c62	What do you get when you take 5 away from 5?
+#	GEN-P316b multiple_choice answer='10'
+fc6ce55909	What is 5 plus 5?
+#	GEN-P316b-p multiple_choice answer='10'
+df3a149083	What do you get when you add 5 to 5?
+#	GEN-P317a multiple_choice answer='4'
+ae9ee78a2f	How many sides does a rectangle have?
+#	GEN-P317a-p multiple_choice answer='4'
+0f3f0c1435	What is the number of sides on a rectangle?
+#	GEN-P317b multiple_choice answer='3'
+b826ce9963	How many corners does a triangle have?
+#	GEN-P317b-p multiple_choice answer='3'
+df8ff1f5d3	What is the number of corners on a triangle?
+#	GEN-P318a multiple_choice answer='20'
+4ed4d23a58	What is 10 × 2?
+c8306ae139	102
+#	GEN-P318a-p multiple_choice answer='20'
+8c2630ab20	If you work out 10 × 2, what is the result?
+#	GEN-P318b multiple_choice answer='5'
+b497e2ff2f	What is 10 ÷ 2?
+#	GEN-P318b-p multiple_choice answer='5'
+80f0b2f9e8	If you work out 10 ÷ 2, what is the result?
+#	GEN-P319a multiple_choice answer='60'
+b476c33ffd	How many seconds are in a minute?
+#	GEN-P319a-p multiple_choice answer='60'
+4902abf1fa	A minute has how many seconds?
+#	GEN-P319b multiple_choice answer='365'
+0a1c968e03	How many days are in a non-leap year?
+a0d04378f3	365
+#	GEN-P319b-p multiple_choice answer='365'
+f0eb2a0e23	A non-leap year has how many days?
+#	GEN-P320a yes_no answer='Yes'
+7802385143	Is a dozen equal to 12?
+#	GEN-P320a-p yes_no answer='Yes'
+f32e278fc1	Does a dozen equal 12?
+#	GEN-P320b yes_no answer='No'
+4af2d1977d	Is a dozen equal to 5?
+#	GEN-P320b-p yes_no answer='No'
+519547fce6	Does a dozen equal 5?
+#	GEN-P321a multiple_choice answer='3'
+ab175c6e37	If you cut a pizza into 4 slices and eat 1 slice, how many slices are left?
+#	GEN-P321a-p multiple_choice answer='3'
+4fe2b5c3fc	A pizza is cut into 4 slices and you eat 1 slice. How many slices remain?
+#	GEN-P321b multiple_choice answer='0'
+c614d3e5a4	If you cut a pizza into 4 slices and eat all 4 slices, how many slices are left?
+#	GEN-P321b-p multiple_choice answer='0'
+f1487ec7d9	A pizza is cut into 4 slices and you eat all 4 slices. How many slices remain?
+#	GEN-P322a true_false answer='True'
+a2ddec912f	A negative number is less than zero.
+#	GEN-P322a-p true_false answer='True'
+e1e0663574	Negative numbers are smaller than zero.
+#	GEN-P322b true_false answer='False'
+bcd7403bc9	Negative five is greater than positive five.
+#	GEN-P322b-p true_false answer='False'
+af77ba0e60	Positive five is less than negative five.
+#	GEN-P323a yes_no answer='Yes'
+7925533c8f	Is 2 + 2 equal to 4?
+#	GEN-P323a-p yes_no answer='Yes'
+731cd3addf	Does 2 + 2 equal 4?
+#	GEN-P323b yes_no answer='No'
+3d73729d1e	Is 2 + 2 equal to 7?
+#	GEN-P323b-p yes_no answer='No'
+775a142f6d	Does 2 + 2 equal 7?
+#	GEN-P324a multiple_choice answer='9'
+d09050595b	Counting up by ones, what number comes right before 10?
+#	GEN-P324a-p multiple_choice answer='9'
+b947d6d55c	When counting up by ones, which number comes just before 10?
+#	GEN-P324b multiple_choice answer='11'
+edb3e71388	Counting up by ones, what number comes right after 10?
+#	GEN-P324b-p multiple_choice answer='11'
+d6c516e880	When counting up by ones, which number comes just after 10?
+#	GEN-P325a true_false answer='True'
+1bfd819e93	If a cage holds three birds and none of them is red, then the cage holds no red birds.
+#	GEN-P325a-p true_false answer='True'
+d6b4fb3cfa	If a cage has three birds in it and none of them is red, then there are no red birds in the cage.
+#	GEN-P325b true_false answer='False'
+38abbc36bf	If a cage holds three birds and none of them is red, then all three birds are red.
+#	GEN-P325b-p true_false answer='False'
+69644f7d8b	If a cage has three birds in it and none of them is red, then each of the three birds is red.
+#	GEN-P326a multiple_choice answer='Closed'
+358c2a9315	What is the opposite of "open"?
+88d86b7721	Closed
+#	GEN-P326a-p multiple_choice answer='Closed'
+0c5ec56b47	Which word means the opposite of "open"?
+#	GEN-P326b multiple_choice answer='Empty'
+c4290acc0a	What is the opposite of "full"?
+3159fe421b	Empty
+#	GEN-P326b-p multiple_choice answer='Empty'
+c0c9e44ce0	Which word means the opposite of "full"?
+#	GEN-P327a true_false answer='True'
+33214a69bc	If today is Tuesday, then today is not Friday.
+#	GEN-P327a-p true_false answer='True'
+3e0d5d0328	If it is Tuesday today, then it is not Friday today.
+#	GEN-P327b true_false answer='False'
+eab1910c37	If today is Tuesday, then today is also Friday.
+#	GEN-P327b-p true_false answer='False'
+7b57f6105f	If it is Tuesday today, then it is also Friday today.
+#	GEN-P328a true_false answer='True'
+c746e39f44	If a shape is a square, then it has four sides.
+#	GEN-P328a-p true_false answer='True'
+c188de1a7f	Any shape that is a square has four sides.
+#	GEN-P328b true_false answer='False'
+627fd9d1ef	If a shape has four sides, then it must be a triangle.
+#	GEN-P328b-p true_false answer='False'
+acfd642c37	Any shape that has four sides must be a triangle.
+#	GEN-P329a yes_no answer='No'
+d19b5816f8	Is it false that fire is hot?
+#	GEN-P329a-p yes_no answer='No'
+3321448144	Would it be wrong to say that fire is hot?
+#	GEN-P329b yes_no answer='No'
+1c9bc64c77	Is it false that ice is cold?
+#	GEN-P329b-p yes_no answer='No'
+264728b49c	Would it be wrong to say that ice is cold?
+#	GEN-P330a yes_no answer='Yes'
+2f6c60f286	Is it true that 3 is greater than 2?
+#	GEN-P330a-p yes_no answer='Yes'
+e91a3cfebb	Is it correct that 3 is larger than 2?
+#	GEN-P331a true_false answer='True'
+b908e1cd76	If I have more apples than you, then you have fewer apples than I do.
+#	GEN-P331a-p true_false answer='True'
+63d69fc0e7	Suppose I have more apples than you. Then you have fewer apples than I have.
+#	GEN-P331b true_false answer='False'
+2c72171a27	If I have more apples than you, then you have more apples than I do.
+#	GEN-P331b-p true_false answer='False'
+581cddf3af	Suppose I have more apples than you. Then you have more apples than I have.
+#	GEN-P332a true_false answer='True'
+043e164c2e	A towel cannot be completely soaked and completely dry at the same instant.
+#	GEN-P332a-p true_false answer='True'
+d1f87de12a	A towel cannot be fully soaked and fully dry at the very same moment.
+#	GEN-P332b true_false answer='False'
+f718ce5f43	A towel can be completely soaked and completely dry at the same instant.
+#	GEN-P332b-p true_false answer='False'
+03b0af1f58	A towel can be fully soaked and fully dry at the very same moment.
+#	GEN-P333a true_false answer='True'
+56d9695fd4	If all dogs are animals, then a dog named Max is an animal.
+#	GEN-P333a-p true_false answer='True'
+51ce1933ff	Given that all dogs are animals, a dog called Max is an animal.
+#	GEN-P333b true_false answer='False'
+9be83ef474	If all dogs are animals, then every animal is a dog.
+#	GEN-P333b-p true_false answer='False'
+b76bc744d2	Given that all dogs are animals, every animal is a dog.

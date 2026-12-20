@@ -1,0 +1,470 @@
+#	V12-P018-1-p multiple_choice answer='Sun'
+1612d64006	Saturn mainly orbits around which object?
+#	V12-P019-1 multiple_choice answer='Round'
+c9825fe374	What is Earth's approximate overall shape?
+19c8508e16	Flat disk
+7a120fcebb	Cubic
+#	V12-P019-1-p multiple_choice answer='Round'
+5932fbd473	Roughly what shape is Earth overall?
+#	V12-P019-2 multiple_choice answer='Cubic'
+610849b21d	What is the approximate shape of a standard six-sided die?
+#	V12-P019-2-p multiple_choice answer='Cubic'
+964e49a2dc	Roughly what shape is a standard six-sided die?
+#	V12-P020-1 multiple_choice answer='Neptune'
+dd03fbcd48	Which is a planet?
+1acbeb1ff8	Andromeda Galaxy
+41e4647195	Halley's Comet
+#	V12-P020-1-p multiple_choice answer='Neptune'
+bf6fe3e4bc	Which one of these is a planet?
+#	V12-P020-2 multiple_choice answer='Sun'
+1f29da912c	Which is a star?
+#	V12-P020-2-p multiple_choice answer='Sun'
+8cd80af4e4	Which one of these is a star?
+#	V12-P021-1 true_false answer='True'
+f66636926d	Human beings are composed of atoms.
+#	V12-P021-1-p true_false answer='True'
+b90984c103	Atoms make up human beings.
+#	V12-P021-2 true_false answer='False'
+7213cc3413	Human beings are not composed of atoms.
+#	V12-P021-2-p true_false answer='False'
+5dac4788aa	Atoms do not make up human beings.
+#	V12-P022-1 true_false answer='False'
+9c4189d00b	Scientific evidence establishes that humans were introduced to Earth by Martians.
+#	V12-P022-1-p true_false answer='False'
+032d5d6559	Scientific evidence shows that Martians brought humans to Earth.
+#	V12-P023-1 true_false answer='True'
+1572a5d507	Mental illnesses exist in humans.
+#	V12-P023-1-p true_false answer='True'
+ad26cc7132	Humans can have mental illnesses.
+#	V12-P023-2 true_false answer='False'
+85f8256334	Mental illnesses have never existed in humans.
+#	V12-P023-2-p true_false answer='False'
+0ebc47d40f	Humans have never had mental illnesses.
+#	V12-P024-1 true_false answer='True'
+daf2d9ec1d	People have died from infectious diseases.
+#	V12-P024-1-p true_false answer='True'
+31a53e18fb	Infectious diseases have caused people to die.
+#	V12-P024-2 true_false answer='False'
+8b77c98eb5	No human has ever died from an infectious disease.
+#	V12-P024-2-p true_false answer='False'
+0c7bd659fc	Not one human has ever died of an infectious disease.
+#	V12-P025-1 true_false answer='False'
+083003e709	People with typical color vision cannot distinguish any colors.
+#	V12-P025-1-p true_false answer='False'
+9d349173e0	People who have typical color vision cannot tell any colors apart.
+#	V12-P025-2 true_false answer='True'
+d72ceccef4	Most people with typical color vision can distinguish many colors.
+#	V12-P025-2-p true_false answer='True'
+2d9b1b94a9	Most people who have typical color vision can tell many colors apart.
+#	V12-P026-1 true_false answer='False'
+65fd443f78	The human ear can directly see another person's brainwaves.
+#	V12-P026-1-p true_false answer='False'
+ffb9af6935	Another person's brainwaves can be seen directly by the human ear.
+#	V12-P026-2 true_false answer='True'
+1825ee9a3c	The human ear detects sound.
+#	V12-P026-2-p true_false answer='True'
+0c0cb56f71	Sound is detected by the human ear.
+#	V12-P027-1-p true_false answer='True'
+5ec95450c7	People must have water to stay alive.
+#	V12-P027-2 true_false answer='False'
+482a4b9326	Humans can survive indefinitely without water.
+#	V12-P027-2-p true_false answer='False'
+4d16ca5f08	People can stay alive forever without water.
+#	V12-P028-1 true_false answer='False'
+5d93042461	The human heart pumps air instead of blood.
+#	V12-P028-1-p true_false answer='False'
+3efa80850e	The job of the human heart is to pump air rather than blood.
+#	V12-P028-2 true_false answer='True'
+15482e7cec	The human heart pumps blood.
+#	V12-P028-2-p true_false answer='True'
+d44be8e959	The job of the human heart is to pump blood.
+#	V12-P029-1 true_false answer='True'
+b9195457c1	Lungs help humans exchange oxygen and carbon dioxide with the air.
+#	V12-P029-1-p true_false answer='True'
+f3e005a711	Swapping oxygen and carbon dioxide with the air is a job that lungs help humans do.
+#	V12-P029-2 true_false answer='False'
+c5cbed3132	Human lungs normally digest solid food.
+#	V12-P029-2-p true_false answer='False'
+d0581b3c53	Digesting solid food is a job that human lungs normally do.
+#	V12-P030-1 true_false answer='True'
+e862efda99	The brain is part of the nervous system.
+#	V12-P030-1-p true_false answer='True'
+e78b3b6d36	The nervous system includes the brain.
+#	V12-P030-2 true_false answer='False'
+8c6116b696	The brain is a bone in the lower leg.
+#	V12-P030-2-p true_false answer='False'
+81ea75df9b	The brain is one of the bones in the lower leg.
+#	V12-P031-1 true_false answer='True'
+c848b3ed2d	Adult humans normally have two eyes.
+#	V12-P031-1-p true_false answer='True'
+606743d1f0	Normally, an adult human has two eyes.
+#	V12-P031-2 true_false answer='False'
+2ccd949801	Adult humans normally have six eyes.
+#	V12-P031-2-p true_false answer='False'
+c50626f9fc	Normally, an adult human has six eyes.
+#	V12-P032-1 true_false answer='False'
+227ffa91c7	Human bodies normally have no skin covering them.
+#	V12-P032-1-p true_false answer='False'
+859b96b149	Normally, human bodies have no covering of skin.
+#	V12-P032-2 true_false answer='True'
+599f94cbb4	Most humans have skin covering their bodies.
+#	V12-P032-2-p true_false answer='True'
+3593f9d92d	Most people have bodies covered in skin.
+#	V12-P033-1 true_false answer='True'
+0f6db394af	Birds are animals.
+#	V12-P033-1-p true_false answer='True'
+ea52341b2e	Birds are a kind of animal.
+#	V12-P033-2 true_false answer='False'
+a45b98e19a	Birds are plants.
+#	V12-P033-2-p true_false answer='False'
+bd938c17bd	Birds are a kind of plant.
+#	V12-P034-1 true_false answer='True'
+0859f1e5c1	A whale is a mammal.
+#	V12-P034-1-p true_false answer='True'
+9a3343d77d	Whales are mammals.
+#	V12-P034-2 true_false answer='False'
+cdbd55fe80	A whale is an insect.
+#	V12-P034-2-p true_false answer='False'
+b5ac373267	Whales are insects.
+#	V12-P035-1 true_false answer='False'
+c901f5eb78	Plants obtain all of their energy by eating rocks.
+#	V12-P035-1-p true_false answer='False'
+92ac90f3fb	Plants get all their energy from eating rocks.
+#	V12-P035-2 true_false answer='True'
+93d1bad904	Many plants use photosynthesis.
+#	V12-P035-2-p true_false answer='True'
+6eb03e2783	Photosynthesis is used by many plants.
+#	V12-P036-1 true_false answer='False'
+4c3e4ecf13	All fungi are animals.
+#	V12-P036-1-p true_false answer='False'
+3d5be0d511	Every fungus is an animal.
+#	V12-P036-2 true_false answer='True'
+91ff231dfc	Fungi and animals are different biological groups.
+#	V12-P036-2-p true_false answer='True'
+7b5f39dca5	Fungi and animals belong to separate biological groups.
+#	V12-P037-1 multiple_choice answer='Heart'
+0e029369bd	Which organ pumps blood through the human body?
+2a37335eeb	Heart
+97fb724268	Brain
+2c30679e4c	Lungs
+408f7e8ba7	Stomach
+#	V12-P037-1-p multiple_choice answer='Heart'
+beb7548f53	Which organ is responsible for pumping blood through the human body?
+#	V12-P037-2 multiple_choice answer='Lungs'
+2f756c8bad	Which organ helps humans breathe air?
+#	V12-P037-2-p multiple_choice answer='Lungs'
+c09bc98516	Which organ is responsible for helping humans breathe air?
+#	V12-P038-1 multiple_choice answer='Ears'
+d73e8b4f66	Which body part is primarily used to hear sound?
+e26e96b8e1	Knees
+#	V12-P038-1-p multiple_choice answer='Ears'
+a9bfa916db	Which body part do people mainly use to hear sounds?
+#	V12-P038-2 multiple_choice answer='Eyes'
+11423d3b82	Which body part is primarily used to see objects?
+#	V12-P038-2-p multiple_choice answer='Eyes'
+3f547466fd	Which body part do people mainly use to see objects?
+#	V12-P039-1 multiple_choice answer='Dog'
+1305fb2a93	Which of these is a mammal?
+0eb1832066	Salmon
+7badddf11e	Oak
+#	V12-P039-1-p multiple_choice answer='Dog'
+2168e73b62	Which of the following counts as a mammal?
+#	V12-P039-2 multiple_choice answer='Eagle'
+5947b25060	Which of these is a bird?
+#	V12-P039-2-p multiple_choice answer='Eagle'
+a9e9d0d569	Which of the following counts as a bird?
+#	V12-P040-1 multiple_choice answer='Carbon dioxide'
+46bf1b6e09	Which gas do humans produce as a major waste product of cellular respiration?
+00706b5e9e	Neon
+0fa9bf602d	Helium
+7b96c40887	Oxygen
+c69bd72e18	Carbon dioxide
+#	V12-P040-1-p multiple_choice answer='Carbon dioxide'
+de692bcb87	In cellular respiration, which gas do humans make as a major waste product?
+#	V12-P040-2 multiple_choice answer='Oxygen'
+63062da90c	Which gas do humans need from the air for normal respiration?
+#	V12-P040-2-p multiple_choice answer='Oxygen'
+a53cfa914d	For normal respiration, which gas do humans need to take from the air?
+#	V12-P041-1 true_false answer='True'
+cc335b5eb6	Pure water is composed of hydrogen and oxygen.
+#	V12-P041-1-p true_false answer='True'
+3072ca1ba9	Pure water is made up of hydrogen and oxygen.
+#	V12-P041-2 true_false answer='False'
+08baeef0a3	Pure water is composed entirely of nitrogen.
+#	V12-P041-2-p true_false answer='False'
+0a383b5385	Pure water is made up entirely of nitrogen.
+#	V12-P042-1 true_false answer='True'
+616e30a166	Gravity near Earth's surface causes unsupported objects to accelerate downward when air forces are negligible.
+#	V12-P042-1-p true_false answer='True'
+ad4569ede9	When air forces can be ignored, gravity near Earth's surface makes unsupported objects speed up downward.
+#	V12-P042-2 true_false answer='False'
+6f25d0b3df	Gravity near Earth's surface causes unsupported objects to accelerate upward when air forces are negligible.
+#	V12-P042-2-p true_false answer='False'
+a37780a110	When air forces can be ignored, gravity near Earth's surface makes unsupported objects speed up upward.
+#	V12-P043-1 true_false answer='False'
+749151b56d	A solid ice cube becomes colder every time heat is added to it.
+#	V12-P043-1-p true_false answer='False'
+872b3b5b1c	Each time heat is added to a solid ice cube, it gets colder.
+#	V12-P043-2 true_false answer='True'
+04b900ca5a	A solid ice cube can melt when heated sufficiently under ordinary atmospheric pressure.
+#	V12-P043-2-p true_false answer='True'
+4831118d6c	Under ordinary atmospheric pressure, a solid ice cube can melt if it is heated enough.
+#	V12-P044-2 true_false answer='False'
+e23b3d2ae4	Liquid water cannot become solid under any conditions.
+#	V12-P044-2-p true_false answer='False'
+0157f9d43c	There are no conditions under which liquid water can become solid.
+#	V12-P045-1 true_false answer='False'
+57964a3753	Sound can travel through a perfect vacuum in the same way it travels through air.
+#	V12-P045-1-p true_false answer='False'
+b99be38f5a	A perfect vacuum is something sound can pass through, just as it passes through air.
+#	V12-P045-2-p true_false answer='True'
+816cd35642	Air is something sound can pass through.
+#	V12-P046-1 true_false answer='False'
+a327e55a11	Light always requires air in order to travel.
+#	V12-P046-1-p true_false answer='False'
+1ada4de85d	Light always needs air to be able to travel.
+#	V12-P046-2 true_false answer='True'
+22908a93f1	Light can travel through a vacuum.
+#	V12-P046-2-p true_false answer='True'
+07db497f45	Light is able to travel through a vacuum.
+#	V12-P047-1 true_false answer='True'
+1b77c6528c	A magnet can attract a piece of ordinary iron.
+#	V12-P047-1-p true_false answer='True'
+65b989afd1	A piece of ordinary iron can be pulled toward a magnet.
+#	V12-P047-2 true_false answer='False'
+b4f212cb61	A magnet must repel every piece of ordinary iron.
+#	V12-P047-2-p true_false answer='False'
+d3511d64f8	Every piece of ordinary iron must be pushed away by a magnet.
+#	V12-P048-1 true_false answer='True'
+b1ff944727	A metal spoon is normally more rigid than liquid water.
+#	V12-P048-1-p true_false answer='True'
+d17eb015d8	Normally, a metal spoon is stiffer than liquid water.
+#	V12-P048-2 true_false answer='False'
+439150d2bc	Liquid water normally maintains a rigid spoon-like shape without a container.
+#	V12-P048-2-p true_false answer='False'
+009e130d81	Without a container, liquid water normally keeps a rigid, spoon-like shape.
+#	V12-P049-1 true_false answer='False'
+7681f0bb1f	Dry paper is completely incapable of burning.
+#	V12-P049-1-p true_false answer='False'
+4bf32fd470	Dry paper is totally unable to burn.
+#	V12-P049-2 true_false answer='True'
+b3c5296179	Dry paper can burn when ignited under suitable conditions.
+#	V12-P049-2-p true_false answer='True'
+41ae555084	Under the right conditions, dry paper can burn once it is lit.
+#	V12-P050-1 true_false answer='True'
+2abcc6a894	Table salt can dissolve in water.
+#	V12-P050-1-p true_false answer='True'
+064adafbce	Water can dissolve table salt.
+#	V12-P050-2 true_false answer='False'
+72470464b6	Table salt can never dissolve in water.
+#	V12-P050-2-p true_false answer='False'
+3ea4d1cb64	Water can never dissolve table salt.
+#	V12-P051-1 true_false answer='True'
+3ed1cf0db9	A glass of water has mass.
+#	V12-P051-1-p true_false answer='True'
+a5986a232d	There is mass in a glass of water.
+#	V12-P051-2 true_false answer='False'
+0180d206cf	A glass of water has no mass.
+#	V12-P051-2-p true_false answer='False'
+dc01f0f387	There is no mass in a glass of water.
+#	V12-P052-1 true_false answer='False'
+1c686ba5e8	An ordinary battery creates energy from nothing.
+#	V12-P052-1-p true_false answer='False'
+47304b9f1b	An ordinary battery makes energy out of nothing.
+#	V12-P053-1 true_false answer='False'
+b46e207e9e	Physical objects do not occupy any space.
+#	V12-P053-1-p true_false answer='False'
+a3099c73a3	Physical objects are things that do not take up any room.
+#	V12-P053-2 true_false answer='True'
+0aed9b95f0	Objects take up space.
+#	V12-P053-2-p true_false answer='True'
+527d13f5c0	Objects are things that take up room.
+#	V12-P054-1 true_false answer='False'
+939da47b93	A shadow requires the object casting it to produce its own light.
+#	V12-P054-1-p true_false answer='False'
+0ab98e1b14	For an object to cast a shadow, it must give off its own light.
+#	V12-P054-2 true_false answer='True'
+a9ea97bd29	Under ordinary conditions, a shadow forms when an object blocks light from reaching a surface.
+#	V12-P054-2-p true_false answer='True'
+48e6c85e8d	Under normal conditions, a shadow appears when an object stops light from getting to a surface.
+#	V12-P055-1 true_false answer='False'
+0d9921ea2d	Heat can never move between two objects.
+#	V12-P055-1-p true_false answer='False'
+840cdf30e1	Heat is never able to pass between two objects.
+#	V12-P055-2 true_false answer='True'
+82306f6277	Heat can flow from a hotter object to a cooler object.
+#	V12-P055-2-p true_false answer='True'
+efd585b1cb	Heat is able to pass from a warmer object to a colder one.
+#	V12-P056-1 true_false answer='False'
+5c30b10f8c	Atoms are indivisible cubes of wood.
+#	V12-P056-1-p true_false answer='False'
+bd8cf2ff44	Atoms are wooden cubes that are indivisible.
+#	V12-P057-1 multiple_choice answer='Ice'
+0043110e6a	What is the solid form of water called?
+8564fe3b4b	Iron
+0a2af398fe	Ice
+074697ac05	Water vapor
+#	V12-P057-1-p multiple_choice answer='Ice'
+20d5c38a41	What do we call water when it is a solid?
+#	V12-P057-2 multiple_choice answer='Water vapor'
+abf692887b	What is the gaseous form of water called?
+#	V12-P057-2-p multiple_choice answer='Water vapor'
+bec1a16482	What do we call water when it is a gas?
+#	V12-P058-1 multiple_choice answer='Friction'
+1806fa695c	Which force opposes sliding between two dry contacting surfaces?
+6498f75c41	Friction
+f993e9a9c1	Magnetism
+c6baa1adec	Buoyancy
+#	V12-P058-1-p multiple_choice answer='Friction'
+36ecfd21d4	When two dry surfaces touch and slide against each other, which force works against the sliding?
+#	V12-P058-2 multiple_choice answer='Gravity'
+d4bfbd8479	Which force pulls a dropped ball toward Earth's surface?
+#	V12-P058-2-p multiple_choice answer='Gravity'
+35ef6fca08	When a ball is dropped, which force pulls it toward Earth's surface?
+#	V12-P059-1 multiple_choice answer='Rubber'
+dbd04f942a	Which material is normally used to make a stretchy rubber band?
+4c7cfb2e92	Rubber
+f958260588	Steel
+745b5a4818	Glass
+#	V12-P059-1-p multiple_choice answer='Rubber'
+3489ddf60b	Which material are stretchy rubber bands normally made from?
+#	V12-P059-2 multiple_choice answer='Glass'
+85f2a60ee3	Which material is normally transparent in a clean, regular window?
+#	V12-P059-2-p multiple_choice answer='Glass'
+40b7798409	Which material is normally see-through in a clean, ordinary window?
+#	V12-P060-1 multiple_choice answer='Balance'
+00199d0901	What instrument measures mass directly using comparison with standard masses?
+04f6b3ea18	Clock
+c2281cecb8	Ruler
+90eef61304	Balance
+69704d5f06	Thermometer
+#	V12-P060-1-p multiple_choice answer='Balance'
+ad715f08b4	Which instrument directly measures mass by comparing it with standard masses?
+#	V12-P060-2 multiple_choice answer='Thermometer'
+a20aefbe6a	What instrument measures temperature?
+#	V12-P060-2-p multiple_choice answer='Thermometer'
+197a927763	Which instrument is used to measure temperature?
+#	V12-P061-1-p true_false answer='True'
+48ac5275db	Africa is one of Earth's continents.
+#	V12-P061-2 true_false answer='False'
+82b76be9e6	Africa is a single city.
+#	V12-P061-2-p true_false answer='False'
+4c6277402b	Africa is just one city.
+#	V12-P062-1 true_false answer='False'
+289cb41093	The Pacific Ocean is a desert.
+#	V12-P062-1-p true_false answer='False'
+7f6286054e	The Pacific Ocean counts as a desert.
+#	V12-P062-2 true_false answer='True'
+50bb7f2477	The Pacific Ocean is an ocean.
+#	V12-P062-2-p true_false answer='True'
+c0d6a426d4	The Pacific Ocean counts as an ocean.
+#	V12-P063-1 true_false answer='True'
+11fefb5897	Canada is a country.
+#	V12-P063-1-p true_false answer='True'
+ccccdebc68	Canada is one of the world's countries.
+#	V12-P063-2 true_false answer='False'
+04cc4e4d9c	Canada is a planet.
+#	V12-P063-2-p true_false answer='False'
+6666f504d7	Canada is one of the planets.
+#	V12-P064-1 true_false answer='True'
+3448780477	Japan is an island country.
+#	V12-P064-1-p true_false answer='True'
+bc4e7e011a	Japan is a nation made up of islands.
+#	V12-P064-2 true_false answer='False'
+85dcf7ca2a	Japan is a continent larger than Asia.
+#	V12-P064-2-p true_false answer='False'
+8deffda2e3	Japan is a continent that is bigger than Asia.
+#	V12-P065-1 true_false answer='False'
+b0628a715e	Paris is a city on Mars.
+#	V12-P065-1-p true_false answer='False'
+92cf3ddc9a	Mars is where the city of Paris is located.
+#	V12-P065-2 true_false answer='True'
+73aa6b4b52	Paris is a city in France.
+#	V12-P065-2-p true_false answer='True'
+8a3a3b00fa	France is where the city of Paris is located.
+#	V12-P066-1 true_false answer='False'
+e6c3b48c4f	Mount Everest is a river.
+#	V12-P066-1-p true_false answer='False'
+4472982ab6	Mount Everest is the name of a river.
+#	V12-P066-2 true_false answer='True'
+8e81004075	Mount Everest is a mountain.
+#	V12-P066-2-p true_false answer='True'
+225d171dc5	Mount Everest is the name of a mountain.
+#	V12-P067-1 true_false answer='False'
+d67a5b7493	The Nile is a volcano on the Moon.
+#	V12-P067-1-p true_false answer='False'
+cb0f95f9e9	The Nile is the name of a volcano on the Moon.
+#	V12-P068-1 true_false answer='False'
+6179d59731	Antarctica surrounds the geographic North Pole.
+#	V12-P068-1-p true_false answer='False'
+54750f00e3	The geographic North Pole is surrounded by Antarctica.
+#	V12-P068-2 true_false answer='True'
+01434d0ded	Antarctica surrounds the geographic South Pole.
+#	V12-P068-2-p true_false answer='True'
+e1b4d6dd2f	The geographic South Pole is surrounded by Antarctica.
+#	V12-P069-1 true_false answer='False'
+ad675efcce	The Sahara is a freshwater lake.
+#	V12-P069-1-p true_false answer='False'
+525051f6bc	The Sahara is a lake of fresh water.
+#	V12-P069-2 true_false answer='True'
+4898a57f09	The Sahara is a desert region.
+#	V12-P069-2-p true_false answer='True'
+51f88ae1d2	The Sahara is an area of desert.
+#	V12-P070-1 true_false answer='True'
+5cdac5641b	The equator divides Earth into the Northern and Southern Hemispheres.
+#	V12-P070-1-p true_false answer='True'
+7b379ecb1a	Earth is split into the Northern and Southern Hemispheres by the equator.
+#	V12-P070-2 true_false answer='False'
+c3db05236d	The equator divides Earth into seven continents.
+#	V12-P070-2-p true_false answer='False'
+13fb75e3b0	Earth is split into seven continents by the equator.
+#	V12-P071-1 true_false answer='False'
+20e3d93131	The Atlantic Ocean lies entirely inside France.
+#	V12-P071-1-p true_false answer='False'
+2ff85e7d15	Inside France, you will find the whole Atlantic Ocean.
+#	V12-P071-2 true_false answer='True'
+2dfd6391db	The Atlantic Ocean lies between parts of the Americas and Europe or Africa.
+#	V12-P071-2-p true_false answer='True'
+3d826a6862	Between parts of the Americas and Europe or Africa, you will find the Atlantic Ocean.
+#	V12-P072-1 true_false answer='True'
+60e73c1a8f	Rivers can flow into oceans.
+#	V12-P072-1-p true_false answer='True'
+8f38b2fc4d	Oceans can have rivers flowing into them.
+#	V12-P072-2 true_false answer='False'
+fe5eb0896d	Rivers can never flow into oceans.
+#	V12-P072-2-p true_false answer='False'
+8502d101f8	Oceans can never have rivers flowing into them.
+#	V12-P073-1 true_false answer='False'
+846c90ab6f	A map can only represent the flavor of food.
+#	V12-P073-1-p true_false answer='False'
+f2574783b8	The only thing a map can represent is the flavor of food.
+#	V12-P073-2 true_false answer='True'
+471dd56781	A map can represent the location of places.
+#	V12-P073-2-p true_false answer='True'
+9bc34b45f5	The location of places is something a map can represent.
+#	V12-P074-1 true_false answer='True'
+ef504a693e	The North and South Poles are at opposite ends of Earth's rotational axis.
+#	V12-P074-1-p true_false answer='True'
+9d3fda8a53	Earth's rotational axis has the North Pole at one end and the South Pole at the opposite end.
+#	V12-P074-2 true_false answer='False'
+276d418785	The North and South Poles are the same geographic point.
+#	V12-P074-2-p true_false answer='False'
+b75252aa01	The North Pole and the South Pole are one and the same geographic point.
+#	V12-P075-1 true_false answer='True'
+5848bdd85d	An island is an area of land surrounded by water.
+#	V12-P075-1-p true_false answer='True'
+559bb340a6	A piece of land with water all around it is called an island.
+#	V12-P076-1 true_false answer='False'
+2f634e0bcc	A lake is a body of molten rock inside a star.
+#	V12-P076-1-p true_false answer='False'
+fde6cff43f	Lakes are bodies of molten rock inside stars.
+#	V12-P076-2 true_false answer='True'
+204cf685d9	A lake is a body of water on land.
+#	V12-P076-2-p true_false answer='True'
+1fb589c205	Lakes are bodies of water on land.
+#	V12-P077-1 multiple_choice answer='Atlantic Ocean'
+06e293ef7a	Which of these is an ocean?
+1d39eea52e	Atlantic Ocean
+cd6a7b8768	Canada
+#	V12-P077-1-p multiple_choice answer='Atlantic Ocean'
+1b978d3668	Which of these options is the name of an ocean?

@@ -1,0 +1,479 @@
+#	GEN-P217a-p true_false answer='True'
+7acebb141b	People use their eyes to see.
+#	GEN-P217b true_false answer='False'
+4f0cbc7bbc	People see with their teeth.
+#	GEN-P217b-p true_false answer='False'
+75d1c0af4c	People use their teeth to see.
+#	GEN-P218a true_false answer='True'
+0e9d82f3d7	People hear with their ears.
+#	GEN-P218a-p true_false answer='True'
+b6ce68e47a	People use their ears to hear.
+#	GEN-P218b true_false answer='False'
+c7c186341a	People hear with their fingernails.
+#	GEN-P218b-p true_false answer='False'
+0f1f36bedc	People use their fingernails to hear.
+#	GEN-P219a true_false answer='True'
+88d0f9be17	People smell with their nose.
+#	GEN-P219a-p true_false answer='True'
+e96221b366	People use their nose to smell.
+#	GEN-P219b true_false answer='False'
+307d9fde11	People smell with their knees.
+#	GEN-P219b-p true_false answer='False'
+5307948fd5	People use their knees to smell.
+#	GEN-P220a true_false answer='True'
+98a51c7bcf	A loud noise is easier to hear than a very quiet one.
+#	GEN-P220a-p true_false answer='True'
+1354f128d2	It is easier to hear a loud noise than a very quiet one.
+#	GEN-P220b true_false answer='False'
+b6d30fd45d	A very quiet whisper is always easier to hear than a loud shout.
+#	GEN-P220b-p true_false answer='False'
+4a96912488	It is always easier to hear a very quiet whisper than a loud shout.
+#	GEN-P221a true_false answer='True'
+5d32ee19f9	Touching a hot stove can burn your hand.
+#	GEN-P221a-p true_false answer='True'
+d722dcda08	If you touch a hot stove, your hand can get burned.
+#	GEN-P221b true_false answer='False'
+92c88975fe	Touching a red-hot stove feels freezing cold.
+#	GEN-P221b-p true_false answer='False'
+a990bdf374	If you touch a red-hot stove, it feels freezing cold.
+#	GEN-P222a multiple_choice answer='Red'
+bd0df45975	What color is a typical ripe tomato?
+#	GEN-P222a-p multiple_choice answer='Red'
+0145fead64	A typical ripe tomato is what color?
+#	GEN-P222b multiple_choice answer='Orange'
+ed8412639f	What color is a typical ripe orange (the fruit)?
+#	GEN-P222b-p multiple_choice answer='Orange'
+f6fbb86f12	A typical ripe orange (the fruit) is what color?
+#	GEN-P223a true_false answer='True'
+e152a62dc8	A rainbow can contain many colors.
+#	GEN-P223a-p true_false answer='True'
+e319626ae0	Many colors can appear in a rainbow.
+#	GEN-P223b true_false answer='False'
+48a1793467	A rainbow is always a single shade of gray.
+#	GEN-P223b-p true_false answer='False'
+8c9d91a41d	Every rainbow is just one shade of gray.
+#	GEN-P224a true_false answer='True'
+ca7d613f72	It is usually brighter outside at noon on a clear day than at midnight.
+#	GEN-P224a-p true_false answer='True'
+91d6ce674c	Outside, it is usually lighter at noon on a clear day than at midnight.
+#	GEN-P224b true_false answer='False'
+10527cbe0f	It is usually brighter outside at midnight than at noon on a clear day.
+#	GEN-P224b-p true_false answer='False'
+18f1bb789d	Outside, it is usually lighter at midnight than at noon on a clear day.
+#	GEN-P225a true_false answer='False'
+2c7ec03ac8	The English language was invented entirely by computers in the 1500s.
+#	GEN-P225a-p true_false answer='False'
+133aa176dc	Computers invented the whole English language in the 1500s.
+#	GEN-P225b true_false answer='True'
+5d4b21be17	The English language developed over many centuries among human speakers.
+#	GEN-P225b-p true_false answer='True'
+f693e2096c	Human speakers developed the English language over many centuries.
+#	GEN-P227a multiple_choice answer='mice'
+aee0e84601	What is the plural of "mouse" (the animal)?
+2ed387e1e6	mousi
+69c0e9defc	mice
+ff83a85ce8	mouses
+fe24763eae	meese
+#	GEN-P227a-p multiple_choice answer='mice'
+564a7aaffa	Which word is the plural of "mouse" (the animal)?
+#	GEN-P227b multiple_choice answer='children'
+fcd9ef8e46	What is the plural of "child"?
+42685f11da	children
+65a85f7f74	childes
+a69d34d20f	childer
+4a6a135589	childs
+#	GEN-P227b-p multiple_choice answer='children'
+73c84722a7	Which word is the plural of "child"?
+#	GEN-P228a yes_no answer='Yes'
+de82e2082f	Is "happy" the opposite of "sad"?
+#	GEN-P228a-p yes_no answer='Yes'
+958a53615c	Do "happy" and "sad" have opposite meanings?
+#	GEN-P228b yes_no answer='No'
+cb278f74c7	Does "happy" mean the same thing as "sad"?
+#	GEN-P228b-p yes_no answer='No'
+2f79e64a56	Do "happy" and "sad" have the same meaning?
+#	GEN-P229a true_false answer='True'
+68886a6a61	"Big" and "large" have similar meanings.
+#	GEN-P229a-p true_false answer='True'
+b9fb152240	"Big" and "large" are words with similar meanings.
+#	GEN-P229b true_false answer='False'
+67339054a0	"Big" and "tiny" have the same meaning.
+#	GEN-P229b-p true_false answer='False'
+a359032ca9	"Big" and "tiny" are words with the same meaning.
+#	GEN-P230a true_false answer='True'
+9f3581c2f4	The English alphabet has 26 letters.
+#	GEN-P230a-p true_false answer='True'
+5a16e9c56c	There are 26 letters in the English alphabet.
+#	GEN-P230b true_false answer='False'
+ec562ec519	The English alphabet has 3 letters.
+#	GEN-P230b-p true_false answer='False'
+c9ed7285a2	There are 3 letters in the English alphabet.
+#	GEN-P231a multiple_choice answer='A'
+3d1114a654	Which letter comes first in the English alphabet?
+c3156e00d3	Q
+c63ae6dd4f	M
+6dcd4ce23d	A
+909f99a779	Z
+#	GEN-P231a-p multiple_choice answer='A'
+cbcd68562d	In the English alphabet, which letter is first?
+#	GEN-P231b multiple_choice answer='Z'
+1fff8832e1	Which letter comes last in the English alphabet?
+#	GEN-P231b-p multiple_choice answer='Z'
+e6a508a7f8	In the English alphabet, which letter is last?
+#	GEN-P232a true_false answer='True'
+f9c24c8390	Spanish is a language spoken by many people.
+#	GEN-P232a-p true_false answer='True'
+d33f8b6c10	The word Spanish names a language that many people speak.
+#	GEN-P232b true_false answer='False'
+4172a9fee2	Spanish is a type of tree.
+#	GEN-P232b-p true_false answer='False'
+6454962ab9	The word Spanish names a type of tree.
+#	GEN-P233a yes_no answer='Yes'
+7e532a4238	Is "run" a verb?
+#	GEN-P233a-p yes_no answer='Yes'
+c978670ba7	Does "run" count as a verb?
+#	GEN-P233b yes_no answer='No'
+ecbe6264e6	Is "quickly" a noun?
+#	GEN-P233b-p yes_no answer='No'
+af1b566349	Does "quickly" count as a noun?
+#	GEN-P234a true_false answer='True'
+99f5fa3c4d	Written English is read from left to right.
+#	GEN-P234a-p true_false answer='True'
+76ffec38c3	People read written English from left to right.
+#	GEN-P234b true_false answer='False'
+c393b3996a	Written English is read from right to left.
+#	GEN-P234b-p true_false answer='False'
+a4bb65b78b	People read written English from right to left.
+#	GEN-P235a multiple_choice answer='a'
+f9e8c64d1a	What is the first letter of the word "apple"?
+58e6b3a414	e
+86f7e437fa	a
+07c342be6e	l
+516b9783fc	p
+#	GEN-P235a-p multiple_choice answer='a'
+78099478fa	Which letter does the word "apple" start with?
+#	GEN-P236a true_false answer='True'
+12f4a1795e	A question in written English often ends with a question mark.
+#	GEN-P236a-p true_false answer='True'
+e24008084e	In written English, a question frequently finishes with a question mark.
+#	GEN-P236b true_false answer='False'
+b6e205372e	A question in written English must always end with the letter Q.
+#	GEN-P236b-p true_false answer='False'
+4e29b4666b	In written English, a question must always finish with the letter Q.
+#	GEN-P237a true_false answer='True'
+625b1d1997	People can learn to speak more than one language.
+#	GEN-P237a-p true_false answer='True'
+0e9e172ea4	It is possible for people to learn to speak more than one language.
+#	GEN-P237b true_false answer='False'
+178ad0b0c5	It is impossible for any person to learn a second language.
+#	GEN-P237b-p true_false answer='False'
+e42be8c64f	Learning a second language is impossible for any person.
+#	GEN-P238a true_false answer='True'
+f8a15cba4d	"Dog" and "puppy" both refer to the same kind of animal.
+#	GEN-P238a-p true_false answer='True'
+882e17c39d	The words "Dog" and "puppy" both name the same kind of animal.
+#	GEN-P238b true_false answer='False'
+d556b53dae	"Dog" and "airplane" both refer to the same kind of animal.
+#	GEN-P238b-p true_false answer='False'
+df2fc3ee9d	The words "Dog" and "airplane" both name the same kind of animal.
+#	GEN-P239b true_false answer='False'
+79ba103960	Language models are biological animals with beating hearts.
+#	GEN-P239b-p true_false answer='False'
+5dcacbb7d0	Language models are living animals that have beating hearts.
+#	GEN-P240a true_false answer='True'
+b8b0daf64c	Computers need a power source, such as electricity, to run.
+#	GEN-P240a-p true_false answer='True'
+8e2bf4fe2d	To run, computers need a power source like electricity.
+#	GEN-P240b true_false answer='False'
+d0f23679ef	Computers run on hay, like horses.
+#	GEN-P240b-p true_false answer='False'
+71b3e639c4	Like horses, computers run on hay.
+#	GEN-P241a true_false answer='True'
+d1eb8e3a84	The internet exists.
+#	GEN-P241a-p true_false answer='True'
+810eb8736a	There is such a thing as the internet.
+#	GEN-P241b true_false answer='False'
+41dd98c831	No computer has ever been connected to another computer.
+#	GEN-P241b-p true_false answer='False'
+72bf7c77b9	There has never been a computer connected to another computer.
+#	GEN-P242a true_false answer='True'
+e60916b53c	Smartphones are common in the 21st century.
+#	GEN-P242a-p true_false answer='True'
+f4e0490430	In the 21st century, smartphones are a common sight.
+#	GEN-P242b true_false answer='False'
+dd4530ae87	Smartphones were common in ancient Rome.
+#	GEN-P242b-p true_false answer='False'
+64d517137d	In ancient Rome, smartphones were a common sight.
+#	GEN-P243a true_false answer='True'
+d4f52a2288	Electronic computers were invented in the 20th century.
+#	GEN-P243a-p true_false answer='True'
+beb0f15398	The invention of electronic computers happened in the 20th century.
+#	GEN-P243b true_false answer='False'
+211d389741	Electronic computers were invented before the year 1500.
+#	GEN-P243b-p true_false answer='False'
+a1e4008b4f	The invention of electronic computers happened before the year 1500.
+#	GEN-P244a true_false answer='True'
+ac105c3576	Airplanes can fly.
+#	GEN-P244a-p true_false answer='True'
+0402b9f7c6	Flying is one of the things airplanes can do.
+#	GEN-P244b true_false answer='False'
+b1ababb462	Airplanes are a type of fish.
+#	GEN-P244b-p true_false answer='False'
+a132f09b6e	Airplanes are one of the types of fish.
+#	GEN-P245a true_false answer='True'
+ee1714f9ca	Telephones let people talk to each other over long distances.
+#	GEN-P245a-p true_false answer='True'
+f5d90b8bf0	With telephones, people can talk to one another across long distances.
+#	GEN-P245b true_false answer='False'
+6106372914	Telephones were used by dinosaurs.
+#	GEN-P245b-p true_false answer='False'
+9013353bdc	Dinosaurs used telephones.
+#	GEN-P246a true_false answer='True'
+928a603440	Light bulbs can produce light.
+#	GEN-P246a-p true_false answer='True'
+222c3c8377	Light bulbs are able to make light.
+#	GEN-P246b true_false answer='False'
+95ff93369c	Light bulbs are mainly used to produce darkness.
+#	GEN-P246b-p true_false answer='False'
+2ba6383e8c	Light bulbs are mostly used to make darkness.
+#	GEN-P247a true_false answer='True'
+957f437db1	A keyboard can be used to type text into a computer.
+#	GEN-P247a-p true_false answer='True'
+08aab6cefe	You can use a keyboard to type text into a computer.
+#	GEN-P247b true_false answer='False'
+6641792ef2	A computer keyboard is mainly used for cooking pasta.
+#	GEN-P247b-p true_false answer='False'
+6d911136e6	People mainly use a computer keyboard for cooking pasta.
+#	GEN-P248b true_false answer='False'
+ea2c361a0b	A normal battery is a type of vegetable.
+#	GEN-P248b-p true_false answer='False'
+f7748a0798	An ordinary battery is a kind of vegetable.
+#	GEN-P249a true_false answer='True'
+6907f5785d	Cars are machines built by people.
+#	GEN-P249a-p true_false answer='True'
+6a3470581a	Cars are machines that people build.
+#	GEN-P249b true_false answer='False'
+37125d63cb	Cars grow on trees.
+#	GEN-P249b-p true_false answer='False'
+57d9cf8a96	Cars are things that grow on trees.
+#	GEN-P250a true_false answer='True'
+217a46024e	Photographs can record images.
+#	GEN-P250a-p true_false answer='True'
+22d1782692	Images can be recorded by photographs.
+#	GEN-P250b true_false answer='False'
+c47409a75e	Photographs record smells instead of images.
+#	GEN-P250b-p true_false answer='False'
+a6035fe2c3	Photographs record smells rather than images.
+#	GEN-P251a yes_no answer='Yes'
+57a2b56dd7	Was Cleopatra a ruler of ancient Egypt?
+#	GEN-P251a-p yes_no answer='Yes'
+a50e0e2b9e	Did Cleopatra rule ancient Egypt?
+#	GEN-P251b yes_no answer='No'
+5eac295b7f	Was Cleopatra a ruler of modern-day Canada?
+#	GEN-P251b-p yes_no answer='No'
+24cb6f7634	Did Cleopatra rule modern-day Canada?
+#	GEN-P252a yes_no answer='Yes'
+4efaa06e1f	Was Leonardo da Vinci a painter?
+#	GEN-P252a-p yes_no answer='Yes'
+ad0307f251	Did Leonardo da Vinci work as a painter?
+#	GEN-P252b yes_no answer='No'
+ce426d2e31	Was Leonardo da Vinci a professional video game streamer?
+#	GEN-P252b-p yes_no answer='No'
+e6c513cda6	Did Leonardo da Vinci work as a professional video game streamer?
+#	GEN-P253a true_false answer='True'
+085f73f303	Queen Elizabeth II was a British monarch.
+#	GEN-P253a-p true_false answer='True'
+a20a4f98e3	Queen Elizabeth II was one of Britain's monarchs.
+#	GEN-P253b true_false answer='False'
+d38e4b947e	Queen Elizabeth II was a president of the United States.
+#	GEN-P253b-p true_false answer='False'
+866351ad9f	Queen Elizabeth II was one of the presidents of the United States.
+#	GEN-P254a yes_no answer='Yes'
+b03c38fc15	Did the Wright brothers build and fly an early airplane?
+#	GEN-P254a-p yes_no answer='Yes'
+afe4bc9e94	Was an early airplane built and flown by the Wright brothers?
+#	GEN-P254b yes_no answer='No'
+5b47306b62	Did the Wright brothers build and fly a spaceship to Mars?
+#	GEN-P254b-p yes_no answer='No'
+b6caf86c6c	Was a spaceship to Mars built and flown by the Wright brothers?
+#	GEN-P255a true_false answer='True'
+ec81fb3322	Ludwig van Beethoven was a composer of music.
+#	GEN-P255a-p true_false answer='True'
+8611c99964	Ludwig van Beethoven made his name as a composer of music.
+#	GEN-P255b true_false answer='False'
+0c0c7cc228	Ludwig van Beethoven was a famous astronaut.
+#	GEN-P255b-p true_false answer='False'
+6860c6d523	Ludwig van Beethoven made his name as an astronaut.
+#	GEN-P256a multiple_choice answer='Leonardo da Vinci'
+7f79f34f42	Who painted the Mona Lisa?
+c2c01ecf71	Neil Armstrong
+bf3c8ce723	Abraham Lincoln
+d667c9927d	Leonardo da Vinci
+b37c90207b	Julius Caesar
+#	GEN-P256a-p multiple_choice answer='Leonardo da Vinci'
+f10a9ab6e7	Who was the painter of the Mona Lisa?
+#	GEN-P256b multiple_choice answer='Neil Armstrong'
+4a50429960	Who was the first person to walk on the Moon?
+#	GEN-P256b-p multiple_choice answer='Neil Armstrong'
+3b5e9bda19	Who was the first human to set foot on the Moon?
+#	GEN-P257a true_false answer='True'
+226acc8cfd	The printing press was invented before the internet.
+#	GEN-P257a-p true_false answer='True'
+4a9fe8a6cd	The invention of the printing press came before the invention of the internet.
+#	GEN-P257b true_false answer='False'
+14e2c7aa29	The internet was invented before the printing press.
+#	GEN-P257b-p true_false answer='False'
+8c5f256d51	The invention of the internet came before the invention of the printing press.
+#	GEN-P258a yes_no answer='Yes'
+0794320132	Was Napoleon Bonaparte a French military leader?
+#	GEN-P258a-p yes_no answer='Yes'
+61de3b8519	Was Napoleon Bonaparte a military leader from France?
+#	GEN-P258b yes_no answer='No'
+a037a88ab7	Was Napoleon Bonaparte a Japanese pop singer?
+#	GEN-P258b-p yes_no answer='No'
+9c5c61363a	Was Napoleon Bonaparte a pop singer from Japan?
+#	GEN-P259a true_false answer='True'
+79a5fe8809	People lived on Earth before the year 1000.
+#	GEN-P259a-p true_false answer='True'
+fd08119ecd	Before the year 1000, there were people living on Earth.
+#	GEN-P259b true_false answer='False'
+b4e8fcdac2	No people lived on Earth before the year 1900.
+#	GEN-P259b-p true_false answer='False'
+bbd42da7ab	Before the year 1900, there were no people living on Earth.
+#	GEN-P260a yes_no answer='Yes'
+3ddfe06574	Has John F. Kennedy served as president of the United States?
+#	GEN-P260a-p yes_no answer='Yes'
+ac1dc26343	Did John F. Kennedy hold the office of president of the United States?
+#	GEN-P260b yes_no answer='No'
+efe3808115	Has William Shakespeare served as president of the United States?
+#	GEN-P260b-p yes_no answer='No'
+543c12c2d7	Did William Shakespeare hold the office of president of the United States?
+#	GEN-P261a true_false answer='False'
+b5c63c001f	Thomas Jefferson has never served as the president of the United States.
+#	GEN-P261a-p true_false answer='False'
+d3b7d81bc2	At no point has Thomas Jefferson been the president of the United States.
+#	GEN-P262a true_false answer='True'
+eb846121da	The ancient Greeks lived before the invention of television.
+#	GEN-P262a-p true_false answer='True'
+82a848f9b2	Television was invented after the time of the ancient Greeks.
+#	GEN-P262b true_false answer='False'
+d039215040	The ancient Greeks watched television every evening.
+#	GEN-P262b-p true_false answer='False'
+dc32bd9f8c	Every evening, the ancient Greeks watched TV.
+#	GEN-P263a yes_no answer='Yes'
+0eb233e26a	Is the Sun hot?
+#	GEN-P263a-p yes_no answer='Yes'
+5ee54e28fe	Is the Sun a hot object?
+#	GEN-P263b yes_no answer='No'
+4427086acc	Is the surface of the Sun colder than ice?
+#	GEN-P263b-p yes_no answer='No'
+f38c4e6870	Is the Sun's surface colder than ice?
+#	GEN-P264a yes_no answer='Yes'
+9675691f88	Does the Earth orbit the Sun?
+#	GEN-P264a-p yes_no answer='Yes'
+acd4f5a1d8	Is the Earth in orbit around the Sun?
+#	GEN-P264b yes_no answer='No'
+d5ae346c19	Does the Sun orbit the Moon?
+#	GEN-P264b-p yes_no answer='No'
+f854114d3d	Is the Sun in orbit around the Moon?
+#	GEN-P265a multiple_choice answer='The Sun'
+49fe3ee3aa	Which gives the Earth most of its daylight?
+6679c92f83	Streetlights
+#	GEN-P265a-p multiple_choice answer='The Sun'
+57c496c059	Which of these provides most of Earth's daylight?
+#	GEN-P265b multiple_choice answer='The Moon'
+8b8388dd46	Which of these is Earth's natural satellite?
+#	GEN-P265b-p multiple_choice answer='The Moon'
+941a2a787a	Which of these is the natural satellite that goes around Earth?
+#	GEN-P266a true_false answer='True'
+b032c8e35c	Earth takes about one year to orbit the Sun.
+#	GEN-P266a-p true_false answer='True'
+1396499b4f	It takes Earth roughly one year to go around the Sun.
+#	GEN-P266b true_false answer='False'
+1cfdbfbbb6	Earth takes about one hour to orbit the Sun.
+#	GEN-P266b-p true_false answer='False'
+5ce023dfe9	It takes Earth roughly one hour to go around the Sun.
+#	GEN-P267a true_false answer='True'
+6f505d4380	Jupiter is larger than Earth.
+#	GEN-P267a-p true_false answer='True'
+387a5323c8	Earth is smaller than Jupiter.
+#	GEN-P267b true_false answer='False'
+e5377475a9	Earth is larger than Jupiter.
+#	GEN-P267b-p true_false answer='False'
+5a69b6a653	Jupiter is smaller than Earth.
+#	GEN-P268a true_false answer='True'
+6da8474167	The Sun gives off light.
+#	GEN-P268a-p true_false answer='True'
+d832391580	The Sun produces light.
+#	GEN-P268b true_false answer='False'
+3b8acf9bef	The Sun gives off no light or heat at all.
+#	GEN-P268b-p true_false answer='False'
+4bd8a8cd8f	The Sun does not produce any light or heat at all.
+#	GEN-P269a true_false answer='True'
+67a664baad	Astronauts have traveled to space in rockets.
+#	GEN-P269a-p true_false answer='True'
+ec4f6ee4cb	Astronauts have gone into space aboard rockets.
+#	GEN-P269b true_false answer='False'
+31a026d555	Astronauts have traveled to space by climbing a very tall ladder.
+#	GEN-P269b-p true_false answer='False'
+4e585e7cfa	Astronauts have gone into space by climbing up a very tall ladder.
+#	GEN-P270a true_false answer='True'
+9c219a87d5	The Earth is a planet.
+#	GEN-P270a-p true_false answer='True'
+f6d521f244	The Earth is classified as a planet.
+#	GEN-P270b true_false answer='False'
+9643647beb	The Earth is a star.
+#	GEN-P270b-p true_false answer='False'
+d89c218b1f	The Earth is classified as a star.
+#	GEN-P271a true_false answer='False'
+45f07690f2	It is incorrect to say that the Sun is hot.
+#	GEN-P271a-p true_false answer='False'
+f8a26b2622	Saying that the Sun is hot is incorrect.
+#	GEN-P271b true_false answer='False'
+30e48c0b2f	It is incorrect to say that Jupiter is a planet.
+#	GEN-P271b-p true_false answer='False'
+10c5456574	Saying that Jupiter is a planet is incorrect.
+#	GEN-P272a true_false answer='True'
+e3e5be60a7	Ice is frozen water.
+#	GEN-P272a-p true_false answer='True'
+b86ed1bba7	Ice is water that has frozen.
+#	GEN-P272b true_false answer='False'
+f27a4dd92d	Ice is frozen gasoline.
+#	GEN-P272b-p true_false answer='False'
+c3a3ef38a0	Ice is gasoline that has frozen.
+#	GEN-P273a true_false answer='True'
+d1e9127257	Steam is water in gas form.
+#	GEN-P273a-p true_false answer='True'
+6469f593c9	Steam is the gas form of water.
+#	GEN-P273b true_false answer='False'
+067b4cd348	Steam is a solid metal.
+#	GEN-P273b-p true_false answer='False'
+fb785dea87	Steam is a kind of solid metal.
+#	GEN-P274a yes_no answer='Yes'
+5cd2c6753d	Does an ice cube melt if it is left in a hot oven?
+#	GEN-P274a-p yes_no answer='Yes'
+2a3e25fb58	Will an ice cube melt if someone leaves it in a hot oven?
+#	GEN-P274b yes_no answer='No'
+19ed7d23f8	Does an ice cube stay frozen forever if it is left in a hot oven?
+#	GEN-P274b-p yes_no answer='No'
+5e72a16b07	Will an ice cube stay frozen forever if someone leaves it in a hot oven?
+#	GEN-P275a true_false answer='True'
+9247bc210a	A heavy rock dropped into a pond sinks.
+#	GEN-P275a-p true_false answer='True'
+256fe1c2af	If you drop a heavy rock into a pond, it sinks.
+#	GEN-P275b true_false answer='False'
+87e6a1bab9	A heavy rock dropped into a pond floats up into the sky.
+#	GEN-P275b-p true_false answer='False'
+dca51994c8	If you drop a heavy rock into a pond, it floats up into the sky.
+#	GEN-P276a yes_no answer='Yes'
+3d8168985f	Is a ton of bricks heavier than a single brick?
+#	GEN-P276a-p yes_no answer='Yes'
+062f534cbf	Does a ton of bricks weigh more than one brick?
+#	GEN-P276b yes_no answer='No'
+5256af27b9	Is a single brick heavier than a ton of bricks?
+#	GEN-P276b-p yes_no answer='No'
+d4bf0542d1	Does one brick weigh more than a ton of bricks?
+#	GEN-P277a true_false answer='True'
+87317d25fc	Paper can burn.
+#	GEN-P277a-p true_false answer='True'
+5da8035ad7	Paper is capable of burning.

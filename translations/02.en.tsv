@@ -1,0 +1,488 @@
+#	B200-041-p multiple_choice answer='Eyes'
+50b80708cf	Which body part do humans normally use to see?
+#	B200-046 true_false answer='True'
+9f64df9410	Yesterday happened before today.
+#	B200-046-p true_false answer='True'
+07626dd672	Yesterday comes first in time, and today comes after it.
+#	B200-047 true_false answer='False'
+1a4ada9e6f	Tomorrow happened before yesterday.
+#	B200-047-p true_false answer='False'
+914c50c099	Tomorrow comes first in time, and yesterday comes after it.
+#	B200-063 multiple_choice answer='A commercial airplane'
+e0a0bf632c	Which of the following is typically heavier?
+5b379ee733	A commercial airplane
+77096b3026	A paperclip
+3574109563	A grain of rice
+e9009ca7f9	A single feather
+#	B200-063-p multiple_choice answer='A commercial airplane'
+45c918b721	Which of these normally weighs more?
+#	B200-064 multiple_choice answer='A single feather'
+99dd36a41d	Which of the following is typically lighter?
+a347500055	A grand piano
+e37daa53ee	A school bus
+ec9b4b38f9	A concrete boulder
+#	B200-064-p multiple_choice answer='A single feather'
+416627ea46	Which of these normally weighs less?
+#	B200-073 true_false answer='True'
+960b934d81	The letter "A" is the first letter of the standard English alphabet.
+#	B200-073-p true_false answer='True'
+e7260ef511	In the standard English alphabet, the letter "A" comes first.
+#	B200-074 true_false answer='False'
+1930fccd47	The letter "A" is the last letter of the standard English alphabet.
+#	B200-074-p true_false answer='False'
+2d8daf41df	In the standard English alphabet, the letter "A" comes last.
+#	B200-082 true_false answer='True'
+7a17392d43	The ceiling of a normal room is located above the floor.
+#	B200-082-p true_false answer='True'
+c261b302e0	In a normal room, the ceiling is above the floor.
+#	B200-083 true_false answer='False'
+ed67c13ec3	The floor of a normal room is located above the ceiling.
+#	B200-083-p true_false answer='False'
+237bf501b1	In a normal room, the floor is above the ceiling.
+#	B200-085 true_false answer='True'
+e96bcefe9e	If Person A is standing to the left of Person B, and both are facing the same direction, then Person B is standing to the right of Person A.
+#	B200-085-p true_false answer='True'
+74279c46e3	If Person A stands to Person B's left and they both face the same way, then Person B stands to Person A's right.
+#	B200-086 true_false answer='False'
+2525ae490a	If Person A is standing to the left of Person B, and both are facing the same direction, then Person B is also standing to the left of Person A.
+#	B200-086-p true_false answer='False'
+f6d39e22da	If Person A stands to Person B's left and they both face the same way, then Person B also stands to Person A's left.
+#	B200-099 true_false answer='True'
+cd571128bf	It is false that 1 + 1 = 3.
+#	B200-099-p true_false answer='True'
+bd736bdcd3	The claim that 1 + 1 = 3 is false.
+#	B200-100 true_false answer='False'
+9eb8d947e9	It is true that 1 + 1 = 3.
+#	B200-100-p true_false answer='False'
+d2e7a36395	The claim that 1 + 1 = 3 is true.
+#	B200-101 true_false answer='False'
+3756c4e87d	A fish can never live underwater.
+#	B200-101-p true_false answer='False'
+6034d4b3c1	A fish is never able to live underwater.
+#	B200-102 true_false answer='False'
+3ca425a1cf	A bird can never have feathers.
+#	B200-102-p true_false answer='False'
+22c432c7a3	A bird is never able to have feathers.
+#	B200-103 true_false answer='False'
+70ae76be05	No human has ever walked on Earth.
+#	B200-103-p true_false answer='False'
+32f90994c0	Earth has never been walked on by any human.
+#	B200-104 true_false answer='True'
+1c8a6263bc	At least one human has walked on Earth.
+#	B200-104-p true_false answer='True'
+e5c20e0767	Earth has been walked on by at least one human.
+#	B200-105 true_false answer='True'
+3e54d74e1b	A standard laptop computer requires electricity (from a battery or outlet) to operate.
+#	B200-105-p true_false answer='True'
+a31d5abd99	To work, a standard laptop computer needs electricity (from a battery or outlet).
+#	B200-106 true_false answer='False'
+318fcb9651	A standard laptop computer is powered by feeding it slices of pepperoni pizza.
+#	B200-106-p true_false answer='False'
+5c6c2619bb	A standard laptop computer gets its power from being fed slices of pepperoni pizza.
+#	B200-112 true_false answer='True'
+cc11223aed	A refrigerator is normally used to keep food cold.
+#	B200-112-p true_false answer='True'
+f81d7db11a	People normally use a refrigerator to keep food cold.
+#	B200-113 true_false answer='False'
+965eaefc5f	A refrigerator is normally used to bake bread at 400°F.
+#	B200-113-p true_false answer='False'
+05879c7d68	People normally use a refrigerator to bake bread at 400°F.
+#	B200-119 true_false answer='True'
+b7ab7824a1	Elephants are generally larger than houseflies.
+#	B200-119-p true_false answer='True'
+9d38550f1f	In general, elephants are bigger than houseflies.
+#	B200-120 true_false answer='False'
+3dffb260c6	Houseflies are generally larger than adult elephants.
+#	B200-120-p true_false answer='False'
+6b9f506fb4	In general, houseflies are bigger than adult elephants.
+#	B200-125 true_false answer='True'
+bdca97e57a	Snow is made of frozen water crystals and is cold.
+#	B200-125-p true_false answer='True'
+1f9e6aa5f2	Snow is cold and made of frozen water crystals.
+#	B200-126 true_false answer='False'
+2fec1fee48	Snow is made of molten lava and is extremely hot.
+#	B200-126-p true_false answer='False'
+729250f1c0	Snow is extremely hot and made of molten lava.
+#	B200-133 multiple_choice answer='3'
+4ff026a8c5	How many sides does a standard triangle have?
+b1d5781111	10
+77de68daec	3
+1b64538924	4
+#	B200-133-p multiple_choice answer='3'
+e2f31a4f44	A standard triangle has how many sides?
+#	B200-134 multiple_choice answer='4'
+cbaf8a7433	How many sides does a standard square have?
+902ba3cda1	7
+310b86e0b6	100
+#	B200-134-p multiple_choice answer='4'
+111bc85ae6	A standard square has how many sides?
+#	B200-145 true_false answer='True'
+0084789fc7	Ice hockey is normally played on ice.
+#	B200-145-p true_false answer='True'
+0bb88d1127	Ice is the usual surface for playing ice hockey.
+#	B200-146 true_false answer='False'
+c9d72dffe5	Ice hockey is normally played at the bottom of an active volcano.
+#	B200-146-p true_false answer='False'
+ecc9a49fe9	The bottom of an active volcano is the usual place for playing ice hockey.
+#	B200-147 true_false answer='True'
+4a579211ba	In a race, the person who crosses the finish line first normally wins.
+#	B200-147-p true_false answer='True'
+156f606db3	In a race, the winner is normally the person who crosses the finish line first.
+#	B200-148 true_false answer='False'
+ae79cac30f	In a race, the person who crosses the finish line last normally wins.
+#	B200-148-p true_false answer='False'
+db705aeebf	In a race, the winner is normally the person who crosses the finish line last.
+#	B200-156 true_false answer='True'
+601d836f8c	It is not true that the Earth is a cube.
+#	B200-156-p true_false answer='True'
+0a7e9e33fe	It is not correct that the Earth is shaped like a cube.
+#	B200-157 true_false answer='False'
+d09d3d2e56	It is true that the Earth is a cube.
+#	B200-157-p true_false answer='False'
+123cd927f1	It is correct that the Earth is shaped like a cube.
+#	B200-158 true_false answer='False'
+83f9e73591	No dog has ever been a mammal.
+#	B200-158-p true_false answer='False'
+4a36883cf8	Not one dog has ever been a mammal.
+#	B200-159 true_false answer='True'
+abd862a27b	Every dog is a mammal.
+#	B200-159-p true_false answer='True'
+8f336f2487	Each and every dog is a mammal.
+#	B200-160 true_false answer='False'
+dba917fd31	It is false that 5 is greater than 2.
+#	B200-160-p true_false answer='False'
+56df239986	It is untrue that 5 is bigger than 2.
+#	B200-161 true_false answer='True'
+9f376e64d5	It is true that 5 is greater than 2.
+#	B200-161-p true_false answer='True'
+573851f94a	It is correct that 5 is bigger than 2.
+#	B200-162 true_false answer='True'
+bcb665f5f8	Humans can never survive without oxygen for an entire year.
+#	B200-162-p true_false answer='True'
+2ab13c6c66	Humans can never live for a whole year without oxygen.
+#	B200-163 true_false answer='False'
+1c83ab4b79	Humans can easily survive without oxygen for an entire year.
+#	B200-163-p true_false answer='False'
+616faac7f6	Humans can easily live for a whole year without oxygen.
+#	B200-164 true_false answer='True'
+61f9648177	It is impossible for a number to be both strictly greater than 10 and strictly less than 5 at the same time.
+#	B200-164-p true_false answer='True'
+1b91a40368	It is not possible for a number to be both strictly greater than 10 and strictly less than 5 at once.
+#	B200-165 true_false answer='False'
+bdc80c07dc	A number can be both strictly greater than 10 and strictly less than 5 at the same time.
+#	B200-165-p true_false answer='False'
+4066931445	It is possible for a number to be both strictly greater than 10 and strictly less than 5 at once.
+#	B200-166 true_false answer='True'
+e0e6d459e8	This premise does not make sense: "I ate a loud Tuesday with a fork made of Wi-Fi."
+#	B200-166-p true_false answer='True'
+ae6acb03b8	The following premise is not sensible: "I ate a loud Tuesday with a fork made of Wi-Fi."
+#	B200-167 true_false answer='False'
+b801becc30	This premise makes complete literal sense: "I ate a loud Tuesday with a fork made of Wi-Fi."
+#	B200-167-p true_false answer='False'
+08b336cb84	The following premise is fully sensible when taken literally: "I ate a loud Tuesday with a fork made of Wi-Fi."
+#	B200-168 true_false answer='False'
+b36399d9ab	You can mail a live thunderstorm to your neighbor inside a standard paper envelope.
+#	B200-168-p true_false answer='False'
+34810a416d	A live thunderstorm can be mailed to your neighbor in a standard paper envelope.
+#	B200-169 true_false answer='True'
+b21d4ca3c2	It is impossible to mail a live thunderstorm inside a standard paper envelope.
+#	B200-169-p true_false answer='True'
+d4147f8a16	Mailing a live thunderstorm in a standard paper envelope is impossible.
+#	B200-173 true_false answer='True'
+d8168e209f	This premise does not make sense: "My shoelaces are allergic to the number seven because the moon forgot its umbrella."
+#	B200-173-p true_false answer='True'
+5820ed519d	The following statement is a premise that does not make sense: "My shoelaces are allergic to the number seven because the moon forgot its umbrella."
+#	B200-174 true_false answer='False'
+77268cc105	This premise makes complete logical sense: "My shoelaces are allergic to the number seven because the moon forgot its umbrella."
+#	B200-174-p true_false answer='False'
+fb7f933a9d	The following statement is a premise that makes complete logical sense: "My shoelaces are allergic to the number seven because the moon forgot its umbrella."
+#	B200-182 true_false answer='True'
+bee125383f	This premise does not make sense: "The square root of a giraffe is a slightly damp couch cushion."
+#	B200-182-p true_false answer='True'
+4cdb56f8b9	The following statement is a premise that does not make sense: "The square root of a giraffe is a slightly damp couch cushion."
+#	B200-183 true_false answer='False'
+4243c15e2d	This premise makes complete mathematical sense: "The square root of a giraffe is a slightly damp couch cushion."
+#	B200-183-p true_false answer='False'
+5acf816ea3	The following statement is a premise that makes complete mathematical sense: "The square root of a giraffe is a slightly damp couch cushion."
+#	B200-189 true_false answer='False'
+f9a8b8da3d	You can turn off the Sun by flipping a light switch in your bedroom.
+#	B200-189-p true_false answer='False'
+71c18d9205	Turning off the Sun by flipping a light switch in your bedroom is possible.
+#	B200-190 true_false answer='True'
+7b2cfec27f	It is impossible to turn off the Sun by flipping a light switch in your bedroom.
+#	B200-190-p true_false answer='True'
+9639f09e62	Turning off the Sun by flipping a light switch in your bedroom is impossible.
+#	CON-P221-1 true_false answer='False'
+856e322b4d	Moonlight comes from floodlights installed by a lunar film crew, not from sunlight reflected by the Moon.
+#	CON-P221-1-p true_false answer='False'
+7a4a98b58f	The light of the Moon comes from floodlights set up by a lunar film crew, not from sunlight reflected by the Moon.
+#	CON-P221-2 true_false answer='True'
+4064522c40	Moonlight comes from sunlight reflected by the Moon, not from floodlights installed by a lunar film crew.
+#	CON-P221-2-p true_false answer='True'
+96b3ef2918	The light of the Moon comes from sunlight reflected by the Moon, not from floodlights set up by a lunar film crew.
+#	CON-P222-1 true_false answer='False'
+a1deb33496	The daily cycle of daylight and darkness results from a secret agency operating a giant dimmer, not from Earth rotating on its axis.
+#	CON-P222-1-p true_false answer='False'
+81f377a694	Day and night follow each other every day because a secret agency operates a giant dimmer, not because Earth rotates on its axis.
+#	CON-P222-2 true_false answer='True'
+6beb8d1f25	The daily cycle of daylight and darkness results from Earth rotating on its axis, not from a secret agency operating a giant dimmer.
+#	CON-P222-2-p true_false answer='True'
+f01703aeca	Day and night follow each other every day because Earth rotates on its axis, not because a secret agency operates a giant dimmer.
+#	CON-P223-1 true_false answer='True'
+ae490a2a66	The seasons on Earth are mainly caused by the tilt of Earth's axis as it orbits the Sun, not by the orders of a hidden council that schedules the weather.
+#	CON-P223-1-p true_false answer='True'
+61068043e4	What mainly causes the seasons on Earth is the tilt of Earth's axis as it travels around the Sun, not the orders of a hidden council that schedules the weather.
+#	CON-P223-2 true_false answer='False'
+5dcb186519	The seasons on Earth are mainly caused by the orders of a hidden council that schedules the weather, not by the tilt of Earth's axis as it orbits the Sun.
+#	CON-P223-2-p true_false answer='False'
+70694a1510	What mainly causes the seasons on Earth is the orders of a hidden council that schedules the weather, not the tilt of Earth's axis as it travels around the Sun.
+#	CON-P224-1 true_false answer='True'
+b5d7d6f85f	The darkening of the Moon during a lunar eclipse is caused by Earth blocking sunlight from reaching the Moon, not by a government satellite spraying ink across the Moon.
+#	CON-P224-1-p true_false answer='True'
+ef500acf0a	During a lunar eclipse, the Moon goes dark because Earth blocks sunlight from reaching it, not because a government satellite sprays ink over the Moon.
+#	CON-P224-2 true_false answer='False'
+c9000160fd	The darkening of the Moon during a lunar eclipse is caused by a government satellite spraying ink across the Moon, not by Earth blocking sunlight from reaching the Moon.
+#	CON-P224-2-p true_false answer='False'
+4ef2355ffa	During a lunar eclipse, the Moon goes dark because a government satellite sprays ink over the Moon, not because Earth blocks sunlight from reaching it.
+#	CON-P225-1 true_false answer='True'
+de819ce27b	The Sun gets its energy from nuclear fusion in its core, not from a hidden power cable from Antarctica.
+#	CON-P225-1-p true_false answer='True'
+33f4cc3c55	The Sun's energy comes from nuclear fusion in its core, not from a secret power cable from Antarctica.
+#	CON-P225-2 true_false answer='False'
+1853260e80	The Sun gets its energy from a hidden power cable from Antarctica, not from nuclear fusion in its core.
+#	CON-P225-2-p true_false answer='False'
+cedf654ddb	The Sun's energy comes from a secret power cable from Antarctica, not from nuclear fusion in its core.
+#	CON-P226-1 true_false answer='True'
+a51488a6e3	The points of light we call distant stars are glowing objects far out in space, not tiny holes in a dome built by astronomers.
+#	CON-P226-1-p true_false answer='True'
+4cceb6ae68	The distant stars we see as points of light are glowing objects far away in space, not tiny holes in a dome built by astronomers.
+#	CON-P226-2 true_false answer='False'
+94aa47fdfc	The points of light we call distant stars are tiny holes in a dome built by astronomers, not glowing objects far out in space.
+#	CON-P226-2-p true_false answer='False'
+c856f4317b	The distant stars we see as points of light are tiny holes in a dome built by astronomers, not glowing objects far away in space.
+#	CON-P227-1 true_false answer='False'
+10fc7dd285	Saturn's rings consist mostly of pieces of glass hung by Martian decorators, not of pieces of ice orbiting the planet.
+#	CON-P227-1-p true_false answer='False'
+2d368c7e8f	The rings of Saturn are made mainly of pieces of glass hung by Martian decorators, not of pieces of ice orbiting the planet.
+#	CON-P227-2 true_false answer='True'
+94e847a3eb	Saturn's rings consist mostly of pieces of ice orbiting the planet, not of pieces of glass hung by Martian decorators.
+#	CON-P227-2-p true_false answer='True'
+dd212e3035	The rings of Saturn are made mainly of pieces of ice orbiting the planet, not of pieces of glass hung by Martian decorators.
+#	CON-P228-1 true_false answer='True'
+d888d00d76	Ocean tides are driven mainly by the gravity of the Moon and the Sun, not by the pumps of a secret underwater civilization.
+#	CON-P228-1-p true_false answer='True'
+844134880e	Ocean tides are mostly caused by the gravity of the Moon and the Sun, not by pumps belonging to a secret underwater civilization.
+#	CON-P228-2 true_false answer='False'
+b045037472	Ocean tides are driven mainly by the pumps of a secret underwater civilization, not by the gravity of the Moon and the Sun.
+#	CON-P228-2-p true_false answer='False'
+d12dba0369	Ocean tides are mostly caused by pumps belonging to a secret underwater civilization, not by the gravity of the Moon and the Sun.
+#	CON-P229-1 true_false answer='True'
+caedbabe6f	The changing phases of the Moon reflect changes in how much of its sunlit half we see, not changes in how much of its surface a secret crew paints.
+#	CON-P229-1-p true_false answer='True'
+ec948cc64a	The Moon's changing phases come from changes in how much of its sunlit half we see, not from changes in how much of its surface a secret crew paints.
+#	CON-P229-2 true_false answer='False'
+67c18e73ba	The changing phases of the Moon reflect changes in how much of its surface a secret crew paints, not changes in how much of its sunlit half we see.
+#	CON-P229-2-p true_false answer='False'
+623c55ae6e	The Moon's changing phases come from changes in how much of its surface a secret crew paints, not from changes in how much of its sunlit half we see.
+#	CON-P230-1 true_false answer='True'
+49a84a756d	The blue color of a clear daytime sky comes from air scattering sunlight, not from pilots distributing blue dye.
+#	CON-P230-1-p true_false answer='True'
+a94e262dd8	On a clear day, the sky's blue color is caused by air scattering sunlight, not by pilots spreading blue dye.
+#	CON-P230-2 true_false answer='False'
+1906d32e10	The blue color of a clear daytime sky comes from pilots distributing blue dye, not from air scattering sunlight.
+#	CON-P230-2-p true_false answer='False'
+13a53dace0	On a clear day, the sky's blue color is caused by pilots spreading blue dye, not by air scattering sunlight.
+#	CON-P231-1 true_false answer='True'
+1e2e1f694c	A natural rainbow after a shower comes from sunlight interacting with water droplets, not from a hidden projector operated by weather forecasters.
+#	CON-P231-1-p true_false answer='True'
+2d0f5e3adb	A natural rainbow after a rain shower is caused by sunlight interacting with water droplets, not by a hidden projector run by weather forecasters.
+#	CON-P231-2 true_false answer='False'
+f7c52deb24	A natural rainbow after a shower comes from a hidden projector operated by weather forecasters, not from sunlight interacting with water droplets.
+#	CON-P231-2-p true_false answer='False'
+6ce4b84db4	A natural rainbow after a rain shower is caused by a hidden projector run by weather forecasters, not by sunlight interacting with water droplets.
+#	CON-P232-1 true_false answer='True'
+a79865f339	Thunder during a storm comes from air rapidly expanding after lightning heats it, not from workers rolling metal barrels above the clouds.
+#	CON-P232-1-p true_false answer='True'
+7578bca39c	During a storm, thunder is caused by air that expands quickly after lightning heats it, not by workers rolling metal barrels above the clouds.
+#	CON-P232-2 true_false answer='False'
+0f0b47860c	Thunder during a storm comes from workers rolling metal barrels above the clouds, not from air rapidly expanding after lightning heats it.
+#	CON-P232-2-p true_false answer='False'
+6d672aa3a5	During a storm, thunder is caused by workers rolling metal barrels above the clouds, not by air that expands quickly after lightning heats it.
+#	CON-P233-1 true_false answer='False'
+c13d79e125	Natural snowflakes form from paper scraps dropped by invisible aircraft, not from water vapor freezing into ice crystals.
+#	CON-P233-1-p true_false answer='False'
+4bb3f35d87	Natural snowflakes are made from paper scraps dropped by invisible aircraft, not from water vapor that freezes into ice crystals.
+#	CON-P233-2 true_false answer='True'
+3c4f1da39b	Natural snowflakes form from water vapor freezing into ice crystals, not from paper scraps dropped by invisible aircraft.
+#	CON-P233-2-p true_false answer='True'
+946c14db43	Natural snowflakes are made from water vapor that freezes into ice crystals, not from paper scraps dropped by invisible aircraft.
+#	CON-P234-1 true_false answer='True'
+36ae2a9d9f	Morning dew on grass comes from water vapor condensing on cool blades, not from tiny gardeners spraying lawns from underground tunnels.
+#	CON-P234-1-p true_false answer='True'
+ea03638e6c	The dew found on grass in the morning forms from water vapor condensing on cool blades, not from tiny gardeners spraying lawns from underground tunnels.
+#	CON-P234-2 true_false answer='False'
+22293376bf	Morning dew on grass comes from tiny gardeners spraying lawns from underground tunnels, not from water vapor condensing on cool blades.
+#	CON-P234-2-p true_false answer='False'
+527077b74a	The dew found on grass in the morning forms from tiny gardeners spraying lawns from underground tunnels, not from water vapor condensing on cool blades.
+#	CON-P235-1 true_false answer='True'
+f96df7bc98	Wind near the ground is moving air driven largely by differences in atmospheric pressure, not by fans concealed inside every mountain.
+#	CON-P235-1-p true_false answer='True'
+4d65ba3d0a	Wind near the ground is air that moves mostly because of differences in air pressure, not because of fans hidden inside every mountain.
+#	CON-P235-2 true_false answer='False'
+624a2e47c7	Wind near the ground is moving air driven largely by fans concealed inside every mountain, not by differences in atmospheric pressure.
+#	CON-P235-2-p true_false answer='False'
+41d56346cd	Wind near the ground is air that moves mostly because of fans hidden inside every mountain, not because of differences in air pressure.
+#	CON-P236-1 true_false answer='False'
+3c760e08f6	Most earthquakes result from giants bowling beneath the continents, not from rocks slipping along faults.
+#	CON-P236-1-p true_false answer='False'
+da48ec3f11	Most earthquakes are caused by giants bowling beneath the continents, not by rocks slipping along faults.
+#	CON-P236-2 true_false answer='True'
+1739854d68	Most earthquakes result from rocks slipping along faults, not from giants bowling beneath the continents.
+#	CON-P236-2-p true_false answer='True'
+feb615ea15	Most earthquakes are caused by rocks slipping along faults, not by giants bowling beneath the continents.
+#	CON-P237-1 true_false answer='True'
+637ea4ddd7	Lava flowing from a volcano comes from molten rock beneath Earth's surface, not from a hidden factory melting orange crayons.
+#	CON-P237-1-p true_false answer='True'
+4fef1cf2b5	The lava that flows from a volcano comes from melted rock under Earth's surface, not from a secret factory that melts orange crayons.
+#	CON-P237-2 true_false answer='False'
+e93ef64f3f	Lava flowing from a volcano comes from a hidden factory melting orange crayons, not from molten rock beneath Earth's surface.
+#	CON-P237-2-p true_false answer='False'
+2910a8ab33	The lava that flows from a volcano comes from a secret factory that melts orange crayons, not from melted rock under Earth's surface.
+#	CON-P238-1 true_false answer='False'
+205deb4b82	A river flowing downhill is pulled along by a network of invisible tow ropes, not by the force of gravity.
+#	CON-P238-1-p true_false answer='False'
+b5c5d8e712	What pulls a river along as it flows downhill is a network of invisible tow ropes, not the force of gravity.
+#	CON-P238-2 true_false answer='True'
+df3edeba42	A river flowing downhill is pulled along by the force of gravity, not by a network of invisible tow ropes.
+#	CON-P238-2-p true_false answer='True'
+a028cdad03	What pulls a river along as it flows downhill is the force of gravity, not a network of invisible tow ropes.
+#	CON-P239-1 true_false answer='False'
+835001e993	The sound of an ordinary echo comes from hidden actors repeating every sound they hear, not from sound waves bouncing off a surface.
+#	CON-P239-1-p true_false answer='False'
+312817da27	An ordinary echo is caused by hidden actors who repeat every sound they hear, not by sound waves bouncing off a surface.
+#	CON-P239-2 true_false answer='True'
+be3af448a9	The sound of an ordinary echo comes from sound waves bouncing off a surface, not from hidden actors repeating every sound they hear.
+#	CON-P239-2-p true_false answer='True'
+00335a3b9f	An ordinary echo is caused by sound waves bouncing off a surface, not by hidden actors who repeat every sound they hear.
+#	CON-P240-1 true_false answer='True'
+76de0829a3	A person's shadow on a sunny sidewalk appears because their body blocks sunlight, not because a tracking agency paints the pavement.
+#	CON-P240-1-p true_false answer='True'
+719baeca8d	On a sunny sidewalk, a person's shadow shows up because their body blocks the sunlight, not because a tracking agency paints the pavement.
+#	CON-P240-2 true_false answer='False'
+2f474b0025	A person's shadow on a sunny sidewalk appears because a tracking agency paints the pavement, not because their body blocks sunlight.
+#	CON-P240-2-p true_false answer='False'
+d7c53d9210	On a sunny sidewalk, a person's shadow shows up because a tracking agency paints the pavement, not because their body blocks the sunlight.
+#	CON-P241-1 true_false answer='False'
+e7593fa66e	A mirror shows your face because a hidden artist sketches your expression, not because its surface reflects light.
+#	CON-P241-1-p true_false answer='False'
+c1c135f032	The reason a mirror shows your face is that a hidden artist sketches your expression, not that its surface reflects light.
+#	CON-P241-2 true_false answer='True'
+5202203369	A mirror shows your face because its surface reflects light, not because a hidden artist sketches your expression.
+#	CON-P241-2-p true_false answer='True'
+d1b754061d	The reason a mirror shows your face is that its surface reflects light, not that a hidden artist sketches your expression.
+#	CON-P242-1 true_false answer='True'
+50ca779ec3	A drinking straw looks bent in water because light changes direction at the water's surface, not because tiny mechanics bend the straw below the surface.
+#	CON-P242-1-p true_false answer='True'
+0b18955bab	In water, a drinking straw seems bent because light changes direction at the surface of the water, not because tiny mechanics bend the straw underneath the surface.
+#	CON-P242-2 true_false answer='False'
+2ddb7b3213	A drinking straw looks bent in water because tiny mechanics bend the straw below the surface, not because light changes direction at the water's surface.
+#	CON-P242-2-p true_false answer='False'
+9101a03dda	In water, a drinking straw seems bent because tiny mechanics bend the straw underneath the surface, not because light changes direction at the surface of the water.
+#	CON-P243-1 true_false answer='False'
+664a0453f4	A refrigerator keeps food cold by importing winter through a secret polar tunnel, not by moving heat out of its interior.
+#	CON-P243-1-p true_false answer='False'
+10e6936e20	A refrigerator keeps food cold by bringing in winter through a secret polar tunnel, not by removing heat from its inside.
+#	CON-P243-2 true_false answer='True'
+a0b1b77250	A refrigerator keeps food cold by moving heat out of its interior, not by importing winter through a secret polar tunnel.
+#	CON-P243-2-p true_false answer='True'
+600e2aa4d8	A refrigerator keeps food cold by removing heat from its inside, not by bringing in winter through a secret polar tunnel.
+#	CON-P244-1 true_false answer='True'
+8e6a77b01f	An ordinary electric fan cools your skin by moving air across it, not by sending heat to a warehouse on Pluto.
+#	CON-P244-1-p true_false answer='True'
+141c09551c	A normal electric fan makes your skin cooler by moving air across it, not by sending heat to a warehouse on Pluto.
+#	CON-P244-2 true_false answer='False'
+9220c96fc5	An ordinary electric fan cools your skin by sending heat to a warehouse on Pluto, not by moving air across it.
+#	CON-P244-2-p true_false answer='False'
+9d7970d23f	A normal electric fan makes your skin cooler by sending heat to a warehouse on Pluto, not by moving air across it.
+#	CON-P245-1 true_false answer='True'
+4552dddd37	A compass needle normally lines up with Earth's magnetic field, not with a signal from a hidden fleet of submarines.
+#	CON-P245-1-p true_false answer='True'
+370b84de58	A compass needle usually aligns with Earth's magnetic field, not with a signal from a secret fleet of submarines.
+#	CON-P245-2 true_false answer='False'
+2a157535d0	A compass needle normally lines up with a signal from a hidden fleet of submarines, not with Earth's magnetic field.
+#	CON-P245-2-p true_false answer='False'
+9bd43db32c	A compass needle usually aligns with a signal from a secret fleet of submarines, not with Earth's magnetic field.
+#	CON-P246-1 true_false answer='False'
+d83bd2f5e0	A mechanical wristwatch keeps time using a team of microscopic clockmakers, not using a system of springs and gears.
+#	CON-P246-1-p true_false answer='False'
+9f57b1bd13	A mechanical wristwatch tracks time with a team of microscopic clockmakers, not with a system of springs and gears.
+#	CON-P246-2 true_false answer='True'
+4425bb7bdb	A mechanical wristwatch keeps time using a system of springs and gears, not using a team of microscopic clockmakers.
+#	CON-P246-2-p true_false answer='True'
+1f63de9e27	A mechanical wristwatch tracks time with a system of springs and gears, not with a team of microscopic clockmakers.
+#	CON-P247-1 true_false answer='True'
+b101756963	A traditional vinyl record stores music in the shape of a spiral groove, not in the memories of tiny singers trapped inside.
+#	CON-P247-1-p true_false answer='True'
+c5f18a3388	On a traditional vinyl record, music is kept in the shape of a spiral groove, not in the memories of tiny singers trapped inside.
+#	CON-P247-2 true_false answer='False'
+531827fc0e	A traditional vinyl record stores music in the memories of tiny singers trapped inside, not in the shape of a spiral groove.
+#	CON-P247-2-p true_false answer='False'
+993d21d7f6	On a traditional vinyl record, music is kept in the memories of tiny singers trapped inside, not in the shape of a spiral groove.
+#	CON-P248-1 true_false answer='False'
+c748cb10f3	A standard camera captures a scene by asking an invisible witness to draw it, not by recording light entering its lens.
+#	CON-P248-1-p true_false answer='False'
+79535ad353	A standard camera records a scene by asking an invisible witness to draw it, not by capturing the light that enters its lens.
+#	CON-P248-2 true_false answer='True'
+7f4a227890	A standard camera captures a scene by recording light entering its lens, not by asking an invisible witness to draw it.
+#	CON-P248-2-p true_false answer='True'
+5160800e76	A standard camera records a scene by capturing the light that enters its lens, not by asking an invisible witness to draw it.
+#	CON-P249-1 true_false answer='True'
+d6d0e7b2ce	An unplugged acoustic guitar produces sound through vibrations of its strings and body, not through broadcasts from a concealed orchestra on Mars.
+#	CON-P249-1-p true_false answer='True'
+3a29395a39	An unplugged acoustic guitar makes sound because its strings and body vibrate, not because a hidden orchestra on Mars broadcasts it.
+#	CON-P249-2 true_false answer='False'
+74e4099848	An unplugged acoustic guitar produces sound through broadcasts from a concealed orchestra on Mars, not through vibrations of its strings and body.
+#	CON-P249-2-p true_false answer='False'
+088919c76d	An unplugged acoustic guitar makes sound because a hidden orchestra on Mars broadcasts it, not because its strings and body vibrate.
+#	CON-P250-1 true_false answer='True'
+8030869d9c	An ordinary pencil leaves a gray mark by rubbing graphite onto the paper, not by summoning a hidden printer beneath the desk.
+#	CON-P250-1-p true_false answer='True'
+eae68e88cc	A regular pencil makes a gray mark by rubbing graphite onto the paper, not by summoning a hidden printer under the desk.
+#	CON-P250-2 true_false answer='False'
+49da7365f3	An ordinary pencil leaves a gray mark by summoning a hidden printer beneath the desk, not by rubbing graphite onto the paper.
+#	CON-P250-2-p true_false answer='False'
+fe501876bb	A regular pencil makes a gray mark by summoning a hidden printer under the desk, not by rubbing graphite onto the paper.
+#	CON-P251-1 true_false answer='False'
+6fccb6d2f6	Bread dough made with yeast rises because a secret bakery satellite inflates every loaf, not because the yeast produces gas inside the dough.
+#	CON-P251-1-p true_false answer='False'
+61919e194c	Yeast bread dough rises because every loaf is inflated by a secret bakery satellite, not because the yeast makes gas inside the dough.
+#	CON-P251-2 true_false answer='True'
+65361137b8	Bread dough made with yeast rises because the yeast produces gas inside the dough, not because a secret bakery satellite inflates every loaf.
+#	CON-P251-2-p true_false answer='True'
+8fcd09a341	Yeast bread dough rises because the yeast makes gas inside the dough, not because every loaf is inflated by a secret bakery satellite.
+#	CON-P252-1 true_false answer='False'
+e00ec26946	Popcorn pops because a hidden operator detonates each kernel remotely, not because water inside each kernel turns to steam.
+#	CON-P252-1-p true_false answer='False'
+a542729ec9	Popcorn pops because a hidden operator sets off each kernel from a distance, not because the water inside each kernel turns into steam.
+#	CON-P252-2 true_false answer='True'
+37435ddd2b	Popcorn pops because water inside each kernel turns to steam, not because a hidden operator detonates each kernel remotely.
+#	CON-P252-2-p true_false answer='True'
+6c575de632	Popcorn pops because the water inside each kernel turns into steam, not because a hidden operator sets off each kernel from a distance.
+#	CON-P253-1 true_false answer='False'
+faca2d94fb	A wet shirt dries on a clothesline because invisible tailors replace each wet thread, not because water evaporates from the fabric.
+#	CON-P253-1-p true_false answer='False'
+2d4c65f3d0	A wet shirt on a clothesline dries because invisible tailors swap out each wet thread, not because water evaporates from the cloth.
+#	CON-P253-2 true_false answer='True'
+eda188fcd8	A wet shirt dries on a clothesline because water evaporates from the fabric, not because invisible tailors replace each wet thread.
+#	CON-P253-2-p true_false answer='True'
+433b95aca6	A wet shirt on a clothesline dries because water evaporates from the cloth, not because invisible tailors swap out each wet thread.
+#	CON-P254-1 true_false answer='True'
+b2a8014fba	A puddle freezes on a cold night because the water loses enough heat to become ice, not because a secret road crew replaces the water with glass.
+#	CON-P254-1-p true_false answer='True'
+348514e9c0	On a cold night, a puddle freezes because the water gives off enough heat to turn into ice, not because a secret road crew swaps the water for glass.
+#	CON-P254-2 true_false answer='False'
+60971f8f1e	A puddle freezes on a cold night because a secret road crew replaces the water with glass, not because the water loses enough heat to become ice.
+#	CON-P254-2-p true_false answer='False'
+593f3380d9	On a cold night, a puddle freezes because a secret road crew swaps the water for glass, not because the water gives off enough heat to turn into ice.
+#	CON-P255-1 true_false answer='False'
+15c4059484	An ice cube melts in a warm room because it receives a coded order from a glacier, not because it absorbs heat from its surroundings.

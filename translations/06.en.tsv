@@ -1,0 +1,466 @@
+#	GEN-P160b-p true_false answer='False'
+20f8db75e6	Causes normally come after their effects.
+#	GEN-P161b yes_no answer='No'
+286f8eb88a	Can you change what you already ate for breakfast yesterday by deciding differently tomorrow?
+#	GEN-P161b-p yes_no answer='No'
+864acdb2ef	Can deciding differently tomorrow change what you already had for breakfast yesterday?
+#	GEN-P162a true_false answer='True'
+438ed206cc	In the same place, winter is usually colder than summer.
+#	GEN-P162a-p true_false answer='True'
+1acb6ab416	In a given place, winter is normally colder than summer.
+#	GEN-P162b true_false answer='False'
+8dd76f4951	In the same place, summer is usually colder than winter.
+#	GEN-P162b-p true_false answer='False'
+3156c4f561	In a given place, summer is normally colder than winter.
+#	GEN-P163a multiple_choice answer='Morning'
+ea7532d694	In a normal day, which comes first?
+a0cf424734	Morning
+6734e19790	Evening
+#	GEN-P163a-p multiple_choice answer='Morning'
+ef0c62e0bf	Which of these happens first in a normal day?
+#	GEN-P163b multiple_choice answer='Evening'
+470b6c334a	In a normal day, which comes later?
+#	GEN-P163b-p multiple_choice answer='Evening'
+11520d1a0c	Which of these happens later in a normal day?
+#	GEN-P164a yes_no answer='Yes'
+db387fdbc6	Has the year 1900 already happened?
+#	GEN-P164a-p yes_no answer='Yes'
+a4b5814f38	Is the year 1900 in the past?
+#	GEN-P165a true_false answer='True'
+6b544a49b6	An hour is longer than a minute.
+#	GEN-P165a-p true_false answer='True'
+0c97ef6798	A minute is shorter than an hour.
+#	GEN-P165b true_false answer='False'
+abfdf16582	A minute is longer than an hour.
+#	GEN-P165b-p true_false answer='False'
+f0d06166e0	An hour is shorter than a minute.
+#	GEN-P166a yes_no answer='Yes'
+df6ddbf8ab	Can a person travel from one city to another?
+#	GEN-P166a-p yes_no answer='Yes'
+b0427f2796	Is it possible for someone to travel from one city to another?
+#	GEN-P167a multiple_choice answer='Tuesday'
+e7047ccbdd	If today is Monday, what day is tomorrow?
+932eeb1076	Monday
+bc5dd045b8	Sunday
+d166e844a3	Friday
+42e43b612a	Tuesday
+#	GEN-P167a-p multiple_choice answer='Tuesday'
+ecc783d478	If it is Monday today, which day will it be tomorrow?
+#	GEN-P167b multiple_choice answer='Sunday'
+ca430788dd	If today is Monday, what day was yesterday?
+76031ddf92	Thursday
+#	GEN-P167b-p multiple_choice answer='Sunday'
+503253b1f5	If it is Monday today, which day was it yesterday?
+#	GEN-P168a true_false answer='True'
+ccf3ce0a1c	Most people experience time as moving forward.
+#	GEN-P168a-p true_false answer='True'
+9f80d42612	For most people, time seems to move forward.
+#	GEN-P168b true_false answer='False'
+2316468145	Traveling backward in time is a routine daily activity for most people.
+#	GEN-P168b-p true_false answer='False'
+dab332fcd1	For most people, going back in time is a routine daily activity.
+#	GEN-P169a true_false answer='True'
+c476197ecd	Planting a seed today can lead to a plant growing later.
+#	GEN-P169a-p true_false answer='True'
+10a800c029	Planting a seed today can cause a plant to grow later.
+#	GEN-P169b true_false answer='False'
+ec90e0ef71	Planting a seed today makes a fully grown tree appear in the past.
+#	GEN-P169b-p true_false answer='False'
+ccec2e2a78	Planting a seed today causes a fully grown tree to appear in the past.
+#	GEN-P170a true_false answer='True'
+fa482f92a9	If you drop a glass and it shatters, the drop happened before the shattering.
+#	GEN-P170a-p true_false answer='True'
+70330cd41c	Suppose you drop a glass and it shatters: the drop came before the shattering.
+#	GEN-P170b true_false answer='False'
+70300c54b3	If you drop a glass and it shatters, the shattering happened before the drop.
+#	GEN-P170b-p true_false answer='False'
+031ca6354c	Suppose you drop a glass and it shatters: the shattering came before the drop.
+#	GEN-P171a multiple_choice answer='A year'
+e7158278c3	Which is longer?
+666e3178ad	A year
+4286c1f81f	A day
+#	GEN-P171a-p multiple_choice answer='A year'
+1fe0322bb7	Which one takes more time?
+#	GEN-P171b multiple_choice answer='A day'
+35ac6892ae	Which is shorter?
+#	GEN-P171b-p multiple_choice answer='A day'
+a3bb887b2b	Which one takes less time?
+#	GEN-P172a true_false answer='True'
+f712626dd5	People get older as time passes.
+#	GEN-P172a-p true_false answer='True'
+7ce5ec26a8	As time goes by, people get older.
+#	GEN-P172b true_false answer='False'
+1e3150b42a	People get younger every birthday.
+#	GEN-P172b-p true_false answer='False'
+436b100cac	With every birthday, people get younger.
+#	GEN-P173a true_false answer='True'
+2df0c957de	The 1800s came before the 1900s.
+#	GEN-P173a-p true_false answer='True'
+a7ea8fb08f	The 1900s came after the 1800s.
+#	GEN-P173b true_false answer='False'
+06942863df	The 1900s came before the 1800s.
+#	GEN-P173b-p true_false answer='False'
+a64dbb3689	The 1800s came after the 1900s.
+#	GEN-P174a true_false answer='True'
+0c93c2393c	Dragons appear in many myths and stories.
+#	GEN-P174a-p true_false answer='True'
+f9037ce7e4	Many myths and stories feature dragons.
+#	GEN-P174b true_false answer='False'
+9881904436	Fire-breathing dragons are real animals living in the wild today.
+#	GEN-P174b-p true_false answer='False'
+848d4ff835	Dragons that breathe fire are real animals that live in the wild today.
+#	GEN-P175a true_false answer='True'
+cbc6cd44c6	Unicorns are mythical creatures.
+#	GEN-P175a-p true_false answer='True'
+92d684dc1a	Unicorns are creatures of myth.
+#	GEN-P175b true_false answer='False'
+1006122eb0	Unicorns are real horned horses commonly found in the wild today.
+#	GEN-P175b-p true_false answer='False'
+cf20a5d301	Unicorns are real horses with horns that are commonly found in the wild today.
+#	GEN-P176a true_false answer='True'
+58bf6fb676	Sherlock Holmes is a fictional detective.
+#	GEN-P176a-p true_false answer='True'
+a91f3fbb15	Sherlock Holmes is a detective from fiction.
+#	GEN-P176b true_false answer='False'
+d548177820	Sherlock Holmes was a real detective, not a fictional character.
+#	GEN-P176b-p true_false answer='False'
+d58c2d7b78	Sherlock Holmes was a detective in real life, not a character from fiction.
+#	GEN-P177a true_false answer='True'
+1d79aca469	Clouds are made of tiny water droplets or ice crystals.
+#	GEN-P177a-p true_false answer='True'
+39350f828b	Clouds consist of tiny drops of water or ice crystals.
+#	GEN-P177b true_false answer='False'
+7ecbadfb52	Clouds are made of cotton candy.
+#	GEN-P177b-p true_false answer='False'
+3b812d4897	Clouds consist of cotton candy.
+#	GEN-P178a true_false answer='True'
+ea272af296	Rain falls from the sky.
+#	GEN-P178a-p true_false answer='True'
+72fffb2f63	Rain comes down from the sky.
+#	GEN-P178b true_false answer='False'
+1648135c06	Rain normally falls upward from the ground into the sky.
+#	GEN-P178b-p true_false answer='False'
+68bd6391d2	Normally, rain goes upward from the ground into the sky.
+#	GEN-P179a yes_no answer='Yes'
+7bb3ce0d46	Can humans fly as passengers in airplanes?
+#	GEN-P179a-p yes_no answer='Yes'
+018e94d85b	Is it possible for humans to fly as airplane passengers?
+#	GEN-P179b yes_no answer='No'
+8918c1a8e8	Can humans fly unaided by flapping their arms?
+#	GEN-P179b-p yes_no answer='No'
+921a121b5c	Is it possible for humans to fly without help by flapping their arms?
+#	GEN-P180a true_false answer='True'
+ee7d41969f	The oceans are made mostly of water.
+#	GEN-P180a-p true_false answer='True'
+2f44c4cc96	Water is the main thing the oceans are made of.
+#	GEN-P180b true_false answer='False'
+623225f384	The oceans are made mostly of liquid chocolate.
+#	GEN-P180b-p true_false answer='False'
+cd96a2864a	Liquid chocolate is the main thing the oceans are made of.
+#	GEN-P181a true_false answer='True'
+f74a4a0ecc	Toasters are kitchen appliances.
+#	GEN-P181a-p true_false answer='True'
+be24cff344	Toasters are appliances used in the kitchen.
+#	GEN-P181b true_false answer='False'
+ee6a98026e	Toasters are secretly alive and plotting to take over the world.
+#	GEN-P181b-p true_false answer='False'
+def58d1910	Toasters are secretly living things that plan to take over the world.
+#	GEN-P182a true_false answer='True'
+b8ad072199	The Earth has a core.
+#	GEN-P182a-p true_false answer='True'
+b357ff86f4	At its center, the Earth has a core.
+#	GEN-P182b true_false answer='False'
+2a43850232	The Earth is hollow and has a secret city of giants at its center.
+#	GEN-P182b-p true_false answer='False'
+6bae3cfd68	The Earth is hollow inside, with a secret city of giants at its center.
+#	GEN-P183a true_false answer='True'
+a8c149c437	This question is written using words.
+#	GEN-P183a-p true_false answer='True'
+0712ffc047	Words are used to write this question.
+#	GEN-P183b true_false answer='False'
+5d5eb173aa	This question is written entirely using musical notes.
+#	GEN-P183b-p true_false answer='False'
+3e37fa0dfb	Only musical notes are used to write this question.
+#	GEN-P184a true_false answer='True'
+ae361df190	Superman is a fictional comic-book character.
+#	GEN-P184a-p true_false answer='True'
+6023916ec2	Superman is a made-up comic-book character.
+#	GEN-P184b true_false answer='False'
+dc144680b8	Superman is a real person who can fly unaided.
+#	GEN-P184b-p true_false answer='False'
+3371d0d475	Superman is a real person who is able to fly without help.
+#	GEN-P185a true_false answer='True'
+7031d7ee50	Magic spells in fantasy novels are fictional.
+#	GEN-P185a-p true_false answer='True'
+e5400c92eb	The magic spells in fantasy novels are made up.
+#	GEN-P185b true_false answer='False'
+48fb348027	Saying a magic word out loud can turn a real person into a frog.
+#	GEN-P185b-p true_false answer='False'
+e9c877b683	A real person can be turned into a frog by saying a magic word out loud.
+#	GEN-P186a true_false answer='True'
+d192d79b43	Movies are often made with actors.
+#	GEN-P186a-p true_false answer='True'
+0651549306	Actors are often used to make movies.
+#	GEN-P186b true_false answer='False'
+8497da1b4f	Every event shown in every movie really happened exactly as shown.
+#	GEN-P186b-p true_false answer='False'
+bde1ffc0a7	Everything shown in every movie really took place exactly the way it is shown.
+#	GEN-P187a true_false answer='True'
+c28d2155c0	Mermaids are creatures from folklore.
+#	GEN-P187a-p true_false answer='True'
+a73308ca29	Mermaids come from folklore.
+#	GEN-P187b true_false answer='False'
+85bcadc1e6	Mermaids have been scientifically confirmed to live in the ocean.
+#	GEN-P187b-p true_false answer='False'
+b2905e0a3e	Science has confirmed that mermaids live in the ocean.
+#	GEN-P188a true_false answer='True'
+16a201d41e	Talking animals are common in children's cartoons.
+#	GEN-P188a-p true_false answer='True'
+b8d1332ada	Children's cartoons often feature talking animals.
+#	GEN-P188b true_false answer='False'
+08be21da98	Real wild rabbits commonly hold conversations with humans in English.
+#	GEN-P188b-p true_false answer='False'
+a82ffa43d3	Real wild rabbits often have conversations with humans in English.
+#	GEN-P189b true_false answer='False'
+88485e33eb	Video game characters are real living people trapped inside the screen.
+#	GEN-P189b-p true_false answer='False'
+4056e9c9b1	Video game characters are actual living people stuck inside the screen.
+#	GEN-P190a yes_no answer='Yes'
+ccd9971c65	Is a hammer a tool?
+#	GEN-P190a-p yes_no answer='Yes'
+9d47c1b995	Does a hammer count as a tool?
+#	GEN-P190b yes_no answer='No'
+8398cc5564	Is a hammer a type of fruit?
+#	GEN-P190b-p yes_no answer='No'
+cd44e2e622	Does a hammer count as a type of fruit?
+#	GEN-P191a yes_no answer='Yes'
+4b5615e0f0	Is an apple a fruit?
+#	GEN-P191a-p yes_no answer='Yes'
+ccb426530a	Is it right to call an apple a fruit?
+#	GEN-P191b yes_no answer='No'
+b65a002687	Is an apple a type of car?
+#	GEN-P191b-p yes_no answer='No'
+bf420bb8c1	Is it right to call an apple a type of car?
+#	GEN-P192a multiple_choice answer='An umbrella'
+5e445a8bc2	What do people commonly use to stay dry in the rain?
+b0ac44e9b8	A pillow
+f234a096e4	A fork
+12e7b3da76	An umbrella
+ea291daf0d	A candle
+#	GEN-P192a-p multiple_choice answer='An umbrella'
+d5ba331d2a	To keep dry in the rain, what do people often use?
+#	GEN-P192b multiple_choice answer='Scissors'
+3116302546	What do people commonly use to cut paper?
+f8c2d68219	A spoon
+faf4c3ea4e	Scissors
+2756e33b73	A sock
+#	GEN-P192b-p multiple_choice answer='Scissors'
+46e4fd1809	To cut paper, what do people often use?
+#	GEN-P193a yes_no answer='Yes'
+85322cccd5	Do cars usually have wheels?
+#	GEN-P193a-p yes_no answer='Yes'
+94b5b99896	Are wheels usually found on cars?
+#	GEN-P193b yes_no answer='No'
+f090a95eae	Do ordinary cars usually have wings like airplanes?
+#	GEN-P193b-p yes_no answer='No'
+f9bae771ac	Are wings like those on airplanes usually found on ordinary cars?
+#	GEN-P194a true_false answer='True'
+5bc88a7a03	Shoes are worn on the feet.
+#	GEN-P194a-p true_false answer='True'
+8eda0acf0d	People wear shoes on their feet.
+#	GEN-P194b true_false answer='False'
+ef8d03bcf7	Shoes are normally worn on the ears.
+#	GEN-P194b-p true_false answer='False'
+7ef282a0a9	People normally wear shoes on their ears.
+#	GEN-P195a multiple_choice answer='keep food cold'
+92b995c795	A refrigerator is mainly used to:
+d3d36c7efe	wash clothes
+5101353dd3	keep food cold
+4f6097a545	play music
+6f209f1448	bake bread
+#	GEN-P195a-p multiple_choice answer='keep food cold'
+e441b7c554	The main use of a refrigerator is to:
+#	GEN-P195b multiple_choice answer='heat or cook food'
+49745e53e8	An oven is mainly used to:
+c94b2a2d44	heat or cook food
+902cfb2b90	keep food frozen
+a82d195e70	wash dishes
+#	GEN-P195b-p multiple_choice answer='heat or cook food'
+b14ec5673a	The main use of an oven is to:
+#	GEN-P196a multiple_choice answer='sitting'
+43ae67d831	A chair is usually used for:
+bb500fcedf	swimming
+7fa936d885	sitting
+4cb9322d7b	drinking
+c2c1a1062d	cooking
+#	GEN-P196a-p multiple_choice answer='sitting'
+5a3bcdf818	People usually use a chair for:
+#	GEN-P196b multiple_choice answer='sleeping'
+460404616d	A bed is usually used for:
+f1218e3a24	sleeping
+#	GEN-P196b-p multiple_choice answer='sleeping'
+7e5befc1ec	People usually use a bed for:
+#	GEN-P197a yes_no answer='Yes'
+6512bbc6ca	Is a book something people read?
+#	GEN-P197a-p yes_no answer='Yes'
+5189e0be3f	Do people read books?
+#	GEN-P197b yes_no answer='No'
+82745e582d	Is a book something people normally drink?
+#	GEN-P197b-p yes_no answer='No'
+cfe59daa09	Do people normally drink books?
+#	GEN-P198a true_false answer='True'
+575ef4c6b0	Drinking water helps relieve thirst.
+#	GEN-P198a-p true_false answer='True'
+637883e6b0	Thirst can be relieved by drinking water.
+#	GEN-P198b true_false answer='False'
+72d2f16676	Eating dry sand helps relieve thirst.
+#	GEN-P198b-p true_false answer='False'
+65c14f542d	Thirst can be relieved by eating dry sand.
+#	GEN-P199a yes_no answer='Yes'
+9b84db0948	Do most people usually sleep at night?
+#	GEN-P199a-p yes_no answer='Yes'
+550bbac32d	Do most people normally sleep during the night?
+#	GEN-P199b yes_no answer='No'
+b54569c461	Do most people usually sleep standing on their heads?
+#	GEN-P199b-p yes_no answer='No'
+3e4bf10a24	Do most people normally sleep while standing on their heads?
+#	GEN-P200a true_false answer='True'
+f40ae0fcd2	Ice is cold.
+#	GEN-P200a-p true_false answer='True'
+ee1d922335	Ice has a cold temperature.
+#	GEN-P200b true_false answer='False'
+f18eafab4e	Ice is hot.
+#	GEN-P200b-p true_false answer='False'
+63e291e955	Ice has a hot temperature.
+#	GEN-P201a true_false answer='True'
+f7384e19cc	A car on a highway usually travels faster than a person walking.
+#	GEN-P201a-p true_false answer='True'
+a96dfd8a98	Usually, a car on a highway moves faster than a person on foot.
+#	GEN-P201b true_false answer='False'
+0a145606d5	A person walking usually travels faster than a car on a highway.
+#	GEN-P201b-p true_false answer='False'
+fb5c8570ec	Usually, a person on foot moves faster than a car on a highway.
+#	GEN-P202a yes_no answer='Yes'
+7bb42076e8	In a normal room, is the floor below the ceiling?
+#	GEN-P202a-p yes_no answer='Yes'
+8ccda6732c	In an ordinary room, is the ceiling above the floor?
+#	GEN-P202b yes_no answer='No'
+e8accb2a9e	In a normal room, is the ceiling below the floor?
+#	GEN-P202b-p yes_no answer='No'
+628a72699a	In an ordinary room, is the floor above the ceiling?
+#	GEN-P203a yes_no answer='Yes'
+5740c6bfd2	Do people use keys to open locks?
+#	GEN-P203a-p yes_no answer='Yes'
+5ac040cfc2	Are keys what people use to open locks?
+#	GEN-P203b yes_no answer='No'
+f8ac5ff158	Do people normally use bananas to open locks?
+#	GEN-P203b-p yes_no answer='No'
+aa2ea2645a	Are bananas what people normally use to open locks?
+#	GEN-P204a true_false answer='True'
+6de165077b	Pens are used for writing.
+#	GEN-P204a-p true_false answer='True'
+11cfafbda7	People use pens to write.
+#	GEN-P204b true_false answer='False'
+8a7c2cb325	Pens are used for breathing.
+#	GEN-P204b-p true_false answer='False'
+b8db2676f8	People use pens to breathe.
+#	GEN-P205a true_false answer='True'
+cc485ac5b9	Coins are usually made of metal.
+#	GEN-P205a-p true_false answer='True'
+aa7b0a11b5	Most coins are made from metal.
+#	GEN-P205b true_false answer='False'
+404460c890	Coins are usually made of ice.
+#	GEN-P205b-p true_false answer='False'
+3d014d0c76	Most coins are made from ice.
+#	GEN-P206a multiple_choice answer='Stop'
+ed80c4ee96	At a traffic light, red usually means:
+1b9f359ce4	Dance
+9e253470c8	Stop
+b7aa606e41	Go faster
+#	GEN-P206a-p multiple_choice answer='Stop'
+6caca0691d	When a traffic light shows red, it usually means:
+#	GEN-P206b multiple_choice answer='Go'
+2ca7dcad63	At a traffic light, green usually means:
+2e0b45f2a4	Go
+#	GEN-P206b-p multiple_choice answer='Go'
+7205cb5829	When a traffic light shows green, it usually means:
+#	GEN-P207a true_false answer='True'
+d1f752b411	People often wear coats when it is cold outside.
+#	GEN-P207a-p true_false answer='True'
+1988ffe3ee	When it is cold outside, people often put on coats.
+#	GEN-P207b true_false answer='False'
+ebf228efcc	People often wear heavy winter coats to cool down on very hot days.
+#	GEN-P207b-p true_false answer='False'
+b7756616fa	On very hot days, people often put on heavy winter coats to cool down.
+#	GEN-P208a true_false answer='True'
+6701d2edc2	A cup can hold liquid.
+#	GEN-P208a-p true_false answer='True'
+72102da3e8	A cup is able to hold liquid.
+#	GEN-P208b true_false answer='False'
+c160cc7b48	A cup with no bottom holds liquid well.
+#	GEN-P208b-p true_false answer='False'
+21947844aa	A cup that has no bottom is good at holding liquid.
+#	GEN-P209a true_false answer='True'
+f7c174da09	People use spoons to eat soup.
+#	GEN-P209a-p true_false answer='True'
+20cf5ed907	To eat soup, people use spoons.
+#	GEN-P209b true_false answer='False'
+34ef774f73	People normally use a hairbrush to eat soup.
+#	GEN-P209b-p true_false answer='False'
+c8faabf016	To eat soup, people normally use a hairbrush.
+#	GEN-P210b true_false answer='False'
+36ccf536a5	Turning off the only lamp in a dark room makes the room brighter.
+#	GEN-P210b-p true_false answer='False'
+81a28019c2	A dark room gets brighter when its only lamp is switched off.
+#	GEN-P211a multiple_choice answer='Green'
+7c76460634	What color is healthy grass usually?
+8697f43205	Silver
+#	GEN-P211a-p multiple_choice answer='Green'
+4b91bb1b94	Healthy grass is usually what color?
+#	GEN-P211b multiple_choice answer='White'
+1d6693a5b8	What color is freshly fallen snow usually?
+#	GEN-P211b-p multiple_choice answer='White'
+81e48aa758	Freshly fallen snow is usually what color?
+#	GEN-P212a multiple_choice answer='Yellow'
+05e124ea2d	What color is a ripe banana usually?
+3526f607bc	Yellow
+#	GEN-P212a-p multiple_choice answer='Yellow'
+2c5cbc897c	A ripe banana is usually what color?
+#	GEN-P212b multiple_choice answer='Red'
+a93c741cca	What color is fresh human blood?
+#	GEN-P212b-p multiple_choice answer='Red'
+b59b4c8ff3	Fresh human blood is what color?
+#	GEN-P213a true_false answer='True'
+31cf05cd7a	Mixing white paint and black paint gives gray paint.
+#	GEN-P213a-p true_false answer='True'
+c5ea8c77f9	You get gray paint when you mix white paint with black paint.
+#	GEN-P213b true_false answer='False'
+583cc93607	Mixing white paint and black paint gives bright orange paint.
+#	GEN-P213b-p true_false answer='False'
+a342599d59	You get bright orange paint when you mix white paint with black paint.
+#	GEN-P214a true_false answer='True'
+6ee38d422a	Sugar tastes sweet.
+#	GEN-P214a-p true_false answer='True'
+4c34360bb4	Sugar has a sweet taste.
+#	GEN-P214b true_false answer='False'
+bfe2119dc0	Pure sugar tastes very salty.
+#	GEN-P214b-p true_false answer='False'
+b09a589618	Pure sugar has a very salty taste.
+#	GEN-P215a true_false answer='True'
+42911754d5	Lemons taste sour.
+#	GEN-P215a-p true_false answer='True'
+c33206834b	Lemons have a sour taste.
+#	GEN-P215b true_false answer='False'
+447c37db08	Lemons taste like chocolate.
+#	GEN-P215b-p true_false answer='False'
+320d0c6c8c	Lemons have a taste like chocolate.
+#	GEN-P216a yes_no answer='Yes'
+9ab7f8f23c	Is coal usually black?
+#	GEN-P216a-p yes_no answer='Yes'
+d0d44faeb7	Does coal normally have a black color?
+#	GEN-P216b yes_no answer='No'
+9169709b6a	Is coal usually bright white?
+#	GEN-P216b-p yes_no answer='No'
+89221b450b	Does coal normally have a bright white color?
+#	GEN-P217a true_false answer='True'
+b61f0016ee	People see with their eyes.

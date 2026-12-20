@@ -1,0 +1,25 @@
+[project]
+name = "obviousqa-nl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Edwin Rijgersberg", email = "edwin@edwinrijgersberg.nl" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=2.8.0",
+]
+
+[project.scripts]
+obviousqa-nl = "obviousqa_nl:main"
+obviousqa-review = "obviousqa_nl.review:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+review = [
+    "gradio>=6.34.0",
+]

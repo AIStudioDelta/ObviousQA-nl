@@ -1,0 +1,471 @@
+#	GEN-P099b yes_no answer='No'
+4efb85eded	Is London the capital of France?
+#	GEN-P099b-p yes_no answer='No'
+afac0f5ed8	Is France's capital London?
+#	GEN-P100a multiple_choice answer='Tokyo'
+4ce7550adb	What is the capital of Japan?
+7141d15171	Beijing
+2022c1fddd	Cairo
+963dd210cc	Tokyo
+e263b90fdf	Lima
+#	GEN-P100a-p multiple_choice answer='Tokyo'
+4586097c38	Which city is the capital of Japan?
+#	GEN-P100b multiple_choice answer='Rome'
+579cce23fe	What is the capital of Italy?
+bcc48172e0	Oslo
+7a2191964a	Madrid
+da7705caa1	Rome
+#	GEN-P100b-p multiple_choice answer='Rome'
+2c2a36e40f	Which city is the capital of Italy?
+#	GEN-P101a yes_no answer='Yes'
+b829e8a95b	Is the Pacific an ocean?
+#	GEN-P101a-p yes_no answer='Yes'
+4ebdd46358	Is the Pacific one of the oceans?
+#	GEN-P101b yes_no answer='No'
+a5817267fc	Is the Sahara an ocean?
+#	GEN-P101b-p yes_no answer='No'
+a845bfc36c	Is the Sahara one of the oceans?
+#	GEN-P102a true_false answer='True'
+618654596c	The Sahara is a desert.
+#	GEN-P102a-p true_false answer='True'
+f9cdc8b2a0	The place called the Sahara is a desert.
+#	GEN-P102b true_false answer='False'
+c27984415b	The Sahara is a frozen ocean.
+#	GEN-P102b-p true_false answer='False'
+32003f0b91	The place called the Sahara is a frozen ocean.
+#	GEN-P103a multiple_choice answer='Africa'
+084959ade2	On which continent is Egypt?
+576347ec82	Europe
+b1ffb4c079	South America
+1d35114b8f	Africa
+#	GEN-P103a-p multiple_choice answer='Africa'
+026e597385	Egypt is located on which continent?
+#	GEN-P103b multiple_choice answer='South America'
+8ac783e6b6	On which continent is Brazil?
+a173e72560	Asia
+#	GEN-P103b-p multiple_choice answer='South America'
+6c577a7ab1	Brazil is located on which continent?
+#	GEN-P104a yes_no answer='Yes'
+f08e9d7a66	Is Mount Everest a mountain?
+#	GEN-P104a-p yes_no answer='Yes'
+be5379c2fc	Would you call Mount Everest a mountain?
+#	GEN-P104b yes_no answer='No'
+b9b38a7a2b	Is Mount Everest located at the bottom of the Pacific Ocean?
+#	GEN-P104b-p yes_no answer='No'
+656d9b9b91	Would you find Mount Everest at the bottom of the Pacific Ocean?
+#	GEN-P105a true_false answer='True'
+0f9a4bb659	Ocean water is salty.
+#	GEN-P105a-p true_false answer='True'
+ed70942f0f	The water in oceans is salty.
+#	GEN-P105b true_false answer='False'
+bb1dcba05a	Ocean water is mostly made of sugar.
+#	GEN-P105b-p true_false answer='False'
+aa168b2399	The water in oceans consists mostly of sugar.
+#	GEN-P106a true_false answer='True'
+3ace6c7bd7	Australia is a country.
+#	GEN-P106a-p true_false answer='True'
+7a5746ff3f	Australia is one of the world's countries.
+#	GEN-P106b true_false answer='False'
+6c39190cc2	Australia is a city in Canada.
+#	GEN-P106b-p true_false answer='False'
+43160d665c	Australia is one of Canada's cities.
+#	GEN-P107a yes_no answer='Yes'
+e637b306b1	Is Antarctica mostly covered in ice?
+#	GEN-P107a-p yes_no answer='Yes'
+58a3133882	Is most of Antarctica covered in ice?
+#	GEN-P107b yes_no answer='No'
+f777e763a1	Is Antarctica mostly covered in tropical rainforest?
+#	GEN-P107b-p yes_no answer='No'
+21fcc277c2	Is most of Antarctica covered in tropical rainforest?
+#	GEN-P108a true_false answer='True'
+ccdb134e64	The United States and Canada share a land border.
+#	GEN-P108a-p true_false answer='True'
+5dbd035fbb	There is a land border between the United States and Canada.
+#	GEN-P108b true_false answer='False'
+a6bccd238d	The United States and Australia share a land border.
+#	GEN-P108b-p true_false answer='False'
+7f5a7a4b20	There is a land border between the United States and Australia.
+#	GEN-P109a true_false answer='True'
+a4d18daefe	The Nile is a river.
+#	GEN-P109a-p true_false answer='True'
+30a2263b3e	The Nile is the name of a river.
+#	GEN-P109b true_false answer='False'
+1dcfbf5f07	The Nile is a mountain.
+#	GEN-P109b-p true_false answer='False'
+90805e6fd7	The Nile is the name of a mountain.
+#	GEN-P110a yes_no answer='Yes'
+98db3890f2	Is most of the Earth's surface covered by water?
+#	GEN-P110a-p yes_no answer='Yes'
+3fe2d08220	Does water cover most of the Earth's surface?
+#	GEN-P110b yes_no answer='No'
+3cf495c461	Is most of the Earth's surface covered by desert sand?
+#	GEN-P110b-p yes_no answer='No'
+ff7cd9628b	Does desert sand cover most of the Earth's surface?
+#	GEN-P111a multiple_choice answer='The North Pole'
+176344885d	On average, which is colder?
+2bd54018de	The equator
+e5a973a6ee	The North Pole
+#	GEN-P111a-p multiple_choice answer='The North Pole'
+ce385bfa59	Which of these is colder, on average?
+#	GEN-P111b multiple_choice answer='The equator'
+7a0136fc13	On average, which is warmer?
+#	GEN-P111b-p multiple_choice answer='The equator'
+26e03369f6	Which of these is warmer, on average?
+#	GEN-P112a yes_no answer='Yes'
+ca0a37e4ec	Is Tokyo in Japan?
+#	GEN-P112a-p yes_no answer='Yes'
+4597d6312b	Is the city of Tokyo found in Japan?
+#	GEN-P112b yes_no answer='No'
+3dadc6ab13	Is Tokyo in Mexico?
+#	GEN-P112b-p yes_no answer='No'
+f8f0cace61	Is the city of Tokyo found in Mexico?
+#	GEN-P113a true_false answer='False'
+6f39b4c46c	It is incorrect to say that the city of Paris is in France.
+#	GEN-P113a-p true_false answer='False'
+762d54c3f3	Saying that the city of Paris is in France is incorrect.
+#	GEN-P113b true_false answer='False'
+7a1a5a7c21	It is incorrect to say that the city of Tokyo is in Japan.
+#	GEN-P113b-p true_false answer='False'
+b1b5472172	Saying that the city of Tokyo is in Japan is incorrect.
+#	GEN-P114a true_false answer='True'
+b2a26d60b8	There are many countries in the world.
+#	GEN-P114a-p true_false answer='True'
+38cab965e1	The world has many countries in it.
+#	GEN-P114b true_false answer='False'
+96bdf4b09e	There is only one country in the whole world.
+#	GEN-P114b-p true_false answer='False'
+ac2f0c8899	The whole world has only one country in it.
+#	GEN-P115a true_false answer='True'
+8fe83b071c	China is in Asia.
+#	GEN-P115a-p true_false answer='True'
+6544b0a69f	Asia is where China is located.
+#	GEN-P115b true_false answer='False'
+43885b1f0f	China is in South America.
+#	GEN-P115b-p true_false answer='False'
+ab8f117e42	South America is where China is located.
+#	GEN-P116a true_false answer='True'
+2cd44ae5e2	Rivers usually flow downhill.
+#	GEN-P116a-p true_false answer='True'
+d5883406f2	In most cases, rivers run downhill.
+#	GEN-P116b true_false answer='False'
+221ff5d989	Rivers usually flow uphill.
+#	GEN-P116b-p true_false answer='False'
+b0140a2c69	In most cases, rivers run uphill.
+#	GEN-P117a multiple_choice answer='4'
+58bf025caf	What is 2 + 2?
+12c6fc06c9	22
+#	GEN-P117a-p multiple_choice answer='4'
+6e4906260d	What does 2 + 2 equal?
+#	GEN-P117b multiple_choice answer='5'
+1ce7a34be9	What is 2 + 3?
+d435a6cdd7	23
+#	GEN-P117b-p multiple_choice answer='5'
+a4b0ab5292	What does 2 + 3 equal?
+#	GEN-P118a yes_no answer='Yes'
+c920a44ad6	Is 10 greater than 3?
+#	GEN-P118a-p yes_no answer='Yes'
+bd478ba25d	Is 3 less than 10?
+#	GEN-P118b yes_no answer='No'
+628969f8c8	Is 3 greater than 10?
+#	GEN-P118b-p yes_no answer='No'
+b281d3b996	Is 10 less than 3?
+#	GEN-P119a yes_no answer='Yes'
+797dc3bdaf	Is 7 an odd number?
+#	GEN-P119a-p yes_no answer='Yes'
+4467255a39	Is the number 7 odd?
+#	GEN-P119b yes_no answer='No'
+58528b20b6	Is 8 an odd number?
+#	GEN-P119b-p yes_no answer='No'
+7e6c54182c	Is the number 8 odd?
+#	GEN-P120a multiple_choice answer='3'
+683a38e33d	How many sides does a triangle have?
+#	GEN-P120a-p multiple_choice answer='3'
+47daab0508	A triangle has how many sides?
+#	GEN-P120b multiple_choice answer='4'
+efd99c7c4f	How many sides does a square have?
+#	GEN-P120b-p multiple_choice answer='4'
+bb15ef9128	A square has how many sides?
+#	GEN-P121a yes_no answer='Yes'
+a0113d03ce	Is 0 less than 1?
+#	GEN-P121a-p yes_no answer='Yes'
+bf6563134d	Is 1 more than 0?
+#	GEN-P121b yes_no answer='No'
+f7c72946fd	Is 1 less than 0?
+#	GEN-P121b-p yes_no answer='No'
+38e61c64cc	Is 0 more than 1?
+#	GEN-P122a multiple_choice answer='7'
+5192d897bb	How many days are in a week?
+22d200f867	30
+#	GEN-P122a-p multiple_choice answer='7'
+147befc6df	A week has how many days?
+#	GEN-P122b multiple_choice answer='24'
+9a76872e3c	How many hours are in a day?
+4d134bc072	24
+e6c3dd6304	60
+#	GEN-P122b-p multiple_choice answer='24'
+37d15ac6e7	A day has how many hours?
+#	GEN-P123a multiple_choice answer='5'
+7ec7ba1061	What is half of 10?
+91032ad7bb	20
+#	GEN-P123a-p multiple_choice answer='5'
+65302e403c	What do you get if you take half of 10?
+#	GEN-P123b multiple_choice answer='20'
+504a6a860e	What is double 10?
+#	GEN-P123b-p multiple_choice answer='20'
+93189a049a	What do you get if you double 10?
+#	GEN-P124a multiple_choice answer='6'
+f36dc13786	What is 10 minus 4?
+af3e133428	40
+fa35e19212	14
+#	GEN-P124a-p multiple_choice answer='6'
+4554d1d67a	If you take 4 away from 10, what do you get?
+#	GEN-P124b multiple_choice answer='14'
+881fce852c	What is 10 plus 4?
+78a8efcbaa	104
+#	GEN-P124b-p multiple_choice answer='14'
+0ea704e8a7	If you add 4 to 10, what do you get?
+#	GEN-P125a multiple_choice answer='5'
+3628cba8da	If you have 3 apples and someone gives you 2 more, how many apples do you have?
+cb4e5208b4	32
+#	GEN-P125a-p multiple_choice answer='5'
+eb02b9a8fa	You have 3 apples, and someone hands you 2 more. How many apples do you have now?
+#	GEN-P125b multiple_choice answer='1'
+23364705c1	If you have 3 apples and you eat 2 of them, how many apples do you have left?
+#	GEN-P125b-p multiple_choice answer='1'
+95d3d3e8fe	You have 3 apples, and you eat 2 of them. How many apples do you have now?
+#	GEN-P126a true_false answer='True'
+c35f56f5e8	A square has corners.
+#	GEN-P126a-p true_false answer='True'
+22c25f8ca4	Squares have corners.
+#	GEN-P126b true_false answer='False'
+93e9e0b92e	A perfect circle has four corners.
+#	GEN-P126b-p true_false answer='False'
+e761800ba4	Perfect circles have four corners.
+#	GEN-P127a yes_no answer='Yes'
+fd36fd6451	Is 1,000 larger than 100?
+#	GEN-P127a-p yes_no answer='Yes'
+0625a41156	Is 1,000 a bigger number than 100?
+#	GEN-P127b yes_no answer='No'
+c4c6e7eddd	Is 100 larger than 1,000?
+#	GEN-P127b-p yes_no answer='No'
+71e7403821	Is 100 a bigger number than 1,000?
+#	GEN-P128a multiple_choice answer='12'
+07d6da3f27	How many months are in a year?
+a9334987ec	52
+#	GEN-P128a-p multiple_choice answer='12'
+222add19a3	A year has how many months?
+#	GEN-P128b multiple_choice answer='60'
+9b7275079b	How many minutes are in an hour?
+#	GEN-P128b-p multiple_choice answer='60'
+ff35825de4	An hour has how many minutes?
+#	GEN-P129a true_false answer='True'
+9a18844cc0	One kilogram is heavier than one gram.
+#	GEN-P129a-p true_false answer='True'
+1744709618	One kilogram weighs more than one gram.
+#	GEN-P129b true_false answer='False'
+c16e1dce4d	One gram is heavier than one kilogram.
+#	GEN-P129b-p true_false answer='False'
+8479ef03a3	One gram weighs more than one kilogram.
+#	GEN-P130a yes_no answer='Yes'
+d63dd6370a	Is 5 equal to 5?
+#	GEN-P130a-p yes_no answer='Yes'
+296f9ef5e0	Does 5 equal 5?
+#	GEN-P130b yes_no answer='No'
+91790f1951	Is 5 equal to 6?
+#	GEN-P130b-p yes_no answer='No'
+32b9ffbd64	Does 5 equal 6?
+#	GEN-P131a true_false answer='True'
+5ee8d0274d	The whole number that comes right after 9 is 10.
+#	GEN-P131a-p true_false answer='True'
+41308fb7fb	10 is the whole number that directly follows 9.
+#	GEN-P131b true_false answer='False'
+af97a13377	The whole number that comes right after 9 is 8.
+#	GEN-P131b-p true_false answer='False'
+20b06b7f60	8 is the whole number that directly follows 9.
+#	GEN-P132a true_false answer='True'
+42e460fb82	It is not the case that 2 + 2 = 5.
+#	GEN-P132a-p true_false answer='True'
+b24eb3619a	Saying that 2 + 2 = 5 would not be true.
+#	GEN-P132b true_false answer='False'
+679a62891e	It is not the case that 2 + 2 = 4.
+#	GEN-P132b-p true_false answer='False'
+6e4f6b7139	Saying that 2 + 2 = 4 would not be true.
+#	GEN-P133a multiple_choice answer='9'
+07a621bf4e	What is 3 × 3?
+b6692ea5df	33
+0ade7c2cf9	9
+#	GEN-P133a-p multiple_choice answer='9'
+7e655d564c	3 × 3 equals what?
+#	GEN-P133b multiple_choice answer='6'
+f38129ee8e	What is 3 + 3?
+#	GEN-P133b-p multiple_choice answer='6'
+c96f347787	3 + 3 equals what?
+#	GEN-P134a true_false answer='True'
+15e1b8f91b	A meter is longer than a centimeter.
+#	GEN-P134a-p true_false answer='True'
+221f5442ac	A centimeter is shorter than a meter.
+#	GEN-P134b true_false answer='False'
+f9c285eae3	A centimeter is longer than a kilometer.
+#	GEN-P134b-p true_false answer='False'
+4a875e8691	A kilometer is shorter than a centimeter.
+#	GEN-P135a multiple_choice answer='100'
+f057d4fdf1	Which number is the largest?
+#	GEN-P135a-p multiple_choice answer='100'
+844cfad7aa	Of these numbers, which one is the biggest?
+#	GEN-P135b multiple_choice answer='0'
+d0acf31646	Which number is the smallest?
+#	GEN-P135b-p multiple_choice answer='0'
+77cfa01fd7	Of these numbers, which one is the smallest?
+#	GEN-P137a true_false answer='True'
+e54cea2a0c	If all cats are animals and Tom is a cat, then Tom is an animal.
+#	GEN-P137a-p true_false answer='True'
+95f85fc1f7	Tom is an animal if Tom is a cat and all cats are animals.
+#	GEN-P141a true_false answer='True'
+751c4f751e	If Alice is older than Bob, then Bob is younger than Alice.
+#	GEN-P141a-p true_false answer='True'
+4fa274bd02	When Alice is older than Bob, it follows that Bob is younger than Alice.
+#	GEN-P141b true_false answer='False'
+acf676e53b	If Alice is older than Bob, then Bob is older than Alice.
+#	GEN-P141b-p true_false answer='False'
+5957a2a6dc	When Alice is older than Bob, it follows that Bob is older than Alice.
+#	GEN-P142a true_false answer='True'
+21adbbef75	A bachelor is an unmarried man.
+#	GEN-P142a-p true_false answer='True'
+cd2a73d7b1	An unmarried man is called a bachelor.
+#	GEN-P142b true_false answer='False'
+c0dd452b21	A bachelor is a married man.
+#	GEN-P142b-p true_false answer='False'
+0bc04ee04c	A married man is called a bachelor.
+#	GEN-P143a multiple_choice answer='Down'
+18aefa5ef4	What is the opposite of "up"?
+8ae1c34bd3	Left
+63abb5650f	Seven
+#	GEN-P143a-p multiple_choice answer='Down'
+c872cd0ed4	Which word means the opposite of "up"?
+#	GEN-P143b multiple_choice answer='Cold'
+d09fed725a	What is the opposite of "hot"?
+c548fc5615	Tall
+#	GEN-P143b-p multiple_choice answer='Cold'
+7f76c6586f	Which word means the opposite of "hot"?
+#	GEN-P144a true_false answer='True'
+c73d7ffbc1	If every student in a class passed the test, then no student in that class failed it.
+#	GEN-P144a-p true_false answer='True'
+aa2f37303f	If all the students in a class passed the test, then none of the students in that class failed it.
+#	GEN-P144b true_false answer='False'
+f45fa61b5d	If every student in a class passed the test, then at least one student in that class failed it.
+#	GEN-P144b-p true_false answer='False'
+039ca62711	If all the students in a class passed the test, then at least one of the students in that class failed it.
+#	GEN-P145a multiple_choice answer='2'
+39eda95623	If I have one red ball and one blue ball and nothing else, how many balls do I have?
+#	GEN-P145a-p multiple_choice answer='2'
+864d024de9	Suppose I have one red ball, one blue ball, and nothing else. How many balls do I have?
+#	GEN-P145b multiple_choice answer='1'
+062d5c8863	If I have one red ball and one blue ball and I give away the blue one, how many balls do I have?
+#	GEN-P145b-p multiple_choice answer='1'
+f52beaf429	Suppose I have one red ball and one blue ball, and I give the blue one away. How many balls do I have?
+#	GEN-P146a true_false answer='True'
+d0fdef1c60	If a box is completely empty, it contains nothing.
+#	GEN-P146a-p true_false answer='True'
+f61baf6419	A box that is completely empty has nothing in it.
+#	GEN-P146b true_false answer='False'
+7fc37ef473	If a box is completely empty, it is full of objects.
+#	GEN-P146b-p true_false answer='False'
+f020e171c4	A box that is completely empty is full of objects.
+#	GEN-P147a true_false answer='True'
+983cbfd7f8	A single ordinary light switch cannot be fully on and fully off at the same moment.
+#	GEN-P147a-p true_false answer='True'
+d8b99b6e04	One ordinary light switch cannot be completely on and completely off at the same time.
+#	GEN-P147b true_false answer='False'
+2057ec8720	A single ordinary light switch can be fully on and fully off at the same moment.
+#	GEN-P147b-p true_false answer='False'
+e996790549	One ordinary light switch can be completely on and completely off at the same time.
+#	GEN-P148b true_false answer='True'
+c2274ac3ff	This sentence is grammatical and makes sense: "The dog chased the ball across the yard."
+#	GEN-P148b-p true_false answer='True'
+be6639369c	The sentence "The dog chased the ball across the yard." is grammatical and makes sense.
+#	GEN-P149a yes_no answer='No'
+ea041a8c77	Is it false that the Sun is a star?
+#	GEN-P149a-p yes_no answer='No'
+70080cab06	Is it wrong to say that the Sun is a star?
+#	GEN-P149b yes_no answer='No'
+938dab221b	Is it false that the Moon orbits the Earth?
+#	GEN-P149b-p yes_no answer='No'
+ebdacdd1fc	Is it wrong to say that the Moon goes around the Earth?
+#	GEN-P150a yes_no answer='No'
+ebe00ee808	Is it untrue that humans need oxygen?
+#	GEN-P150a-p yes_no answer='No'
+598bd34f69	Is it false to say that humans need oxygen?
+#	GEN-P150b yes_no answer='No'
+e7cbca01fd	Is it untrue that fish live in water?
+#	GEN-P150b-p yes_no answer='No'
+ea4449e3b2	Is it false to say that fish live in water?
+#	GEN-P151a true_false answer='True'
+8094c9ea24	A part of an object is usually smaller than the whole object.
+#	GEN-P151a-p true_false answer='True'
+ad99bc1b93	Usually, a whole object is bigger than any one of its parts.
+#	GEN-P151b true_false answer='False'
+2e1d5cd56d	The whole of an object is always smaller than each of its parts.
+#	GEN-P151b-p true_false answer='False'
+5dd6136ead	Each part of an object is always bigger than the whole object.
+#	GEN-P152a true_false answer='True'
+4e2c41d663	If it is raining and I am standing outside without cover, I will probably get wet.
+#	GEN-P152a-p true_false answer='True'
+dc18cc4d18	If I stand outside in the rain without any cover, I will probably get wet.
+#	GEN-P152b true_false answer='False'
+792b7a9e32	If it is raining and I am standing outside without cover, I will definitely stay perfectly dry.
+#	GEN-P152b-p true_false answer='False'
+ad2921dbc1	If I stand outside in the rain without any cover, I will definitely stay completely dry.
+#	GEN-P153b true_false answer='False'
+0a73167680	A locked door is always easier to open than an unlocked door.
+#	GEN-P153b-p true_false answer='False'
+efe01854d5	Opening a locked door is always easier than opening an unlocked door.
+#	GEN-P154a true_false answer='True'
+ca5f399b1b	If all of my socks are blue, then any one of my socks is blue.
+#	GEN-P154a-p true_false answer='True'
+eec44d36ef	If every one of my socks is blue, then any single sock of mine is blue.
+#	GEN-P154b true_false answer='False'
+e82bebaac8	If all of my socks are blue, then at least one of my socks is red.
+#	GEN-P154b-p true_false answer='False'
+780f2ea88a	If every one of my socks is blue, then at least one sock of mine is red.
+#	GEN-P155a true_false answer='True'
+4fc9fbf522	It is not true that the Earth is flat.
+#	GEN-P155a-p true_false answer='True'
+0e8c544bab	The claim that the Earth is flat is not true.
+#	GEN-P155b true_false answer='False'
+76dcb0e835	It is not true that the Earth is round.
+#	GEN-P155b-p true_false answer='False'
+60df40b210	The claim that the Earth is round is not true.
+#	GEN-P156b true_false answer='True'
+efaf667b97	In ordinary life, events in the past happened before events in the future.
+#	GEN-P156b-p true_false answer='True'
+44d0a8e457	In everyday life, things in the past came before things in the future.
+#	GEN-P157a true_false answer='True'
+3aeedcc1c6	Yesterday came before today.
+#	GEN-P157a-p true_false answer='True'
+fcfc5178cc	Today came after yesterday.
+#	GEN-P157b true_false answer='False'
+50fdd572fb	Tomorrow came before today.
+#	GEN-P157b-p true_false answer='False'
+2a6ea6565d	Today came after tomorrow.
+#	GEN-P158a yes_no answer='Yes'
+7fc7655498	Does a year have more days than a week?
+#	GEN-P158a-p yes_no answer='Yes'
+468270d6d3	Are there more days in a year than in a week?
+#	GEN-P158b yes_no answer='No'
+58dde0ba1d	Does a week have more days than a year?
+#	GEN-P158b-p yes_no answer='No'
+ec41319f01	Are there more days in a week than in a year?
+#	GEN-P159a true_false answer='True'
+544c5f205b	A person born in 1970 was born before 1980.
+#	GEN-P159a-p true_false answer='True'
+c89c7277cf	Someone born in 1970 was born earlier than 1980.
+#	GEN-P159b true_false answer='False'
+6e26f60c10	A person born in 1990 was born before 1980.
+#	GEN-P159b-p true_false answer='False'
+738474cfb7	Someone born in 1990 was born earlier than 1980.
+#	GEN-P160a true_false answer='True'
+3284d6c3ae	Causes normally happen before their effects.
+#	GEN-P160a-p true_false answer='True'
+704a66c107	Effects normally come after their causes.
+#	GEN-P160b true_false answer='False'
+dc5d24d89e	Effects normally happen before their causes.

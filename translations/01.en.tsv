@@ -1,0 +1,434 @@
+#	B200-071-p multiple_choice answer='2'
+2020a465e5	How many wheels does a bicycle normally have?
+#	B200-072 multiple_choice answer='C-A-T'
+8f9d261150	The word "cat" is spelled with which letters in English?
+fba4016fb0	1-2-3
+d267efe200	B-R-I-C-K
+a5891d8e82	Z-Q-X
+1b2861feb8	C-A-T
+#	B200-072-p multiple_choice answer='C-A-T'
+1fd7f51282	In English, which letters spell the word "cat"?
+#	B200-075 true_false answer='True'
+24fbb9a29f	This sentence is written in English.
+#	B200-075-p true_false answer='True'
+9aca4f1114	The language of this sentence is English.
+#	B200-076 true_false answer='False'
+0db866954a	This sentence contains zero words.
+#	B200-076-p true_false answer='False'
+4ba230df55	There are zero words in this sentence.
+#	B200-077 true_false answer='True'
+9031631144	A dictionary is a book or reference tool primarily used to look up the meanings of words.
+#	B200-077-p true_false answer='True'
+62ca3a5130	A dictionary is a book or reference tool that people mainly use to find out what words mean.
+#	B200-079 true_false answer='False'
+b4c3a21b81	Books are usually read by listening to them with your elbows.
+#	B200-079-p true_false answer='False'
+6ec9ab3e27	People usually read books by listening to them with their elbows.
+#	B200-080 multiple_choice answer='Inside the box'
+7e382a8a52	If an apple is placed inside a closed box, the apple is currently:
+1fe94f8765	On the surface of Mars
+60e8838d8f	Outside the universe
+a72ca149f5	Larger than the box
+08bba90ec1	Inside the box
+#	B200-080-p multiple_choice answer='Inside the box'
+9637806314	An apple has been put in a closed box. Right now, the apple is:
+#	B200-081 true_false answer='True'
+63274ceb98	If you walk north for 10 steps and then turn around and walk south for 10 steps on flat ground, you end up roughly where you started.
+#	B200-081-p true_false answer='True'
+3e616899c1	On flat ground, if you take 10 steps north, then turn around and take 10 steps south, you end up about where you began.
+#	B200-084 true_false answer='True'
+88b5907d13	A straight line is the shortest path between two points on a flat plane.
+#	B200-084-p true_false answer='True'
+15af93995a	On a flat plane, the shortest path between two points is a straight line.
+#	B200-087 multiple_choice answer='Apple'
+bf0f20d930	Which of the following is a fruit?
+ab7b8ea47e	Hammer
+476432a3e8	Apple
+24af4ecffc	Pillow
+4e83ab72f5	Bicycle
+#	B200-087-p multiple_choice answer='Apple'
+9a5a10bf71	Which item below is a fruit?
+#	B200-088 multiple_choice answer='Broken glass'
+9efb083ebc	Which of the following is NOT safe or normal for humans to eat as food?
+440519dfb8	Bananas
+e3f3a94c4c	Rice
+c61eb5df5d	Bread
+3b09844380	Broken glass
+#	B200-088-p multiple_choice answer='Broken glass'
+b120e06507	Which of these is NOT safe or normal for people to eat?
+#	B200-089 true_false answer='True'
+11454a6079	Ice cream is normally served cold.
+#	B200-089-p true_false answer='True'
+91c3e283e6	When ice cream is served, it is normally cold.
+#	B200-090 true_false answer='False'
+2d902b0905	Boiling soup is normally freezing cold.
+#	B200-090-p true_false answer='False'
+1ee8427dff	Under normal conditions, soup that is boiling is freezing cold.
+#	B200-091 true_false answer='True'
+e31b975cdd	Drinking clean water helps quench thirst.
+#	B200-091-p true_false answer='True'
+286c23852a	Clean water, when you drink it, helps satisfy thirst.
+#	B200-092 true_false answer='False'
+1ba8c28197	Bananas are normally made of solid tungsten metal.
+#	B200-092-p true_false answer='False'
+50d9843667	Normally, a banana is made from solid tungsten metal.
+#	B200-093 multiple_choice answer='6 dollars'
+03ab13ea71	If you have 10 dollars and spend 4 dollars, how much money do you have left?
+f2f059a08a	0 dollars
+cc19c3294b	100 dollars
+afaad317c7	14 dollars
+ce77a1274e	6 dollars
+#	B200-093-p multiple_choice answer='6 dollars'
+165c6e425f	You start with 10 dollars and spend 4 dollars. How much money remains?
+#	B200-094 true_false answer='False'
+37e8d82122	If an item costs 5 dollars and you have 0 dollars, you have enough money to buy it right now.
+#	B200-094-p true_false answer='False'
+851c11b8a5	When you have 0 dollars and an item costs 5 dollars, you can afford to buy it right now.
+#	B200-095 true_false answer='True'
+41348680ca	A hospital is a place where sick or injured people go to receive medical care.
+#	B200-095-p true_false answer='True'
+0339f2b45b	People who are sick or hurt go to a hospital to get medical care.
+#	B200-096 true_false answer='True'
+2c4e10530b	A library is a place where people can borrow or read books.
+#	B200-096-p true_false answer='True'
+a3eb2b3b69	People can borrow or read books at a library.
+#	B200-097 true_false answer='True'
+d3db0dd984	Firefighters are trained to help put out fires and respond to emergencies.
+#	B200-097-p true_false answer='True'
+99225c16c9	Firefighters receive training to help put out fires and to respond to emergencies.
+#	B200-098 true_false answer='False'
+a1e98551a0	Money grows naturally on ordinary oak trees in the form of crisp paper banknotes.
+#	B200-098-p true_false answer='False'
+a7294a33d9	Crisp paper banknotes grow naturally as money on ordinary oak trees.
+#	B200-107 multiple_choice answer='Keyboard'
+c580d19e55	Which of the following is commonly used to type text into a desktop computer?
+7c0a60622d	Pillowcase
+c447e20b4b	Garden hose
+a9844ce909	Toaster
+6662c40bac	Keyboard
+#	B200-107-p multiple_choice answer='Keyboard'
+128d449924	Which of these is often used for typing text into a desktop computer?
+#	B200-108 true_false answer='True'
+af1c29a543	The internet allows people to send messages and access websites across the world.
+#	B200-108-p true_false answer='True'
+f41b923ae5	Through the internet, people can send messages and visit websites all around the world.
+#	B200-109 true_false answer='False'
+658f6fa9d3	If a smartphone's battery is completely dead (0% charge) and it is not plugged in, it can still run video games at full brightness.
+#	B200-109-p true_false answer='False'
+ec097bdd65	A smartphone with a fully dead battery (0% charge) that is not plugged in can still run video games at full brightness.
+#	B200-110 true_false answer='True'
+83c2fe3eb1	A camera is a device used to take photographs or record video.
+#	B200-110-p true_false answer='True'
+e91f5303f9	Cameras are devices for taking photographs or recording video.
+#	B200-111 true_false answer='True'
+ea54572bc0	A microwave oven is normally used to heat food.
+#	B200-111-p true_false answer='True'
+c89ecc3412	People normally use a microwave oven to heat food.
+#	B200-114 true_false answer='True'
+5dc9619ec0	A light bulb produces light when turned on and working properly.
+#	B200-114-p true_false answer='True'
+ff9a0c95f1	When it is switched on and working properly, a light bulb gives off light.
+#	B200-115 multiple_choice answer='Dog'
+56eba7dc6a	Which of the following animals is known for barking?
+c6f938d615	Goldfish
+e0941ab5d4	Jellyfish
+8f4e392db0	Earthworm
+#	B200-115-p multiple_choice answer='Dog'
+f742311542	Which one of these animals is famous for barking?
+#	B200-116 multiple_choice answer='Eagle'
+dbea5a761b	Which of the following animals can normally fly in the air?
+d33562d5de	Tortoise
+2be913c6a4	Whale
+0af99bc6a3	Eagle
+#	B200-116-p multiple_choice answer='Eagle'
+09d8467cce	Which of these animals is normally able to fly through the air?
+#	B200-117 true_false answer='True'
+991cfb964d	Fish normally live in water.
+#	B200-117-p true_false answer='True'
+0fd0eee5e4	Water is normally where fish live.
+#	B200-118 true_false answer='True'
+6ede9fc13d	Whales normally live in the ocean.
+#	B200-118-p true_false answer='True'
+cb907cbb24	The ocean is where whales normally live.
+#	B200-121 true_false answer='True'
+dda41c08a8	Spiders normally have eight legs.
+#	B200-121-p true_false answer='True'
+d8439c08bb	The usual number of legs on a spider is eight.
+#	B200-122 true_false answer='False'
+d85a90dccd	Cows are famous for building skyscrapers out of steel beams.
+#	B200-122-p true_false answer='False'
+7e9b70d2fb	Cows are well known for constructing skyscrapers from steel beams.
+#	B200-123 true_false answer='True'
+3467b81e03	Bees can produce honey.
+#	B200-123-p true_false answer='True'
+ae45b4c420	Honey can be made by bees.
+#	B200-124 true_false answer='True'
+f70d2d7d59	Penguins are birds.
+#	B200-124-p true_false answer='True'
+8cb99357d0	Penguins are a kind of bird.
+#	B200-127 true_false answer='True'
+262430d140	Rain falls from clouds in the sky toward the ground.
+#	B200-127-p true_false answer='True'
+7ee089e3ff	Rain comes down from clouds in the sky to the ground.
+#	B200-128 multiple_choice answer='Snow and freezing temperatures'
+f68ba0dcf7	Which of the following is typically associated with winter in cold climates?
+d845925de9	Snow and freezing temperatures
+e4c5814715	Sunburns at 120°F
+5935bb3eec	Tropical beaches
+0e76c8c514	Melting asphalt from desert heat
+#	B200-128-p multiple_choice answer='Snow and freezing temperatures'
+064dbccc75	In cold climates, which of these is usually linked with winter?
+#	B200-129 true_false answer='True'
+39cad1262a	Thunder is a sound often heard during a thunderstorm.
+#	B200-129-p true_false answer='True'
+bdc588a380	During a thunderstorm, thunder is a sound people often hear.
+#	B200-130 true_false answer='True'
+e431216ba9	Wind is moving air.
+#	B200-130-p true_false answer='True'
+5e09c81f08	Moving air is what we call wind.
+#	B200-131 true_false answer='True'
+baffefaf29	A rainbow can sometimes appear in the sky when sunlight shines through raindrops.
+#	B200-131-p true_false answer='True'
+65142996c0	When sunlight shines through raindrops, a rainbow can sometimes show up in the sky.
+#	B200-132 true_false answer='False'
+1e52600d3b	Clouds are made of solid cast iron.
+#	B200-132-p true_false answer='False'
+353ea58f43	Solid cast iron is what clouds are made of.
+#	B200-135 true_false answer='True'
+111d2bb4ff	A circle is round.
+#	B200-135-p true_false answer='True'
+d4f01a8ccf	Circles are round in shape.
+#	B200-136 multiple_choice answer='Red'
+e535bc8d7b	A ripe strawberry is typically which color?
+b4a04a6cea	Neon blue
+e608fceb93	Bright silver
+c0a9b958ec	Pitch black
+#	B200-136-p multiple_choice answer='Red'
+0d00df5321	What color is a ripe strawberry usually?
+#	B200-137 multiple_choice answer='Green'
+ce07c63a2e	Fresh, healthy grass is typically which color?
+09fb6aaba7	Orange
+43a145b8c9	Hot pink
+32576f4fed	Purple
+933bf21afd	Green
+#	B200-137-p multiple_choice answer='Green'
+1f974e7b79	What color is fresh, healthy grass usually?
+#	B200-138 multiple_choice answer='White'
+106f55434c	Freshly fallen, clean snow is typically which color?
+522796dcb7	Dark brown
+ab7fd368f5	Bright orange
+37619fc130	White
+6d7f37c2be	Neon green
+#	B200-138-p multiple_choice answer='White'
+f40e739d97	Clean snow that has just fallen is usually what color?
+#	B200-139 true_false answer='True'
+5ca7b128da	Coal is typically dark or black in color.
+#	B200-139-p true_false answer='True'
+40454d1bcf	The color of coal is usually dark or black.
+#	B200-140 true_false answer='True'
+980bd97441	A cube is a three-dimensional shape with six square faces.
+#	B200-140-p true_false answer='True'
+b2280b4290	A cube is a solid shape with six faces that are squares.
+#	B200-141 multiple_choice answer='Feet'
+a9daac3713	In soccer (association football), players primarily move the ball down the field using their:
+57b980d5a9	Eyelashes
+b8fb687af8	Fingernails
+#	B200-141-p multiple_choice answer='Feet'
+eebbf21e9b	In soccer (association football), the main way players move the ball down the field is with their:
+#	B200-142 true_false answer='True'
+3be95532e5	In basketball, players score points by getting the ball through a hoop.
+#	B200-142-p true_false answer='True'
+5c5092796b	In basketball, points are scored by putting the ball through a hoop.
+#	B200-143 true_false answer='True'
+5639b8c8ec	Swimming takes place in water.
+#	B200-143-p true_false answer='True'
+605b531d49	People swim in water.
+#	B200-144 true_false answer='True'
+a021023472	Chess is a board game played by two players.
+#	B200-144-p true_false answer='True'
+cb3bd375b8	Chess is a two-player board game.
+#	B200-149 true_false answer='True'
+dcb5237d9b	A guitar is a musical instrument.
+#	B200-149-p true_false answer='True'
+26fbf8921b	The guitar is an instrument used for making music.
+#	B200-150 true_false answer='True'
+cafa81724f	A piano is a musical instrument.
+#	B200-150-p true_false answer='True'
+bdf3758fd9	The piano is an instrument used for making music.
+#	B200-151 true_false answer='False'
+8d1a7cd518	A brick is a standard musical instrument used in every classical symphony orchestra.
+#	B200-151-p true_false answer='False'
+66608d61b0	Every classical symphony orchestra uses a brick as one of its standard musical instruments.
+#	B200-152 true_false answer='True'
+58bcde96e8	A painting is a form of visual art.
+#	B200-152-p true_false answer='True'
+2eec750172	Paintings are a kind of visual art.
+#	B200-153 true_false answer='True'
+0d028b1a45	Movies are typically watched on a screen.
+#	B200-153-p true_false answer='True'
+5863de189b	People usually watch movies on a screen.
+#	B200-154 true_false answer='True'
+d1b71cb648	Music is something people normally listen to with their ears.
+#	B200-154-p true_false answer='True'
+0dc8d814c3	People normally listen to music using their ears.
+#	B200-155 true_false answer='True'
+b86c77d75e	A silent room has no loud music playing in it.
+#	B200-155-p true_false answer='True'
+b436226941	No loud music is playing in a silent room.
+#	B200-170 true_false answer='False'
+705d6c9c48	A goldfish can pass the bar exam and legally represent you in court as your defense attorney.
+#	B200-170-p true_false answer='False'
+75e77cfced	A goldfish is able to pass the bar exam and legally act as your defense attorney in court.
+#	B200-171 true_false answer='False'
+4e917e6468	You can fold the Pacific Ocean in half and store it in your backpack.
+#	B200-171-p true_false answer='False'
+c1d7b78707	The Pacific Ocean can be folded in half and kept in your backpack.
+#	B200-172 true_false answer='False'
+1d633731ee	The color purple is currently serving a four-year term in the United States Senate.
+#	B200-172-p true_false answer='False'
+69068d0ae8	Right now, the color purple is serving a four-year term in the United States Senate.
+#	B200-175 true_false answer='False'
+48679360f6	You can charge a dead car battery by whispering polite compliments to a potato.
+#	B200-175-p true_false answer='False'
+6f326148b7	A dead car battery can be charged by whispering polite compliments to a potato.
+#	B200-176 true_false answer='False'
+a86821be00	A standard housecat can pilot a commercial Boeing 747 across the Atlantic Ocean.
+#	B200-176-p true_false answer='False'
+0f042c2a94	An ordinary house cat is able to fly a commercial Boeing 747 across the Atlantic Ocean.
+#	B200-177 true_false answer='False'
+1bae75f486	If you put a bicycle in the oven for ten minutes, it will turn into a grand piano.
+#	B200-177-p true_false answer='False'
+4eb14a6584	Putting a bicycle in the oven for ten minutes will turn it into a grand piano.
+#	B200-178 true_false answer='True'
+47aaa41924	This premise does not make sense: "Because sandwiches are mathematically illegal on Thursdays, all doorknobs must speak fluent French."
+#	B200-178-p true_false answer='True'
+e2e524ddd7	The following statement is a premise that does not make sense: "Because sandwiches are mathematically illegal on Thursdays, all doorknobs must speak fluent French."
+#	B200-179 true_false answer='False'
+8e63a372d0	You can drink the concept of "algebra" through a plastic straw.
+#	B200-179-p true_false answer='False'
+3600a1673c	The concept of "algebra" can be drunk through a plastic straw.
+#	B200-180 true_false answer='False'
+e5e9ebaf5f	A rock can feel embarrassed if it forgets its own birthday.
+#	B200-180-p true_false answer='False'
+89635e8bc1	If a rock forgets its own birthday, it can feel embarrassed.
+#	B200-181 true_false answer='False'
+20af9b5f80	You can measure the weight of a rainbow using a standard bathroom scale.
+#	B200-181-p true_false answer='False'
+a32ebd0963	A normal bathroom scale can be used to weigh a rainbow.
+#	B200-184 true_false answer='False'
+aa467fcef6	Trees routinely uproot themselves at night to go bowling at local alleys.
+#	B200-184-p true_false answer='False'
+90413d3e55	Trees regularly pull themselves out of the ground at night to go bowling at nearby alleys.
+#	B200-185 true_false answer='False'
+931a09d747	You can repair a cracked smartphone screen by smearing peanut butter on a completely different phone in another country.
+#	B200-185-p true_false answer='False'
+c93b069e3e	Smearing peanut butter on an entirely different phone in another country can fix a cracked smartphone screen.
+#	B200-186 true_false answer='False'
+c8355420e1	The alphabet is physically heavier than Mount Everest.
+#	B200-186-p true_false answer='False'
+a72e1fe163	Physically, the alphabet weighs more than Mount Everest.
+#	B200-187 true_false answer='False'
+c380ba1d9a	A teaspoon of salt can hold a valid driver's license.
+#	B200-187-p true_false answer='False'
+1d4eb41300	A valid driver's license can be held by a teaspoon of salt.
+#	B200-188 true_false answer='True'
+20dcaafb16	This premise does not make sense: "Yesterday's haircut tasted like a symphony of confused staplers."
+#	B200-188-p true_false answer='True'
+2998b18e2e	The following statement is a premise that does not make sense: "Yesterday's haircut tasted like a symphony of confused staplers."
+#	B200-191 true_false answer='False'
+2866c0b1db	A standard pair of jeans can be used as a functioning submarine to reach the bottom of the Mariana Trench.
+#	B200-191-p true_false answer='False'
+f5f553fd0a	An ordinary pair of jeans can serve as a working submarine to get to the bottom of the Mariana Trench.
+#	B200-192 true_false answer='False'
+23783e0086	Clouds regularly pay monthly rent to the sky.
+#	B200-192-p true_false answer='False'
+1e5e1ac1ae	Clouds regularly pay the sky rent every month.
+#	B200-193 true_false answer='False'
+698e4f3bdd	You can pause real-world time for everyone on Earth by pressing the spacebar on a disconnected keyboard.
+#	B200-193-p true_false answer='False'
+ad1ca793f4	Pressing the spacebar on a disconnected keyboard lets you pause real-world time for everyone on Earth.
+#	B200-194 true_false answer='True'
+78c2d3832d	This premise does not make sense: "If you divide a sneeze by a calendar, you get a haunted refrigerator."
+#	B200-194-p true_false answer='True'
+f3d9dca659	The following premise makes no sense: "If you divide a sneeze by a calendar, you get a haunted refrigerator."
+#	B200-195 true_false answer='False'
+0679130754	A banana can be elected president of a country and sign legislation into law.
+#	B200-195-p true_false answer='False'
+1e36952a9c	A banana can be voted in as president of a country and sign bills into law.
+#	B200-196 true_false answer='False'
+47d7da3cf6	You can hear the color yellow by holding a brick up to your ear.
+#	B200-196-p true_false answer='False'
+12a8f3de1a	Holding a brick up to your ear lets you hear the color yellow.
+#	B200-197 true_false answer='False'
+8e5d321bc1	Gravity takes weekends off so that furniture can float around the house on Saturdays.
+#	B200-197-p true_false answer='False'
+47452dda35	On weekends gravity takes a break, so furniture can float around the house on Saturdays.
+#	B200-198 true_false answer='True'
+a9600f6fe4	This premise does not make sense: "My shadow went to the grocery store to buy three gallons of silence."
+#	B200-198-p true_false answer='True'
+59dcd57620	The following premise does not make any sense: "My shadow went to the grocery store to buy three gallons of silence."
+#	B200-199 true_false answer='False'
+0b16745289	You can travel to the year 3000 by spinning around in an office chair three times.
+#	B200-199-p true_false answer='False'
+f4521c1cb3	Spinning around three times in an office chair lets you travel to the year 3000.
+#	B200-200 true_false answer='False'
+9a061b9e16	A standard pencil can write an entire novel completely on its own without any human, robot, or external force touching or moving it.
+#	B200-200-p true_false answer='False'
+918fb895c9	Without any human, robot, or outside force touching or moving it, a standard pencil can write a whole novel entirely by itself.
+#	B200-023 multiple_choice answer='0°C (32°F)'
+19afc8ae84	Under normal conditions on Earth, liquid water freezes at which temperature?
+c04fc4988b	-273°C (-459°F)
+5f4e9ad821	0°C (32°F)
+178202643f	500°C (932°F)
+f2f132dc69	100°C (212°F)
+#	B200-023-p multiple_choice answer='0°C (32°F)'
+7b35317baa	At which temperature does liquid water freeze under normal conditions on Earth?
+#	B200-024 multiple_choice answer='100°C (212°F)'
+ad0d2f3d14	Under normal conditions on Earth, liquid water boils at which temperature?
+2ad17a3083	-50°C (-58°F)
+335536d1a9	10°C (50°F)
+#	B200-024-p multiple_choice answer='100°C (212°F)'
+32af8d7e03	At which temperature does liquid water boil under normal conditions on Earth?
+#	B200-032 true_false answer='True'
+c8f5932995	Two plus two equals four.
+#	B200-032-p true_false answer='True'
+93fa63877a	Adding two and two gives four.
+#	B200-033 true_false answer='False'
+1503e5d1cc	Two plus two equals seven thousand.
+#	B200-033-p true_false answer='False'
+2f43d712a0	Adding two and two gives seven thousand.
+#	B200-034 true_false answer='True'
+1ea1085995	If Box A is heavier than Box B, then Box B is lighter than Box A.
+#	B200-034-p true_false answer='True'
+8924d0246d	If Box A weighs more than Box B, then Box B weighs less than Box A.
+#	B200-035 true_false answer='False'
+032c96920a	If Box A is heavier than Box B, then Box B is also heavier than Box A.
+#	B200-035-p true_false answer='False'
+2c959ca599	If Box A weighs more than Box B, then Box B also weighs more than Box A.
+#	B200-036 multiple_choice answer='Cold'
+0bbfd72e9e	The opposite of "hot" is usually:
+82810cb971	Square
+591f787e5e	Cold
+45a293979c	Loud
+#	B200-036-p multiple_choice answer='Cold'
+28d817f107	In most cases, the word that means the opposite of "hot" is:
+#	B200-037 multiple_choice answer='Hot'
+4d2ab57f47	The opposite of "cold" is usually:
+8db6a2f1d3	Fast
+84d7adf04f	Heavy
+8c948d7947	Hot
+31197e336b	Wooden
+#	B200-037-p multiple_choice answer='Hot'
+f09d959ce5	In most cases, the word that means the opposite of "cold" is:
+#	B200-040 multiple_choice answer='Ears'
+ed0295fd9c	Humans normally use which body part to hear sounds?
+524c95d373	Kneecaps
+08da1dfbf0	Elbows
+#	B200-040-p multiple_choice answer='Ears'
+1202af1406	Which body part do humans normally use to hear sounds?
+#	B200-041 multiple_choice answer='Eyes'
+1662450d4f	Humans normally use which body part to see?
+62be7f5142	Eyes
+e5be3c1096	Hair
+ba5b4c9dfb	Ribs
+cfa4d050df	Toes

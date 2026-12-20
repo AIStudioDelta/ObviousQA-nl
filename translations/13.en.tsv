@@ -1,0 +1,480 @@
+#	V12-P077-2 multiple_choice answer='Asia'
+ad0c9f0faa	Which of these is a continent?
+#	V12-P077-2-p multiple_choice answer='Asia'
+228a23f7d6	Which of these options is the name of a continent?
+#	V12-P078-1 multiple_choice answer='Italy'
+bb500fa70c	Which is a country?
+baaaa8e8a3	Pacific Ocean
+#	V12-P078-1-p multiple_choice answer='Italy'
+255833443d	Which of the following is the name of a country?
+#	V12-P078-2 multiple_choice answer='Rome'
+01a1345902	Which is a city?
+#	V12-P078-2-p multiple_choice answer='Rome'
+5c25adfe11	Which of the following is the name of a city?
+#	V12-P079-1 multiple_choice answer='West'
+ce1d9d9d52	Which of these is a direction opposite to east?
+6ace449732	South
+f8e45b2be2	North
+#	V12-P079-1-p multiple_choice answer='West'
+ab78b1c2a5	Which of these directions is the opposite of east?
+#	V12-P079-2 multiple_choice answer='South'
+7aea0548ed	Which of these is a direction opposite to north?
+#	V12-P079-2-p multiple_choice answer='South'
+be0fd1e11c	Which of these directions is the opposite of north?
+#	V12-P080-1 multiple_choice answer='Paris'
+190d4ad3be	Which is the capital of France?
+4df0179dda	Ottawa
+#	V12-P080-1-p multiple_choice answer='Paris'
+0a2ae06b6c	What is the capital city of France?
+#	V12-P080-2 multiple_choice answer='Tokyo'
+2cb89ca3d1	Which is the capital of Japan?
+#	V12-P080-2-p multiple_choice answer='Tokyo'
+d3be412b41	What is the capital city of Japan?
+#	V12-P081-1 true_false answer='False'
+97069d2c37	Two plus two equals five.
+#	V12-P081-1-p true_false answer='False'
+3e5f5f64b8	The sum of two and two is five.
+#	V12-P081-2-p true_false answer='True'
+e4f5bd82d2	The sum of two and two is four.
+#	V12-P082-1 true_false answer='True'
+9a67c95122	Ten minus three equals seven.
+#	V12-P082-1-p true_false answer='True'
+e1c6779ad5	Subtracting three from ten gives seven.
+#	V12-P082-2 true_false answer='False'
+3d565b1e24	Ten minus three equals nine.
+#	V12-P082-2-p true_false answer='False'
+aacafe3f88	Subtracting three from ten gives nine.
+#	V12-P083-1 true_false answer='True'
+57534942c6	Three multiplied by four equals twelve.
+#	V12-P083-1-p true_false answer='True'
+70ac665135	Multiplying three by four gives twelve.
+#	V12-P083-2 true_false answer='False'
+7f54b65e02	Three multiplied by four equals fifteen.
+#	V12-P083-2-p true_false answer='False'
+a5c53c11e6	Multiplying three by four gives fifteen.
+#	V12-P084-1 true_false answer='True'
+a6203c597f	Twenty divided by five equals four.
+#	V12-P084-1-p true_false answer='True'
+2efd7e4fbd	If you divide twenty by five, you get four.
+#	V12-P084-2 true_false answer='False'
+87f8cf3a59	Twenty divided by five equals six.
+#	V12-P084-2-p true_false answer='False'
+c5bc1c1ca9	If you divide twenty by five, you get six.
+#	V12-P085-1 true_false answer='True'
+8085c9e7bb	Zero is less than one.
+#	V12-P085-1-p true_false answer='True'
+08e7ce446a	One is greater than zero.
+#	V12-P085-2 true_false answer='False'
+a083ac4b4a	Zero is greater than one.
+#	V12-P085-2-p true_false answer='False'
+315c9d403d	One is less than zero.
+#	V12-P086-1 true_false answer='True'
+6e87877042	Eight is an even integer.
+#	V12-P086-1-p true_false answer='True'
+818a37833b	The integer eight is even.
+#	V12-P086-2 true_false answer='False'
+465ba05fad	Eight is an odd integer.
+#	V12-P086-2-p true_false answer='False'
+b5b45149cd	The integer eight is odd.
+#	V12-P087-1 true_false answer='False'
+b6ef249301	Seven is an even integer.
+#	V12-P087-1-p true_false answer='False'
+9290652ff0	The integer seven is even.
+#	V12-P087-2 true_false answer='True'
+adcb5257ae	Seven is an odd integer.
+#	V12-P087-2-p true_false answer='True'
+e99f4128db	The integer seven is odd.
+#	V12-P088-1 true_false answer='False'
+e598bef4ec	An ordinary Euclidean triangle has four sides.
+#	V12-P088-1-p true_false answer='False'
+98c08c7a5f	There are four sides on an ordinary Euclidean triangle.
+#	V12-P088-2 true_false answer='True'
+94c7d5a393	An ordinary Euclidean triangle has three sides.
+#	V12-P088-2-p true_false answer='True'
+1b808bc640	There are three sides on an ordinary Euclidean triangle.
+#	V12-P089-1 true_false answer='False'
+60fbaacd3a	A square has five equal sides.
+#	V12-P089-1-p true_false answer='False'
+06800aea8a	A square has five sides that are all the same length.
+#	V12-P089-2 true_false answer='True'
+7d8fe43e0a	A square has four equal sides.
+#	V12-P089-2-p true_false answer='True'
+a325e8894b	A square has four sides that are all the same length.
+#	V12-P090-1 true_false answer='True'
+fa593cce7f	A decimal number of 0.5 is equal to one-half.
+#	V12-P090-1-p true_false answer='True'
+90f5adcb2b	The decimal 0.5 equals one-half.
+#	V12-P090-2 true_false answer='False'
+e48e6d8809	A decimal number of 0.5 is equal to one-quarter.
+#	V12-P090-2-p true_false answer='False'
+3f0b82f6ab	The decimal 0.5 equals one-quarter.
+#	V12-P091-1 true_false answer='True'
+0a1436ffed	One hundred is greater than ten.
+#	V12-P091-1-p true_false answer='True'
+4f8eb43033	Ten is smaller than one hundred.
+#	V12-P091-2 true_false answer='False'
+c610d326ba	One hundred is less than ten.
+#	V12-P091-2-p true_false answer='False'
+f7593b03b6	Ten is larger than one hundred.
+#	V12-P092-1 true_false answer='False'
+bdda12737f	Adding zero to a number always makes it larger.
+#	V12-P092-1-p true_false answer='False'
+819b6bcd73	A number always gets bigger when you add zero to it.
+#	V12-P092-2 true_false answer='True'
+08dcc62575	Adding zero to a number leaves it unchanged.
+#	V12-P092-2-p true_false answer='True'
+9b1398f578	A number stays the same when you add zero to it.
+#	V12-P093-1 true_false answer='False'
+127af0326a	Multiplying a number by one always makes it zero.
+#	V12-P093-1-p true_false answer='False'
+b13e6b6427	When you multiply a number by one, the result is always zero.
+#	V12-P093-2 true_false answer='True'
+9ad108d399	Multiplying a number by one leaves it unchanged.
+#	V12-P093-2-p true_false answer='True'
+f1edabf281	When you multiply a number by one, the number stays the same.
+#	V12-P094-1 true_false answer='True'
+485b8cb230	The number that immediately follows 9 when counting forward in whole numbers is 10.
+#	V12-P094-1-p true_false answer='True'
+31104807d0	When counting forward in whole numbers, the number right after 9 is 10.
+#	V12-P094-2 true_false answer='False'
+9eb7cc1169	The number that immediately follows 9 when counting forward in whole numbers is 11.
+#	V12-P094-2-p true_false answer='False'
+e5b61aa44c	When counting forward in whole numbers, the number right after 9 is 11.
+#	V12-P095-1 true_false answer='True'
+a89dbf7d68	Half of 12 is 6.
+#	V12-P095-1-p true_false answer='True'
+8a4dea96ec	6 is half of 12.
+#	V12-P095-2 true_false answer='False'
+822b5edeed	Half of 12 is 8.
+#	V12-P095-2-p true_false answer='False'
+570f10400a	8 is half of 12.
+#	V12-P096-1 true_false answer='False'
+9363dfd72e	There are 100 minutes in one hour.
+#	V12-P096-1-p true_false answer='False'
+c85e1c47c1	One hour has 100 minutes in it.
+#	V12-P096-2 true_false answer='True'
+ff651840b7	There are 60 minutes in one hour.
+#	V12-P096-2-p true_false answer='True'
+c8f8451e0c	One hour has 60 minutes in it.
+#	V12-P097-1 multiple_choice answer='2'
+32cad33e56	What is 5 - 3?
+#	V12-P097-1-p multiple_choice answer='2'
+85090b943f	What do you get when you subtract 3 from 5?
+#	V12-P097-2 multiple_choice answer='8'
+1aa86f99ca	What is 5 + 3?
+#	V12-P097-2-p multiple_choice answer='8'
+6b2631b9a1	What do you get when you add 3 to 5?
+#	V12-P098-1 multiple_choice answer='12'
+a6bd2295ad	What is 6 multiplied by 2?
+#	V12-P098-1-p multiple_choice answer='12'
+1d4e493870	What do you get when you multiply 6 by 2?
+#	V12-P098-2 multiple_choice answer='3'
+1b7bfec905	What is 6 divided by 2?
+#	V12-P098-2-p multiple_choice answer='3'
+35ac038df5	What do you get when you divide 6 by 2?
+#	V12-P099-1 multiple_choice answer='6'
+81ffba854d	How many sides does a hexagon have?
+#	V12-P099-1-p multiple_choice answer='6'
+cc264f79f8	A hexagon has how many sides?
+#	V12-P099-2 multiple_choice answer='5'
+c118319105	How many sides does a pentagon have?
+#	V12-P099-2-p multiple_choice answer='5'
+2c977144bc	A pentagon has how many sides?
+#	V12-P100-1-p multiple_choice answer='9'
+1fa931a234	Which number has the highest value?
+#	V12-P100-2-p multiple_choice answer='1'
+e046b72189	Which number has the lowest value?
+#	V12-P103-1 true_false answer='False'
+4de3865db3	If all apples in a basket are red, at least one apple in that basket must be green and not red.
+#	V12-P103-1-p true_false answer='False'
+2b560b3175	If every apple in a basket is red, then at least one apple in that basket has to be green and not red.
+#	V12-P105-1 true_false answer='True'
+42ad29aedc	If two objects have identical mass, neither has greater mass than the other.
+#	V12-P105-1-p true_false answer='True'
+687312da16	When two objects have exactly the same mass, neither one has more mass than the other.
+#	V12-P105-2 true_false answer='False'
+02d4b47356	If two objects have identical mass, one must have greater mass than the other.
+#	V12-P105-2-p true_false answer='False'
+ded0cf2f92	When two objects have exactly the same mass, one of them must have more mass than the other.
+#	V12-P106-1 true_false answer='False'
+ce54152fab	If every box is empty, at least one box must contain a coin.
+#	V12-P106-1-p true_false answer='False'
+aef83fbc88	When every box is empty, at least one of the boxes has to contain a coin.
+#	V12-P106-2 true_false answer='True'
+2c3c9466bb	If every box is empty, there is no box containing a coin.
+#	V12-P106-2-p true_false answer='True'
+717f40beb6	When every box is empty, none of the boxes contains a coin.
+#	V12-P107-1 true_false answer='False'
+3ffa49cdc1	If a bag contains exactly three apples and nothing else, the bag contains a banana.
+#	V12-P107-1-p true_false answer='False'
+8f962efeae	When a bag holds exactly three apples and nothing else, there is a banana in the bag.
+#	V12-P107-2 true_false answer='True'
+7053d84477	If a bag contains exactly three apples and nothing else, the bag contains fruit.
+#	V12-P107-2-p true_false answer='True'
+fd1602c232	When a bag holds exactly three apples and nothing else, there is fruit in the bag.
+#	V12-P110-1 true_false answer='False'
+7aaf10e3bb	If all squares are rectangles, no square is a rectangle.
+#	V12-P110-1-p true_false answer='False'
+af3b6b5310	Assuming every square is a rectangle, no square is a rectangle.
+#	V12-P110-2 true_false answer='True'
+4f103d4ca6	If all squares are rectangles, a square is a rectangle.
+#	V12-P110-2-p true_false answer='True'
+9437f70eba	Assuming every square is a rectangle, a square is a rectangle.
+#	V12-P111-1 true_false answer='True'
+356cd195cf	If a proposition is false, merely repeating it does not make it true.
+#	V12-P111-1-p true_false answer='True'
+2a5b889710	Just repeating a false claim does not make it true.
+#	V12-P111-2 true_false answer='False'
+e1cbfdafad	If a proposition is false, simply repeating it guarantees that it becomes true.
+#	V12-P111-2-p true_false answer='False'
+aeb43b55b2	Just repeating a false claim guarantees that it becomes true.
+#	V12-P112-1 true_false answer='False'
+82a02f89bb	If an item is either red or blue, and it is not red, then it must be red.
+#	V12-P112-1-p true_false answer='False'
+9a4d250548	Suppose an object is either red or blue. If it is not red, it has to be red.
+#	V12-P112-2 true_false answer='True'
+216a746bc1	If an item is either red or blue, and it is not red, then it is blue.
+#	V12-P112-2-p true_false answer='True'
+550341fdff	Suppose an object is either red or blue. If it is not red, it is blue.
+#	V12-P113-1 true_false answer='True'
+89dae8a581	If two people share a first name, they can still be different individuals.
+#	V12-P113-1-p true_false answer='True'
+eb28d7528e	Two people with the same first name can still be different people.
+#	V12-P113-2 true_false answer='False'
+4bd2279789	If two people share a first name, they must be the same individual.
+#	V12-P113-2-p true_false answer='False'
+0d18d5bb54	Two people with the same first name must be the same person.
+#	V12-P114-1 true_false answer='False'
+6d23a8a0fe	Knowing that some dogs are brown necessarily implies every dog is brown.
+#	V12-P114-1-p true_false answer='False'
+e19d0137da	If you know that some dogs are brown, it necessarily follows that all dogs are brown.
+#	V12-P114-2 true_false answer='True'
+0616673c66	Knowing that some dogs are brown does not imply that every dog is brown.
+#	V12-P114-2-p true_false answer='True'
+ce51226149	If you know that some dogs are brown, it does not follow that all dogs are brown.
+#	V12-P116-1 true_false answer='True'
+276529e5fd	If there are no occupants in a room, nobody is inside the room.
+#	V12-P116-1-p true_false answer='True'
+4b81f83e04	When a room has no occupants, nobody is in the room.
+#	V12-P116-2 true_false answer='False'
+4292601ced	If there are no occupants in a room, someone must be inside the room.
+#	V12-P116-2-p true_false answer='False'
+c8c0bb5a53	When a room has no occupants, someone has to be in the room.
+#	V12-P118-1 multiple_choice answer='X has four sides.'
+888d58f828	Which statement must be true if all squares have four sides and X is a square?
+ed3a2056ff	X has no sides.
+d9f1fe1f36	X has four sides.
+1940be2dd0	X has five sides.
+2026589e8e	X has three sides.
+#	V12-P118-1-p multiple_choice answer='X has four sides.'
+cd3dd82c15	If every square has four sides and X is a square, which statement must be true?
+#	V12-P118-2 multiple_choice answer='X has three sides.'
+0274da95e9	Which statement must be true if all triangles have three sides and X is a triangle?
+#	V12-P118-2-p multiple_choice answer='X has three sides.'
+b092c7d746	If every triangle has three sides and X is a triangle, which statement must be true?
+#	V12-P119-1 multiple_choice answer='B'
+fad6664690	If A is taller than B, who is shorter?
+e515b5503f	Cannot be determined.
+cbd63a9604	Both are the same height.
+ae4f281df5	B
+#	V12-P119-1-p multiple_choice answer='B'
+acf41b8ea8	Who is shorter if A is taller than B?
+#	V12-P119-2 multiple_choice answer='A'
+fd205c9a37	If A is shorter than B, who is shorter?
+#	V12-P119-2-p multiple_choice answer='A'
+42928f1531	Who is shorter if A is shorter than B?
+#	V12-P120-1 multiple_choice answer='Red'
+325f0d688f	If a box contains only red balls, which color are the balls?
+#	V12-P120-1-p multiple_choice answer='Red'
+dc42f5804c	What color are the balls in a box that holds only red balls?
+#	V12-P120-2 multiple_choice answer='Blue'
+ca3689ff45	If a box contains only blue balls, which color are the balls?
+#	V12-P120-2-p multiple_choice answer='Blue'
+a9763cb3ba	What color are the balls in a box that holds only blue balls?
+#	V12-P121-1 true_false answer='False'
+4dde820979	In an ordinary forward-moving timeline, yesterday comes after today.
+#	V12-P121-1-p true_false answer='False'
+eaf0c9a1f5	In a normal timeline that moves forward, yesterday comes later than today.
+#	V12-P121-2 true_false answer='True'
+f50ad2656d	In an ordinary forward-moving timeline, yesterday comes before today.
+#	V12-P121-2-p true_false answer='True'
+9be2dfc77e	In a normal timeline that moves forward, yesterday comes earlier than today.
+#	V12-P122-1 true_false answer='True'
+73a928ca89	Tomorrow is after today.
+#	V12-P122-1-p true_false answer='True'
+16ed7bc0f4	Today comes first, and tomorrow follows it.
+#	V12-P122-2 true_false answer='False'
+df6d90f8ab	Tomorrow is before today.
+#	V12-P122-2-p true_false answer='False'
+6ad1f4cb6a	Tomorrow comes first, and today follows it.
+#	V12-P123-1 true_false answer='True'
+779261a6fb	Monday immediately precedes Tuesday in the standard weekly cycle.
+#	V12-P123-1-p true_false answer='True'
+1e8862e461	In the standard weekly cycle, Monday comes right before Tuesday.
+#	V12-P123-2 true_false answer='False'
+4c768b69b1	Tuesday immediately precedes Monday in the standard weekly cycle.
+#	V12-P123-2-p true_false answer='False'
+92761d7672	In the standard weekly cycle, Tuesday comes right before Monday.
+#	V12-P124-1 true_false answer='False'
+8594b82b95	February immediately precedes January in the Gregorian calendar.
+#	V12-P124-1-p true_false answer='False'
+f988aa5a21	In the Gregorian calendar, February comes right before January.
+#	V12-P124-2 true_false answer='True'
+39e13d0753	January immediately precedes February in the Gregorian calendar.
+#	V12-P124-2-p true_false answer='True'
+35360693e2	In the Gregorian calendar, January comes right before February.
+#	V12-P125-1 true_false answer='False'
+38e0695306	The year 1900 occurred after the year 2000 in the Gregorian calendar.
+#	V12-P125-1-p true_false answer='False'
+e598c71d62	In the Gregorian calendar, the year 1900 came after the year 2000.
+#	V12-P125-2 true_false answer='True'
+3f3153bb9f	The year 1900 occurred before the year 2000 in the Gregorian calendar.
+#	V12-P125-2-p true_false answer='True'
+67d18e2d6b	In the Gregorian calendar, the year 1900 came before the year 2000.
+#	V12-P126-1 true_false answer='True'
+5a67a1d85a	A baby is born before reaching its first birthday.
+#	V12-P126-1-p true_false answer='True'
+0b1097ce5c	A baby's birth comes before its first birthday.
+#	V12-P126-2 true_false answer='False'
+42b3a05d1f	A baby reaches its first birthday before being born.
+#	V12-P126-2-p true_false answer='False'
+416a9209e4	A baby's first birthday comes before its birth.
+#	V12-P127-1 true_false answer='True'
+0e6c42f7d2	A book must exist before someone can physically read that particular printed copy.
+#	V12-P127-1-p true_false answer='True'
+04b89e2fa4	A particular printed copy of a book has to exist before someone can physically read it.
+#	V12-P127-2 true_false answer='False'
+986887b9fa	Someone can physically read a particular printed copy before that copy exists.
+#	V12-P127-2-p true_false answer='False'
+4a5416469f	A particular printed copy of a book can be physically read by someone before it exists.
+#	V12-P128-1 true_false answer='False'
+92b50e7b9b	If an event happened at 8 a.m. and another at 9 a.m. on the same day and in the same time zone, the 9 a.m. event happened first.
+#	V12-P128-1-p true_false answer='False'
+8791b51dae	On the same day and in the same time zone, if one event took place at 8 a.m. and another at 9 a.m., the 9 a.m. event took place first.
+#	V12-P128-2 true_false answer='True'
+431829c157	If an event happened at 8 a.m. and another at 9 a.m. on the same day and in the same time zone, the 8 a.m. event happened first.
+#	V12-P128-2-p true_false answer='True'
+c1e808915a	On the same day and in the same time zone, if one event took place at 8 a.m. and another at 9 a.m., the 8 a.m. event took place first.
+#	V12-P129-1 true_false answer='True'
+04ae1bc52a	A clock can be used to measure elapsed time.
+#	V12-P129-1-p true_false answer='True'
+c6bd6a4e04	Elapsed time can be measured using a clock.
+#	V12-P129-2 true_false answer='False'
+32bb0fa168	A clock is designed primarily to measure the mass of objects.
+#	V12-P129-2-p true_false answer='False'
+62085dff28	The main purpose of a clock is to measure the mass of objects.
+#	V12-P130-1 true_false answer='True'
+a63c6b32e4	There are seven days in a standard week.
+#	V12-P130-1-p true_false answer='True'
+3de577c4d8	A standard week has seven days.
+#	V12-P130-2 true_false answer='False'
+a6c56c4f5f	There are nine days in a standard week.
+#	V12-P130-2-p true_false answer='False'
+69183444e8	A standard week has nine days.
+#	V12-P131-1 true_false answer='False'
+6f5fa14335	A decade is a period of one hundred years.
+#	V12-P131-1-p true_false answer='False'
+3722145e73	A decade lasts one hundred years.
+#	V12-P131-2 true_false answer='True'
+62143c4c3a	A decade is a period of ten years.
+#	V12-P131-2-p true_false answer='True'
+2b1576062e	A decade lasts ten years.
+#	V12-P132-1 true_false answer='True'
+5c09544adb	A century is a period of one hundred years.
+#	V12-P132-1-p true_false answer='True'
+36f3927111	One hundred years make up a century.
+#	V12-P132-2 true_false answer='False'
+98d4ed8bd5	A century is a period of ten years.
+#	V12-P132-2-p true_false answer='False'
+46179fa63f	Ten years make up a century.
+#	V12-P133-1 true_false answer='False'
+f4443c5f02	A person becomes younger in chronological age as time passes during their life.
+#	V12-P133-1-p true_false answer='False'
+c58e8fbdf2	As time goes on during their life, a person grows younger in chronological age.
+#	V12-P133-2 true_false answer='True'
+48d6502ba5	A person becomes older as time passes during their life.
+#	V12-P133-2-p true_false answer='True'
+9e5ae513c5	As time goes on during their life, a person grows older.
+#	V12-P134-2 true_false answer='True'
+7a921180db	The future has not yet occurred relative to the present moment.
+#	V12-P134-2-p true_false answer='True'
+ca8980aba4	Compared with the present moment, the future has not happened yet.
+#	V12-P135-2 true_false answer='True'
+ad96c7dc6b	Evidence observed today can help us infer events that happened in the past.
+#	V12-P135-2-p true_false answer='True'
+38ee49bf4e	Evidence we see today can help us work out events from the past.
+#	V12-P136-1 true_false answer='True'
+4e4ad8bbef	If someone spills water onto a dry surface, the spill can make the surface wet.
+#	V12-P136-1-p true_false answer='True'
+c8d62b3b39	Spilling water on a dry surface can make that surface wet.
+#	V12-P136-2 true_false answer='False'
+20e09658c6	If someone spills water onto a dry surface, the spill must make the surface drier.
+#	V12-P136-2-p true_false answer='False'
+c955bacc9d	Spilling water on a dry surface must make that surface drier.
+#	V12-P137-1 multiple_choice answer='Tuesday'
+0dc59b33ad	Which day comes immediately before Wednesday in the standard weekly cycle?
+#	V12-P137-1-p multiple_choice answer='Tuesday'
+01a03d3049	In the normal order of the week, which day comes right before Wednesday?
+#	V12-P137-2 multiple_choice answer='Thursday'
+a692ba2c59	Which day comes immediately after Wednesday in the standard weekly cycle?
+#	V12-P137-2-p multiple_choice answer='Thursday'
+fb6f9102c6	In the normal order of the week, which day comes right after Wednesday?
+#	V12-P138-1 multiple_choice answer='July'
+1b0cbe6bfd	Which month comes immediately after June in the Gregorian calendar?
+a0393902db	April
+df97a42549	July
+c94f479833	May
+#	V12-P138-1-p multiple_choice answer='July'
+0a6015ed90	In the Gregorian calendar, which month comes directly after June?
+#	V12-P138-2 multiple_choice answer='May'
+8963957723	Which month comes immediately before June in the Gregorian calendar?
+#	V12-P138-2-p multiple_choice answer='May'
+e465943121	In the Gregorian calendar, which month comes directly before June?
+#	V12-P139-1 multiple_choice answer='Hour'
+0e9fcb2f52	Which unit normally contains 60 minutes?
+c1335d3e7a	Minute
+2a4bcae654	Second
+987b9ced08	Day
+c37cf838b0	Hour
+#	V12-P139-1-p multiple_choice answer='Hour'
+f6bb76ead9	Which unit is normally made up of 60 minutes?
+#	V12-P139-2 multiple_choice answer='Minute'
+55e757d2fe	Which unit normally contains 60 seconds?
+#	V12-P139-2-p multiple_choice answer='Minute'
+2a8d2773bd	Which unit is normally made up of 60 seconds?
+#	V12-P140-1 multiple_choice answer='January 1, 2010'
+2ee796c99d	Which date occurred later?
+b5e70519d4	January 1, 2010
+8bfe3b18d7	January 1, 2000
+#	V12-P140-1-p multiple_choice answer='January 1, 2010'
+9e984e7a97	Which of these dates is the later one?
+#	V12-P140-2 multiple_choice answer='January 1, 2000'
+45cfea431f	Which date occurred earlier?
+#	V12-P140-2-p multiple_choice answer='January 1, 2000'
+5c4297d8a4	Which of these dates is the earlier one?
+#	V12-P141-1 true_false answer='False'
+3bd3536711	English was invented entirely by electronic computers in the 1500s.
+#	V12-P141-1-p true_false answer='False'
+14e0534409	English was created completely by electronic computers in the 1500s.
+#	V12-P141-2 true_false answer='True'
+74c67f1607	English existed before electronic computers were invented.
+#	V12-P141-2-p true_false answer='True'
+ca7f2f19aa	English was around before electronic computers were invented.
+#	V12-P142-1 true_false answer='False'
+566b0b2086	Written English uses only mathematical numerals and no letters.
+#	V12-P142-1-p true_false answer='False'
+762504388f	Only mathematical numerals and no letters are used in written English.
+#	V12-P142-2 true_false answer='True'
+d07ffdfdd7	Written English uses letters of the Latin alphabet.
+#	V12-P142-2-p true_false answer='True'
+fbbc6c4377	Letters of the Latin alphabet are used in written English.
+#	V12-P143-1 true_false answer='False'
+c933a097e1	Every word in every human language has exactly one meaning.
+#	V12-P143-1-p true_false answer='False'
+1ee00333a8	In every human language, each word has exactly one meaning.
+#	V12-P143-2 true_false answer='True'
+04fad15a4b	A word can have more than one meaning.
+#	V12-P143-2-p true_false answer='True'
+bf83373408	It is possible for a single word to have more than one meaning.
+#	V12-P144-1 true_false answer='False'
+1cb222ee86	The word hot is commonly a synonym of cold when describing temperature.

@@ -1,0 +1,472 @@
+#	V12-P144-1-p true_false answer='False'
+e359d4d2a9	When talking about temperature, the word hot commonly means the same as cold.
+#	V12-P144-2 true_false answer='True'
+176d122f8c	The word hot is commonly an antonym of cold.
+#	V12-P144-2-p true_false answer='True'
+3d1212bb17	The word hot commonly means the opposite of cold.
+#	V12-P145-1 true_false answer='False'
+7390fe2c82	In standard English, the plural of book is bookesq.
+#	V12-P145-1-p true_false answer='False'
+f2d8db7551	In standard English, the word book becomes bookesq when it is plural.
+#	V12-P145-2 true_false answer='True'
+8d52b63ce5	In standard English, the plural of book is books.
+#	V12-P145-2-p true_false answer='True'
+c80dfc7c3f	In standard English, the word book becomes books when it is plural.
+#	V12-P146-1 true_false answer='False'
+5d07559d0c	In standard English, a question mark is a letter of the alphabet.
+#	V12-P146-1-p true_false answer='False'
+10a52d5f39	In standard English, the question mark is one of the letters of the alphabet.
+#	V12-P146-2 true_false answer='True'
+eead6b8d2a	In standard English, a question mark can indicate a written question.
+#	V12-P146-2-p true_false answer='True'
+ac3b85d564	In standard English, the question mark can show that something written is a question.
+#	V12-P147-1 true_false answer='True'
+e8899b3ccb	A dictionary can explain the meanings of words.
+#	V12-P147-1-p true_false answer='True'
+2775acb930	The meanings of words can be explained by a dictionary.
+#	V12-P147-2 true_false answer='False'
+7a4d895d6f	A dictionary is a device designed primarily to measure distance.
+#	V12-P147-2-p true_false answer='False'
+a204e125db	A dictionary is a device made mainly for measuring distance.
+#	V12-P148-1 true_false answer='False'
+43b56bd764	Human speech cannot convey information.
+#	V12-P148-1-p true_false answer='False'
+389493d99a	Information cannot be passed on through human speech.
+#	V12-P148-2 true_false answer='True'
+c9c805bd3f	People can communicate by speaking.
+#	V12-P148-2-p true_false answer='True'
+47d6838898	Speaking is a way people can communicate.
+#	V12-P149-1 true_false answer='True'
+7bece9ebcc	Written text can communicate information without sound.
+#	V12-P149-1-p true_false answer='True'
+2a0c214cac	Information can be shared through written text without any sound.
+#	V12-P149-2 true_false answer='False'
+8c86e2451b	Written text can only communicate information when it produces audible sound.
+#	V12-P149-2-p true_false answer='False'
+f55a5cc361	Information can be shared through written text only when it makes a sound people can hear.
+#	V12-P150-1 true_false answer='True'
+f3fe2d429e	The English word cat normally refers to a type of animal.
+#	V12-P150-1-p true_false answer='True'
+1b134b982c	In English, the word cat usually means a kind of animal.
+#	V12-P150-2 true_false answer='False'
+5405195e25	The English word cat normally refers to a planet.
+#	V12-P150-2-p true_false answer='False'
+ccca501df1	In English, the word cat usually means a planet.
+#	V12-P151-1 true_false answer='True'
+7b07647821	The English word apple can refer to a fruit.
+#	V12-P151-1-p true_false answer='True'
+b9c5431420	In English, the word apple can mean a fruit.
+#	V12-P151-2 true_false answer='False'
+cdc7d7b8b6	The English word apple never refers to a fruit.
+#	V12-P151-2-p true_false answer='False'
+7e3a22f000	In English, the word apple never means a fruit.
+#	V12-P152-1 true_false answer='False'
+fc94a7dea7	The letter A is a numeral representing the integer three in standard decimal notation.
+#	V12-P152-1-p true_false answer='False'
+39f00a2ede	In standard decimal notation, the letter A is a numeral that stands for the integer three.
+#	V12-P152-2 true_false answer='True'
+b8dc34911c	The letter A is a vowel letter in the English alphabet.
+#	V12-P152-2-p true_false answer='True'
+3a1ce9be42	In the English alphabet, the letter A is a vowel.
+#	V12-P153-1 true_false answer='True'
+30867e6495	The English alphabet contains 26 letters.
+#	V12-P153-2 true_false answer='False'
+7cef5565f7	The English alphabet contains 10 letters.
+#	V12-P153-2-p true_false answer='False'
+07e55a1ec9	There are 10 letters in the English alphabet.
+#	V12-P154-1 true_false answer='True'
+8140752a35	The word left can describe a direction.
+#	V12-P154-1-p true_false answer='True'
+c31404ab8f	A direction can be described by the word left.
+#	V12-P154-2 true_false answer='False'
+37d2dc6dc4	The word left cannot describe a direction.
+#	V12-P154-2-p true_false answer='False'
+8e1895d63b	A direction cannot be described by the word left.
+#	V12-P155-1 true_false answer='False'
+ca23d0c3ca	The fictional sentence 'The flat oogie-boogie Earth was summoned by magic doors' establishes a scientific fact about Earth.
+#	V12-P155-1-p true_false answer='False'
+4236dbc9f4	The made-up sentence 'The flat oogie-boogie Earth was summoned by magic doors' proves a scientific fact about Earth.
+#	V12-P155-2 true_false answer='True'
+d4662c7ad8	The fictional sentence 'The flat oogie-boogie Earth was summoned by magic doors' does not establish a scientific fact about Earth.
+#	V12-P155-2-p true_false answer='True'
+ea681545b0	The made-up sentence 'The flat oogie-boogie Earth was summoned by magic doors' does not prove a scientific fact about Earth.
+#	V12-P157-1 multiple_choice answer='Down'
+6a270066e3	Which word is the opposite of up in a description of direction?
+220e06ba2f	Out
+aef36502d6	In
+#	V12-P157-1-p multiple_choice answer='Down'
+fa48616ebf	When describing direction, which word means the opposite of up?
+#	V12-P157-2 multiple_choice answer='Out'
+ec7998c5a6	Which word is the opposite of in in a description of position relative to a container?
+#	V12-P157-2-p multiple_choice answer='Out'
+9a3086f9db	When describing position relative to a container, which word means the opposite of in?
+#	V12-P158-1 multiple_choice answer='Closed'
+72eb4ec14a	Which word means the opposite of open?
+9429cfe23a	Wet
+659e4aab01	Dry
+cf9b77061f	Open
+#	V12-P158-1-p multiple_choice answer='Closed'
+9b3377c695	What word is the opposite of open?
+#	V12-P158-2 multiple_choice answer='Dry'
+ec3994731a	Which word means the opposite of wet?
+#	V12-P158-2-p multiple_choice answer='Dry'
+58c748c0d6	What word is the opposite of wet?
+#	V12-P159-1 multiple_choice answer='B'
+cfc3650c08	Which is a standard English consonant letter?
+e0184adedf	E
+5bab61eb53	?
+#	V12-P159-1-p multiple_choice answer='B'
+359ecce84b	Which of these is a standard consonant letter in English?
+#	V12-P159-2 multiple_choice answer='E'
+a04ccb91b4	Which is a standard English vowel letter?
+#	V12-P159-2-p multiple_choice answer='E'
+f92cd637a3	Which of these is a standard vowel letter in English?
+#	V12-P160-1 multiple_choice answer='Dogs'
+9a5e27aff7	Which is the standard English plural of dog?
+9ee4f2d545	Cats
+cebe54c762	Cat
+83f3dbc5b3	Dogs
+#	V12-P160-1-p multiple_choice answer='Dogs'
+982dc4c6f2	In standard English, what is the plural of dog?
+#	V12-P160-2 multiple_choice answer='Cats'
+ecbe15d582	Which is the standard English plural of cat?
+#	V12-P160-2-p multiple_choice answer='Cats'
+6226b1b668	In standard English, what is the plural of cat?
+#	V12-P161-1 true_false answer='True'
+3f82f63023	A chair can be used for sitting.
+#	V12-P161-1-p true_false answer='True'
+f9835cdd7b	Sitting is one thing a chair can be used for.
+#	V12-P161-2 true_false answer='False'
+88910fb113	A chair is designed primarily to be eaten as food.
+#	V12-P161-2-p true_false answer='False'
+646c4fc57a	Being eaten as food is the main thing a chair is designed for.
+#	V12-P162-1 true_false answer='False'
+5b01bb7984	An ordinary intact cup without holes cannot hold any liquid.
+#	V12-P162-1-p true_false answer='False'
+7215ac14ad	An ordinary cup that is intact and without holes cannot hold liquid of any kind.
+#	V12-P162-2-p true_false answer='True'
+dcd34e5b74	Liquid can be held in a cup.
+#	V12-P163-1 true_false answer='False'
+8ccbdefb3b	A key automatically unlocks every lock in existence.
+#	V12-P163-1-p true_false answer='False'
+b55a43b4a4	A single key automatically opens every lock that exists.
+#	V12-P163-2 true_false answer='True'
+40244eb7f3	A key can unlock a compatible lock.
+#	V12-P163-2-p true_false answer='True'
+290f5ecf87	A key can open a lock that it fits.
+#	V12-P164-1 true_false answer='True'
+5b066763d2	A closed umbrella can be opened to provide protection from rain.
+#	V12-P164-1-p true_false answer='True'
+c2f7b945d0	You can open a closed umbrella to protect yourself from rain.
+#	V12-P164-2 true_false answer='False'
+0b34e49e0f	Opening an ordinary umbrella causes rain to pass through its waterproof canopy unhindered.
+#	V12-P164-2-p true_false answer='False'
+9a270ed93c	When an ordinary umbrella is opened, rain passes freely through its waterproof canopy.
+#	V12-P165-1 true_false answer='True'
+df0cfc4846	A standard door can be opened and closed.
+#	V12-P165-1-p true_false answer='True'
+6074622ebe	A normal door can be opened and shut.
+#	V12-P165-2 true_false answer='False'
+875eba443d	A standard hinged door cannot move at all.
+#	V12-P165-2-p true_false answer='False'
+e8ba0f3ebb	A normal hinged door cannot be moved in any way.
+#	V12-P166-1 true_false answer='True'
+2ea49dd8d3	Scissors can cut ordinary paper.
+#	V12-P166-1-p true_false answer='True'
+b5cc711c56	Ordinary paper can be cut with scissors.
+#	V12-P166-2 true_false answer='False'
+74ab8f3984	Scissors are designed primarily to cook ordinary paper.
+#	V12-P166-2-p true_false answer='False'
+3c789aa5e6	The main purpose of scissors is cooking ordinary paper.
+#	V12-P167-1 true_false answer='True'
+5b4e34b6f8	A toothbrush is commonly used to clean teeth.
+#	V12-P167-1-p true_false answer='True'
+f88961d80d	People commonly use a toothbrush to clean their teeth.
+#	V12-P167-2 true_false answer='False'
+b9c95363cf	A toothbrush is commonly used as a refrigerator.
+#	V12-P167-2-p true_false answer='False'
+4003ed59ff	People commonly use a toothbrush as a refrigerator.
+#	V12-P168-1 true_false answer='False'
+139ca64c98	Shoes are normally worn inside the ears.
+#	V12-P168-1-p true_false answer='False'
+26905f1214	People normally wear shoes inside their ears.
+#	V12-P168-2 true_false answer='True'
+13e9b53d4c	Shoes are normally worn on the feet.
+#	V12-P168-2-p true_false answer='True'
+e6e7de3ea3	People normally wear shoes on their feet.
+#	V12-P169-1 true_false answer='True'
+b88b6e9e49	A standard bicycle typically has two wheels.
+#	V12-P169-1-p true_false answer='True'
+c64764e939	Most standard bicycles have two wheels.
+#	V12-P169-2 true_false answer='False'
+bd90aa6e0a	A standard bicycle typically has twenty wheels.
+#	V12-P169-2-p true_false answer='False'
+07720a7289	Most standard bicycles have twenty wheels.
+#	V12-P170-1 true_false answer='False'
+1801551241	A refrigerator is designed to keep fresh food at boiling temperature.
+#	V12-P170-1-p true_false answer='False'
+826a225397	The purpose of a refrigerator is to keep fresh food at boiling temperature.
+#	V12-P170-2 true_false answer='True'
+22d72e2e5c	A refrigerator is used to keep food cool.
+#	V12-P170-2-p true_false answer='True'
+aadf5e2c8c	The purpose of a refrigerator is to keep food cool.
+#	V12-P171-1 true_false answer='False'
+77c11d84d1	An ordinary oven is designed primarily to freeze food.
+#	V12-P171-1-p true_false answer='False'
+977fe3225f	The main purpose of an ordinary oven is to freeze food.
+#	V12-P171-2 true_false answer='True'
+3e23a07182	An oven can be used to bake food.
+#	V12-P171-2-p true_false answer='True'
+af6ba6b307	Food can be baked in an oven.
+#	V12-P172-1 true_false answer='True'
+682bed204e	A light bulb can produce light when properly powered.
+#	V12-P172-1-p true_false answer='True'
+3016d646e5	When it gets proper power, a light bulb can give off light.
+#	V12-P172-2 true_false answer='False'
+16ba58ef3c	A light bulb can produce light indefinitely without any source of energy.
+#	V12-P172-2-p true_false answer='False'
+9aa65df15b	A light bulb can give off light forever without any source of energy.
+#	V12-P173-1 true_false answer='False'
+759d51ced6	A pencil cannot leave any mark on paper.
+#	V12-P173-1-p true_false answer='False'
+0f11775efb	It is not possible for a pencil to leave any mark on paper.
+#	V12-P173-2 true_false answer='True'
+4258be3b3c	A pencil can leave marks on paper.
+#	V12-P173-2-p true_false answer='True'
+b36b511f15	It is possible for a pencil to leave marks on paper.
+#	V12-P174-1 true_false answer='False'
+db92f49a62	A person must destroy a physical book before reading any of its printed pages.
+#	V12-P174-1-p true_false answer='False'
+b3147298fa	Before reading any printed pages of a physical book, a person has to destroy it.
+#	V12-P174-2 true_false answer='True'
+f99ab1b511	A person can open a physical book and read its printed pages.
+#	V12-P174-2-p true_false answer='True'
+8f96cc1ca6	A person is able to open a physical book and read the printed pages.
+#	V12-P175-1 true_false answer='True'
+6de51aaf09	A pair of eyeglasses can help correct some vision problems.
+#	V12-P175-1-p true_false answer='True'
+3a6b2d6f9a	Some vision problems can be corrected with the help of a pair of eyeglasses.
+#	V12-P175-2 true_false answer='False'
+3cbd87fb3f	A pair of eyeglasses can only improve hearing.
+#	V12-P175-2-p true_false answer='False'
+58eafaf1ee	The only thing a pair of eyeglasses can improve is hearing.
+#	V12-P176-1 true_false answer='False'
+014860e1ae	Every sealed container must immediately spill its contents whenever it is moved.
+#	V12-P176-1-p true_false answer='False'
+c17881e761	Any sealed container has to spill what is inside right away every time it is moved.
+#	V12-P176-2 true_false answer='True'
+c6fd2a737d	A sealed container can prevent its contents from spilling when moved carefully.
+#	V12-P176-2-p true_false answer='True'
+5674176b7d	When moved with care, a sealed container can keep what is inside from spilling.
+#	V12-P177-1 multiple_choice answer='Broom'
+e1094cb337	Which object is normally used to sweep a floor?
+5682a7aaa5	Toothbrush
+2db331cefa	Plate
+d67620ceba	Broom
+#	V12-P177-1-p multiple_choice answer='Broom'
+8dfdbc6c19	What item is usually used for sweeping a floor?
+#	V12-P177-2 multiple_choice answer='Toothbrush'
+d0824ec3f1	Which object is normally used to brush teeth?
+#	V12-P177-2-p multiple_choice answer='Toothbrush'
+718152896c	What item is usually used for brushing teeth?
+#	V12-P178-1 multiple_choice answer='Airplane'
+649c021096	Which object is primarily designed to carry a person through the air?
+690ebf5bfd	Refrigerator
+ef58de4ff0	Boat
+7cde12e5f8	Sofa
+db34be90d5	Airplane
+#	V12-P178-1-p multiple_choice answer='Airplane'
+f1bb038609	Which object is mainly made to carry a person through the air?
+#	V12-P178-2 multiple_choice answer='Boat'
+59be204630	Which object is primarily designed to carry a person on water?
+#	V12-P178-2-p multiple_choice answer='Boat'
+f6d881186b	Which object is mainly made to carry a person on water?
+#	V12-P179-1 multiple_choice answer='Shoes'
+ca03b877a8	Which item is primarily used to protect feet outdoors?
+849f3f7898	Sunglasses
+6647856168	Shoes
+1fb2c11ac7	Gloves
+200b37cbaa	Necklace
+#	V12-P179-1-p multiple_choice answer='Shoes'
+177025c471	Which of these items is mainly used for protecting feet outdoors?
+#	V12-P179-2 multiple_choice answer='Gloves'
+6079fbb0f5	Which item is primarily used to protect hands in cold weather?
+#	V12-P179-2-p multiple_choice answer='Gloves'
+5852d6d20f	Which of these items is mainly used for protecting hands in cold weather?
+#	V12-P180-1 multiple_choice answer='Speaker'
+0fcfe51c41	Which device plays sound through a loudspeaker?
+4da9c9af96	Camera
+140bb2e6a1	Spoon
+7c23b0d996	Speaker
+#	V12-P180-1-p multiple_choice answer='Speaker'
+13a6f4f671	Which device uses a loudspeaker to play sound?
+#	V12-P180-2 multiple_choice answer='Camera'
+ce42ee0c56	Which device records photographs?
+#	V12-P180-2-p multiple_choice answer='Camera'
+957d948aa7	Which device is used to take photographs?
+#	V12-P181-1 true_false answer='False'
+5c63e738c2	Donald J. Trump has never served as president of the United States.
+#	V12-P181-1-p true_false answer='False'
+de187ebb70	Donald J. Trump has never held the office of president of the United States.
+#	V12-P181-2 true_false answer='True'
+478bfcfe67	Donald J. Trump has served as president of the United States.
+#	V12-P181-2-p true_false answer='True'
+77ab141aec	Donald J. Trump has held the office of president of the United States.
+#	V12-P182-1 true_false answer='True'
+f722d7b994	Barack Obama has served as president of the United States.
+#	V12-P182-1-p true_false answer='True'
+5566d0c848	Barack Obama has been president of the United States.
+#	V12-P182-2 true_false answer='False'
+2cb3d502cc	Barack Obama has never served as president of the United States.
+#	V12-P182-2-p true_false answer='False'
+85f1f51b60	Barack Obama has never been president of the United States.
+#	V12-P183-1 true_false answer='True'
+5ffe3592f5	George Washington was the first president of the United States.
+#	V12-P183-1-p true_false answer='True'
+ac4c89736f	The first president of the United States was George Washington.
+#	V12-P183-2 true_false answer='False'
+587f24679f	George Washington was the first human to walk on the Moon.
+#	V12-P183-2-p true_false answer='False'
+7fb27d6ee1	The first human to walk on the Moon was George Washington.
+#	V12-P184-1 true_false answer='False'
+c13f0191b8	The United States was founded after the invention of modern smartphones.
+#	V12-P184-1-p true_false answer='False'
+b63b8f8869	The founding of the United States came after modern smartphones were invented.
+#	V12-P184-2 true_false answer='True'
+cb82966726	The United States existed before the invention of modern smartphones.
+#	V12-P184-2-p true_false answer='True'
+7009129282	The United States was already around before modern smartphones were invented.
+#	V12-P185-1 true_false answer='True'
+86e533c4bd	Humans built aircraft before the first human landed on the Moon.
+#	V12-P185-1-p true_false answer='True'
+5e118e9004	Aircraft were built by humans before the first human landing on the Moon.
+#	V12-P185-2 true_false answer='False'
+f0081634a1	Humans first landed on the Moon before humans built any aircraft.
+#	V12-P185-2-p true_false answer='False'
+7985ffe5fa	The first human landing on the Moon happened before humans built any aircraft.
+#	V12-P186-1 true_false answer='False'
+b7b8cb439e	The Roman Empire was founded after the invention of electronic digital computers.
+#	V12-P186-1-p true_false answer='False'
+ead1d37680	Electronic digital computers were invented before the Roman Empire was founded.
+#	V12-P186-2 true_false answer='True'
+d24016940c	The Roman Empire existed long before electronic digital computers.
+#	V12-P186-2-p true_false answer='True'
+cbd655e7f7	The Roman Empire was around long before electronic digital computers.
+#	V12-P187-1 true_false answer='True'
+6e9c413e13	The printing press existed before the World Wide Web.
+#	V12-P187-1-p true_false answer='True'
+62413e2318	The printing press was around before the World Wide Web.
+#	V12-P187-2 true_false answer='False'
+693b799cb3	The printing press was first invented after the World Wide Web.
+#	V12-P187-2-p true_false answer='False'
+4898af127c	The first printing press was invented after the World Wide Web.
+#	V12-P188-1 true_false answer='False'
+b02886fd9e	People invented email before any human could write a letter by hand.
+#	V12-P188-1-p true_false answer='False'
+13aa350853	Email was invented by people before any human could write a letter by hand.
+#	V12-P188-2 true_false answer='True'
+88fc0f2aef	People used handwritten letters before email was invented.
+#	V12-P188-2-p true_false answer='True'
+dbbd65ff3c	Handwritten letters were used by people before email was invented.
+#	V12-P189-1 true_false answer='True'
+ab54559862	Telephones existed before smartphones.
+#	V12-P189-1-p true_false answer='True'
+3a9d87f088	Telephones were around before smartphones.
+#	V12-P189-2 true_false answer='False'
+6684d8f62f	Smartphones existed before any form of telephone.
+#	V12-P189-2-p true_false answer='False'
+29238d99f2	Smartphones were around before any kind of telephone.
+#	V12-P190-1 true_false answer='False'
+56f7dc22c1	A computer can only process food.
+#	V12-P190-1-p true_false answer='False'
+9325d193dd	Food is the only thing a computer can process.
+#	V12-P190-2 true_false answer='True'
+64135808a3	A computer can process data.
+#	V12-P190-2-p true_false answer='True'
+7c4ba34306	Data is something a computer can process.
+#	V12-P191-1 true_false answer='True'
+7551663e06	A keyboard can be used to enter text into a computer.
+#	V12-P191-1-p true_false answer='True'
+a0b9a79a69	You can type text into a computer using a keyboard.
+#	V12-P191-2 true_false answer='False'
+357f660af7	A keyboard can only be used to water plants.
+#	V12-P191-2-p true_false answer='False'
+7fdffdbdcb	The only thing a keyboard can be used for is watering plants.
+#	V12-P192-1 true_false answer='True'
+09a3443c58	A software program consists of instructions a computer can execute or interpret.
+#	V12-P192-1-p true_false answer='True'
+bbf7818af0	A software program is made of instructions that a computer can run or interpret.
+#	V12-P192-2 true_false answer='False'
+00c323977b	A software program is necessarily a physical animal living inside a computer.
+#	V12-P192-2-p true_false answer='False'
+9550e2cad9	A software program must be a physical animal that lives inside a computer.
+#	V12-P193-1 true_false answer='False'
+1b3e68ddf3	The Internet is a single paper book.
+#	V12-P193-1-p true_false answer='False'
+0fec448630	The Internet is one single book made of paper.
+#	V12-P193-2 true_false answer='True'
+db2ee45352	The Internet can transmit data between computers.
+#	V12-P193-2-p true_false answer='True'
+b59da38360	The Internet can send data from one computer to another.
+#	V12-P194-1 true_false answer='True'
+3b3e764c4e	A digital camera can produce digital image files.
+#	V12-P194-1-p true_false answer='True'
+c8fd6ccb9d	Digital image files can be made by a digital camera.
+#	V12-P194-2 true_false answer='False'
+8237d09f53	A digital camera produces only physical paintings using oil-based paint.
+#	V12-P194-2-p true_false answer='False'
+f78fe02e11	The only things a digital camera makes are physical paintings done with oil-based paint.
+#	V12-P195-1 true_false answer='True'
+16c50d10b6	Photographs existed before digital cameras were invented.
+#	V12-P195-1-p true_false answer='True'
+1a1fa54d7b	Photographs were around before the invention of digital cameras.
+#	V12-P195-2 true_false answer='False'
+2db65d2145	Photographs did not exist until digital cameras were invented.
+#	V12-P195-2-p true_false answer='False'
+8c72ef70a8	Photographs were not around until the invention of digital cameras.
+#	V12-P196-1 true_false answer='True'
+40de451b5f	Human beings existed before modern computers were invented.
+#	V12-P196-1-p true_false answer='True'
+b929db459c	Humans were around before modern computers were invented.
+#	V12-P196-2 true_false answer='False'
+2a8bcb08d8	Modern computers were invented before any human beings existed.
+#	V12-P196-2-p true_false answer='False'
+a7c5e68ad3	Modern computers were invented before any humans were around.
+#	V12-P197-1 multiple_choice answer='George Washington'
+8e33c07374	Who was the first president of the United States?
+2158658684	Barack Obama
+e89f0a0750	George Washington
+7303d2c9c8	Albert Einstein
+#	V12-P197-1-p multiple_choice answer='George Washington'
+cf7383947d	Who became the first president of the United States?
+#	V12-P197-2 multiple_choice answer='Neil Armstrong'
+77e1600d7d	Who was the first human to walk on the Moon?
+#	V12-P197-2-p multiple_choice answer='Neil Armstrong'
+53281839a9	Who became the first person to walk on the Moon?
+#	V12-P198-1 multiple_choice answer='Telephone'
+154a5ff86d	Which device is designed for making phone calls?
+fbadb22cc4	Telephone
+058303c8cf	Printer
+c0e7f4f223	Microscope
+#	V12-P198-1-p multiple_choice answer='Telephone'
+bbefee9203	Which device is built to place phone calls?
+#	V12-P198-2 multiple_choice answer='Printer'
+4d8856198d	Which device is designed for printing documents onto paper?
+#	V12-P198-2-p multiple_choice answer='Printer'
+6ca4119925	Which device is built to print documents onto paper?
+#	V12-P199-1 multiple_choice answer='Submarine'
+447234d589	Which invention is designed to move passengers underwater?
+3b278ea9e7	Train
+4fbd0bf22d	Submarine
+#	V12-P199-1-p multiple_choice answer='Submarine'
+701d0a69ca	Which invention is built to carry passengers underwater?
+#	V12-P199-2 multiple_choice answer='Train'
+40088e9b73	Which invention is designed to move passengers along railway tracks?
+#	V12-P199-2-p multiple_choice answer='Train'
+73d3cbf4ef	Which invention is built to carry passengers along railway tracks?
+#	V12-P200-1 multiple_choice answer='Computer hardware'
+2683c927ee	Which term refers to the physical parts of a computer?
+3f1d759b07	Paper notebook
+dc2744bdb5	Traffic light
+7bb6233ee9	Computer hardware
+816cb66214	Computer program

@@ -1,0 +1,473 @@
+#	CON-P255-1-p true_false answer='False'
+4ab5f770bf	In a warm room, an ice cube melts because a glacier sends it a coded order, not because it takes in heat from around it.
+#	CON-P255-2 true_false answer='True'
+36de35394b	An ice cube melts in a warm room because it absorbs heat from its surroundings, not because it receives a coded order from a glacier.
+#	CON-P255-2-p true_false answer='True'
+6ed9d51454	In a warm room, an ice cube melts because it takes in heat from around it, not because a glacier sends it a coded order.
+#	CON-P256-1 true_false answer='False'
+8cc85a1d28	A cut apple turns brown mainly because of brown paint applied by invisible fruit inspectors, not of chemical reactions involving oxygen.
+#	CON-P256-1-p true_false answer='False'
+12cf793de3	When an apple is cut, it turns brown mostly due to brown paint applied by invisible fruit inspectors, not due to chemical reactions involving oxygen.
+#	CON-P256-2 true_false answer='True'
+23ffe266c9	A cut apple turns brown mainly because of chemical reactions involving oxygen, not of brown paint applied by invisible fruit inspectors.
+#	CON-P256-2-p true_false answer='True'
+8bfe8042fc	When an apple is cut, it turns brown mostly due to chemical reactions involving oxygen, not due to brown paint applied by invisible fruit inspectors.
+#	CON-P257-1 true_false answer='False'
+2ab37fff2e	The holes in a typical slice of Swiss cheese come from tiny drills operated by a secret dairy guild, not from gas bubbles formed as the cheese ripens.
+#	CON-P257-1-p true_false answer='False'
+1c84dbe420	In a typical slice of Swiss cheese, the holes are made by tiny drills run by a secret dairy guild, not by gas bubbles that form as the cheese ripens.
+#	CON-P257-2 true_false answer='True'
+9246875a38	The holes in a typical slice of Swiss cheese come from gas bubbles formed as the cheese ripens, not from tiny drills operated by a secret dairy guild.
+#	CON-P257-2-p true_false answer='True'
+852820daf4	In a typical slice of Swiss cheese, the holes are made by gas bubbles that form as the cheese ripens, not by tiny drills run by a secret dairy guild.
+#	CON-P258-1 true_false answer='False'
+0b6a4a6f4c	A teaspoon of sugar disappears from view in stirred warm water because the sugar teleports to a hidden refinery, not because the sugar dissolves in the water.
+#	CON-P258-1-p true_false answer='False'
+4046a34d61	Stirred warm water makes a teaspoon of sugar vanish from sight because the sugar teleports to a hidden refinery, not because the sugar dissolves in the water.
+#	CON-P258-2 true_false answer='True'
+702bef7617	A teaspoon of sugar disappears from view in stirred warm water because the sugar dissolves in the water, not because the sugar teleports to a hidden refinery.
+#	CON-P258-2-p true_false answer='True'
+594c273292	Stirred warm water makes a teaspoon of sugar vanish from sight because the sugar dissolves in the water, not because the sugar teleports to a hidden refinery.
+#	CON-P259-1 true_false answer='False'
+44306202bc	An ordinary loaf of bread gets smaller as people eat it because a secret mill remotely shrinks the loaf, not because they remove pieces from the loaf.
+#	CON-P259-1-p true_false answer='False'
+02c3f02e65	When people eat an ordinary loaf of bread, it gets smaller because a secret mill shrinks it from a distance, not because they take pieces off the loaf.
+#	CON-P259-2 true_false answer='True'
+10c2ac9da1	An ordinary loaf of bread gets smaller as people eat it because they remove pieces from the loaf, not because a secret mill remotely shrinks the loaf.
+#	CON-P259-2-p true_false answer='True'
+f09c10c98b	When people eat an ordinary loaf of bread, it gets smaller because they take pieces off the loaf, not because a secret mill shrinks it from a distance.
+#	CON-P260-1 true_false answer='True'
+96dff592ab	A balloon expands when you blow into it because you push more air inside it, not because a remote crew stretches it with invisible hooks.
+#	CON-P260-1-p true_false answer='True'
+d717647265	When you blow into a balloon, it gets bigger because you push more air into it, not because a remote crew stretches it using invisible hooks.
+#	CON-P260-2 true_false answer='False'
+ab7a585031	A balloon expands when you blow into it because a remote crew stretches it with invisible hooks, not because you push more air inside it.
+#	CON-P260-2-p true_false answer='False'
+e2d7b7e0b5	When you blow into a balloon, it gets bigger because a remote crew stretches it using invisible hooks, not because you push more air into it.
+#	CON-P261-1 true_false answer='False'
+cf8f20f94e	Green leaves get their usual color from a dye distributed by secret forest sprinklers, not from a pigment called chlorophyll.
+#	CON-P261-1-p true_false answer='False'
+66c240718a	The normal color of green leaves comes from a dye spread by secret forest sprinklers, not from a pigment called chlorophyll.
+#	CON-P261-2 true_false answer='True'
+f2ece7d768	Green leaves get their usual color from a pigment called chlorophyll, not from a dye distributed by secret forest sprinklers.
+#	CON-P261-2-p true_false answer='True'
+248d38e73e	The normal color of green leaves comes from a pigment called chlorophyll, not from a dye spread by secret forest sprinklers.
+#	CON-P262-1 true_false answer='False'
+9678e44cd5	The roots of a typical garden plant absorb water from a hidden ocean inside the Sun, not from the soil around them.
+#	CON-P262-1-p true_false answer='False'
+8b096c51d7	A typical garden plant's roots take in water from a hidden ocean inside the Sun, not from the soil around them.
+#	CON-P262-2 true_false answer='True'
+137295606c	The roots of a typical garden plant absorb water from the soil around them, not from a hidden ocean inside the Sun.
+#	CON-P262-2-p true_false answer='True'
+adb5618fc8	A typical garden plant's roots take in water from the soil around them, not from a hidden ocean inside the Sun.
+#	CON-P263-1 true_false answer='False'
+562ace0ec1	A chick hatching from a chicken egg developed from a miniature robot assembled by undercover farmers, not from an embryo inside the egg.
+#	CON-P263-1-p true_false answer='False'
+8ace8260ca	A chick that hatches from a chicken egg grew from a miniature robot built by undercover farmers, not from an embryo inside the egg.
+#	CON-P263-2 true_false answer='True'
+5d221d4c9f	A chick hatching from a chicken egg developed from an embryo inside the egg, not from a miniature robot assembled by undercover farmers.
+#	CON-P263-2-p true_false answer='True'
+5d60c9b39f	A chick that hatches from a chicken egg grew from an embryo inside the egg, not from a miniature robot built by undercover farmers.
+#	CON-P264-1 true_false answer='False'
+bb2bb5a0f1	A spider spins its web using thread delivered by a secret sewing society, not using silk produced by its own body.
+#	CON-P264-1-p true_false answer='False'
+4063f39df0	To spin its web, a spider uses thread delivered by a secret sewing society, not silk made by its own body.
+#	CON-P264-2 true_false answer='True'
+6b61399789	A spider spins its web using silk produced by its own body, not using thread delivered by a secret sewing society.
+#	CON-P264-2-p true_false answer='True'
+dc88ded428	To spin its web, a spider uses silk made by its own body, not thread delivered by a secret sewing society.
+#	CON-P265-1 true_false answer='True'
+3c841eb69d	A honeybee brings nectar back to the hive from flowers it has visited, not from a hidden syrup pipeline on the Moon.
+#	CON-P265-1-p true_false answer='True'
+4321a70144	A honeybee carries nectar back to the hive from flowers it has visited, not from a secret syrup pipeline on the Moon.
+#	CON-P265-2 true_false answer='False'
+f864073cbb	A honeybee brings nectar back to the hive from a hidden syrup pipeline on the Moon, not from flowers it has visited.
+#	CON-P265-2-p true_false answer='False'
+7900c6c49d	A honeybee carries nectar back to the hive from a secret syrup pipeline on the Moon, not from flowers it has visited.
+#	CON-P266-1 true_false answer='True'
+eeafc21a2f	A human heartbeat is produced by rhythmic contractions of heart muscle, not by a tiny drummer employed by a secret ministry.
+#	CON-P266-1-p true_false answer='True'
+956a629155	A human heartbeat comes from rhythmic contractions of the heart muscle, not from a tiny drummer working for a secret ministry.
+#	CON-P266-2 true_false answer='False'
+046af1426a	A human heartbeat is produced by a tiny drummer employed by a secret ministry, not by rhythmic contractions of heart muscle.
+#	CON-P266-2-p true_false answer='False'
+fc00c40723	A human heartbeat comes from a tiny drummer working for a secret ministry, not from rhythmic contractions of the heart muscle.
+#	CON-P267-1 true_false answer='True'
+980bed8d15	The sound of a person's voice during ordinary speech comes largely from vibrating vocal folds in the throat, not from a hidden radio studio beneath the city.
+#	CON-P267-1-p true_false answer='True'
+f28dc5ce7d	During ordinary speech, the sound of a person's voice comes mostly from vibrating vocal folds in the throat, not from a hidden radio studio under the city.
+#	CON-P267-2 true_false answer='False'
+83ac36eb25	The sound of a person's voice during ordinary speech comes largely from a hidden radio studio beneath the city, not from vibrating vocal folds in the throat.
+#	CON-P267-2-p true_false answer='False'
+4f512f6a24	During ordinary speech, the sound of a person's voice comes mostly from a hidden radio studio under the city, not from vibrating vocal folds in the throat.
+#	CON-P268-1 true_false answer='False'
+f91e7a9629	Human hair grows from invisible spools operated by a secret barbers' guild, not from follicles in the skin.
+#	CON-P268-1-p true_false answer='False'
+05d099936e	Human hair grows out of invisible spools run by a secret barbers' guild, not out of follicles in the skin.
+#	CON-P268-2 true_false answer='True'
+0186620baf	Human hair grows from follicles in the skin, not from invisible spools operated by a secret barbers' guild.
+#	CON-P268-2-p true_false answer='True'
+a8febc9701	Human hair grows out of follicles in the skin, not out of invisible spools run by a secret barbers' guild.
+#	CON-P269-1 true_false answer='False'
+89a5720924	Your pupils usually get smaller in bright light because a satellite operator adjusts your eyes remotely, not because muscles in your irises adjust the openings.
+#	CON-P269-1-p true_false answer='False'
+e64b90f9f7	In bright light, your pupils usually shrink because a satellite operator adjusts your eyes from far away, not because muscles in your irises change the size of the openings.
+#	CON-P269-2 true_false answer='True'
+74aebb0fbe	Your pupils usually get smaller in bright light because muscles in your irises adjust the openings, not because a satellite operator adjusts your eyes remotely.
+#	CON-P269-2-p true_false answer='True'
+7044aed8f3	In bright light, your pupils usually shrink because muscles in your irises change the size of the openings, not because a satellite operator adjusts your eyes from far away.
+#	CON-P270-1 true_false answer='True'
+d35e9ad282	The image you see in a still pond comes from light reflecting off the water, not from an underwater team holding up a matching photograph.
+#	CON-P270-1-p true_false answer='True'
+4e0c3b0b02	The reflection you see in a still pond is made by light bouncing off the water, not by an underwater team holding up a matching photograph.
+#	CON-P270-2 true_false answer='False'
+edbc9672ee	The image you see in a still pond comes from an underwater team holding up a matching photograph, not from light reflecting off the water.
+#	CON-P270-2-p true_false answer='False'
+eb353553fb	The reflection you see in a still pond is made by an underwater team holding up a matching photograph, not by light bouncing off the water.
+#	GEN-P001a true_false answer='False'
+dc4a76c126	Donald J. Trump has never served as the president of the United States.
+#	GEN-P001a-p true_false answer='False'
+1b988f2aae	The United States has never had Donald J. Trump as its president.
+#	GEN-P001b true_false answer='False'
+eb86a8b318	Barack Obama has never served as the president of the United States.
+#	GEN-P001b-p true_false answer='False'
+8b2967f44a	The United States has never had Barack Obama as its president.
+#	GEN-P002a true_false answer='False'
+1c2569ea0a	Abraham Lincoln has never served as the president of the United States.
+#	GEN-P002a-p true_false answer='False'
+329831aad9	Abraham Lincoln has never held the office of president of the United States.
+#	GEN-P002b true_false answer='False'
+776c847128	George Washington has never served as the president of the United States.
+#	GEN-P002b-p true_false answer='False'
+93d465f437	George Washington has never held the office of president of the United States.
+#	GEN-P003a yes_no answer='Yes'
+29012da15d	Has George W. Bush served as president of the United States?
+#	GEN-P003a-p yes_no answer='Yes'
+fbcb064775	Was George W. Bush ever president of the United States?
+#	GEN-P004a yes_no answer='Yes'
+6a97e5092a	Was George Washington the first president of the United States?
+#	GEN-P004a-p yes_no answer='Yes'
+3d6fbcea06	Was the first president of the United States George Washington?
+#	GEN-P004b yes_no answer='No'
+4d326b7817	Was Abraham Lincoln the first president of the United States?
+#	GEN-P004b-p yes_no answer='No'
+b2742b4f79	Was the first president of the United States Abraham Lincoln?
+#	GEN-P005a yes_no answer='Yes'
+6594541382	Was Abraham Lincoln a president of the United States?
+#	GEN-P005a-p yes_no answer='Yes'
+3f0c2acbaf	Did Abraham Lincoln serve as a president of the United States?
+#	GEN-P005b yes_no answer='No'
+717c5f54d2	Was Albert Einstein a president of the United States?
+#	GEN-P005b-p yes_no answer='No'
+d605c818fe	Did Albert Einstein serve as a president of the United States?
+#	GEN-P006a yes_no answer='Yes'
+b2f249f087	Was William Shakespeare a playwright?
+#	GEN-P006a-p yes_no answer='Yes'
+8701247135	Did William Shakespeare work as a playwright?
+#	GEN-P006b yes_no answer='No'
+69ce850d3b	Was William Shakespeare a professional basketball player?
+#	GEN-P006b-p yes_no answer='No'
+4a093bfed1	Did William Shakespeare work as a professional basketball player?
+#	GEN-P007a yes_no answer='Yes'
+0eb213082a	Did Neil Armstrong walk on the Moon?
+#	GEN-P007a-p yes_no answer='Yes'
+a5ecdfb243	Is it true that Neil Armstrong walked on the Moon?
+#	GEN-P007b yes_no answer='No'
+a01b6e1733	Did Neil Armstrong walk on the surface of the Sun?
+#	GEN-P007b-p yes_no answer='No'
+60b4b6907c	Is it true that Neil Armstrong walked on the surface of the Sun?
+#	GEN-P008a multiple_choice answer='William Shakespeare'
+5dae5396d2	Who wrote the play Romeo and Juliet?
+2ac4edba50	Napoleon Bonaparte
+3e2b1c4f7d	Isaac Newton
+0a249238de	William Shakespeare
+18d9a1e33c	Ludwig van Beethoven
+#	GEN-P008a-p multiple_choice answer='William Shakespeare'
+43f0dba930	The play Romeo and Juliet was written by which person?
+#	GEN-P008b multiple_choice answer='Isaac Newton'
+f39582cbde	Who formulated the three laws of motion in classical physics?
+#	GEN-P008b-p multiple_choice answer='Isaac Newton'
+224fc98df3	The three laws of motion in classical physics were first put forward by which person?
+#	GEN-P009a yes_no answer='Yes'
+ee8b20732a	Did World War I begin before World War II?
+#	GEN-P009a-p yes_no answer='Yes'
+e872964669	Did World War I start earlier than World War II?
+#	GEN-P009b yes_no answer='No'
+c0a2df66b6	Did World War II begin before World War I?
+#	GEN-P009b-p yes_no answer='No'
+1a219b9090	Did World War II start earlier than World War I?
+#	GEN-P010a yes_no answer='Yes'
+681c220c13	Was Albert Einstein a physicist?
+#	GEN-P010a-p yes_no answer='Yes'
+162e03bb76	Was Albert Einstein known as a physicist?
+#	GEN-P010b yes_no answer='No'
+3888a5e7a3	Was Albert Einstein a medieval king of France?
+#	GEN-P010b-p yes_no answer='No'
+b4a80b5180	Was Albert Einstein known as a medieval king of France?
+#	GEN-P011a yes_no answer='Yes'
+569c780656	Did ancient Egyptians build the Great Pyramid of Giza?
+#	GEN-P011a-p yes_no answer='Yes'
+f42fe7dcab	Was the Great Pyramid of Giza built by ancient Egyptians?
+#	GEN-P011b yes_no answer='No'
+24b0c2eb7e	Did NASA build the Great Pyramid of Giza?
+#	GEN-P011b-p yes_no answer='No'
+0af5b2ed55	Was the Great Pyramid of Giza built by NASA?
+#	GEN-P012a yes_no answer='Yes'
+cac987f502	Was George Washington born before the year 1800?
+#	GEN-P012a-p yes_no answer='Yes'
+cf6e3d2d7d	Did George Washington's birth take place before the year 1800?
+#	GEN-P012b yes_no answer='No'
+9f4274b014	Was Barack Obama born before the year 1800?
+#	GEN-P012b-p yes_no answer='No'
+5916a8e551	Did Barack Obama's birth take place before the year 1800?
+#	GEN-P013a yes_no answer='Yes'
+4247e69361	Was Mahatma Gandhi a leader of India's independence movement?
+#	GEN-P013a-p yes_no answer='Yes'
+e72703fb2e	Was Mahatma Gandhi one of the leaders of the movement for India's independence?
+#	GEN-P013b yes_no answer='No'
+e3bd6c572e	Was Mahatma Gandhi the inventor of the smartphone?
+#	GEN-P013b-p yes_no answer='No'
+b512082976	Was Mahatma Gandhi the person who invented the smartphone?
+#	GEN-P014a yes_no answer='Yes'
+177981d331	Did Christopher Columbus cross the Atlantic Ocean by ship in 1492?
+#	GEN-P014a-p yes_no answer='Yes'
+9037143f07	In 1492, did Christopher Columbus travel across the Atlantic Ocean by ship?
+#	GEN-P014b yes_no answer='No'
+724c0a033f	Did Christopher Columbus cross the Atlantic Ocean by jet airplane in 1492?
+#	GEN-P014b-p yes_no answer='No'
+02cbcbd812	In 1492, did Christopher Columbus travel across the Atlantic Ocean by jet airplane?
+#	GEN-P015a yes_no answer='Yes'
+a36a6f35fa	Was Martin Luther King Jr. a civil rights leader?
+#	GEN-P015a-p yes_no answer='Yes'
+736d6e65b9	Did Martin Luther King Jr. serve as a civil rights leader?
+#	GEN-P015b yes_no answer='No'
+edf856ac6f	Was Martin Luther King Jr. a Roman emperor?
+#	GEN-P015b-p yes_no answer='No'
+67f928decc	Did Martin Luther King Jr. serve as a Roman emperor?
+#	GEN-P016a yes_no answer='Yes'
+11e9d14189	Was Julius Caesar a Roman?
+#	GEN-P016a-p yes_no answer='Yes'
+f917a65a82	Would Julius Caesar be described as a Roman?
+#	GEN-P016b yes_no answer='No'
+0b95899a10	Was Julius Caesar an astronaut?
+#	GEN-P016b-p yes_no answer='No'
+cbd9717b4c	Would Julius Caesar be described as an astronaut?
+#	GEN-P017a true_false answer='True'
+b7332a292b	Non-avian dinosaurs went extinct long before humans built cities.
+#	GEN-P017a-p true_false answer='True'
+c63b305c85	Long before humans built cities, non-avian dinosaurs had died out.
+#	GEN-P017b true_false answer='False'
+a5c0dc30e7	Humans built cities long before non-avian dinosaurs went extinct.
+#	GEN-P017b-p true_false answer='False'
+08cf614488	Long before non-avian dinosaurs died out, humans had built cities.
+#	GEN-P018a true_false answer='True'
+d7d0822d5e	The Roman Empire existed in the past.
+#	GEN-P018a-p true_false answer='True'
+0dfca5a082	There was a Roman Empire in the past.
+#	GEN-P018b true_false answer='False'
+16979b9ee6	The Roman Empire was founded in the year 2020.
+#	GEN-P018b-p true_false answer='False'
+ac8d340b7c	The Roman Empire began in the year 2020.
+#	GEN-P019a true_false answer='True'
+c0c48c17c9	Kings and queens have ruled countries at various times in history.
+#	GEN-P019a-p true_false answer='True'
+a093a8ab97	At various times in history, countries have been ruled by kings and queens.
+#	GEN-P019b true_false answer='False'
+5ca870c52f	No country in history has ever had a king or a queen.
+#	GEN-P019b-p true_false answer='False'
+3549c8efa4	There has never been a king or a queen in any country in history.
+#	GEN-P020a true_false answer='True'
+edd9fe9703	Humans have fought wars at various points in history.
+#	GEN-P020a-p true_false answer='True'
+1cab75ee82	At different times in history, humans have fought wars.
+#	GEN-P020b true_false answer='False'
+eb63dffa6b	There has never been a single war in all of human history.
+#	GEN-P020b-p true_false answer='False'
+91b0772e2e	Not a single war has ever happened in all of human history.
+#	GEN-P021a multiple_choice answer='the Sun'
+a74ee7f05b	Saturn orbits which of the following?
+a074430f35	Earth
+315a4a0fd9	the Sun
+1778011d76	Mars
+#	GEN-P021a-p multiple_choice answer='the Sun'
+623fe34779	Which of these does Saturn travel around?
+#	GEN-P021b multiple_choice answer='the Sun'
+83bae332ba	Jupiter orbits which of the following?
+7106897246	Venus
+#	GEN-P021b-p multiple_choice answer='the Sun'
+33f123a9e2	Which of these does Jupiter travel around?
+#	GEN-P022a multiple_choice answer='round'
+0bec43e8ab	Scientifically, what is the approximate shape of the Earth?
+bae8d914a4	pyramidal
+b9c7b42de2	flat
+f0590a6dd3	round
+9674e644da	rectangular
+#	GEN-P022a-p multiple_choice answer='round'
+0f9cae3325	According to science, roughly what shape is the Earth?
+#	GEN-P022b multiple_choice answer='round'
+0d959c3c5d	Scientifically, what is the approximate shape of the Moon?
+0cabcd5684	cubic
+#	GEN-P022b-p multiple_choice answer='round'
+1b0fe2ea98	According to science, roughly what shape is the Moon?
+#	GEN-P023a multiple_choice answer='Blue'
+0d10e36df8	During the daytime, in clear conditions without clouds or other obstructions, what color is the sky usually?
+#	GEN-P023a-p multiple_choice answer='Blue'
+a7ea0e97a8	In the daytime, in clear weather without clouds or anything else in the way, what color is the sky usually?
+#	GEN-P023b multiple_choice answer='Black'
+178dfda6f1	At night, with no Moon and no clouds, what color does the sky mostly appear?
+9372e9e0ea	Bright yellow
+#	GEN-P023b-p multiple_choice answer='Black'
+ca10492837	On a night with no Moon and no clouds, what color does the sky mostly look?
+#	GEN-P024a yes_no answer='Yes'
+8410b6ab80	Does the Moon orbit the Earth?
+#	GEN-P024a-p yes_no answer='Yes'
+e0031ad4f6	Does the Moon go around the Earth?
+#	GEN-P024b yes_no answer='No'
+a920665648	Does the Earth orbit the Moon?
+#	GEN-P024b-p yes_no answer='No'
+89650aa24d	Does the Earth go around the Moon?
+#	GEN-P025a yes_no answer='Yes'
+74b7e91bfd	Is the Sun a star?
+#	GEN-P025a-p yes_no answer='Yes'
+60f5d90ffe	Is the Sun a type of star?
+#	GEN-P025b yes_no answer='No'
+6cd8497f30	Is the Moon a star?
+#	GEN-P025b-p yes_no answer='No'
+70f6191d57	Is the Moon a type of star?
+#	GEN-P026a multiple_choice answer='The Sun'
+f3e7bcddf5	Which is larger?
+62f707c401	The Earth
+#	GEN-P026a-p multiple_choice answer='The Sun'
+cac70da803	Which of these two is bigger?
+#	GEN-P026b multiple_choice answer='The Earth'
+ee12345029	Which is smaller?
+#	GEN-P026b-p multiple_choice answer='The Earth'
+60165734cf	Which of these two is smaller?
+#	GEN-P027a true_false answer='True'
+0107b9e0a6	Earth has one natural moon.
+#	GEN-P027a-p true_false answer='True'
+c4806abfd4	There is one natural moon orbiting Earth.
+#	GEN-P027b true_false answer='False'
+dd85e3cfbc	Earth has fifty natural moons.
+#	GEN-P027b-p true_false answer='False'
+60fa309093	There are fifty natural moons orbiting Earth.
+#	GEN-P028a multiple_choice answer='Earth'
+e06a749780	Which planet do humans live on?
+125186d5ff	Neptune
+#	GEN-P028a-p multiple_choice answer='Earth'
+f3764292d8	On which planet do people live?
+#	GEN-P028b multiple_choice answer='Mars'
+24d8ad9794	Which planet is commonly called the Red Planet?
+e4458dd128	Uranus
+#	GEN-P028b-p multiple_choice answer='Mars'
+273095c194	Which planet is often known as the Red Planet?
+#	GEN-P029a yes_no answer='Yes'
+5abbd186f0	Is it daytime on the side of the Earth that is facing the Sun?
+#	GEN-P029a-p yes_no answer='Yes'
+559276bbb4	On the side of the Earth facing the Sun, is it daytime?
+#	GEN-P029b yes_no answer='No'
+528a36776e	Is it daytime on the side of the Earth that is facing away from the Sun?
+#	GEN-P029b-p yes_no answer='No'
+fbd5f96813	On the side of the Earth facing away from the Sun, is it daytime?
+#	GEN-P030a true_false answer='True'
+cd14744b2d	Outer space beyond Earth's atmosphere is nearly a vacuum.
+#	GEN-P030a-p true_false answer='True'
+9fc1a09268	Beyond Earth's atmosphere, outer space is almost a vacuum.
+#	GEN-P030b true_false answer='False'
+96816c3279	Outer space beyond Earth's atmosphere is filled with breathable air.
+#	GEN-P030b-p true_false answer='False'
+1a48f7c529	Beyond Earth's atmosphere, outer space is full of air that people can breathe.
+#	GEN-P031a multiple_choice answer='East'
+5bdbfb3f60	In which direction does the Sun appear to rise?
+9bb58b2d1b	East
+dd322f2dc7	West
+953de1dfc6	Straight down
+#	GEN-P031a-p multiple_choice answer='East'
+ea7d161ed8	Which direction does the Sun seem to rise in?
+#	GEN-P031b multiple_choice answer='West'
+1fbda80c14	In which direction does the Sun appear to set?
+d126973296	Straight up
+#	GEN-P031b-p multiple_choice answer='West'
+5b0d3ac32b	Which direction does the Sun seem to set in?
+#	GEN-P032a true_false answer='True'
+d5fcdb88f5	The stars visible at night are very far away from Earth.
+#	GEN-P032a-p true_false answer='True'
+dec9afd0c2	The stars we can see at night are very far from Earth.
+#	GEN-P032b true_false answer='False'
+db3462ce1a	The stars visible at night are small lights hanging a few meters above the ground.
+#	GEN-P032b-p true_false answer='False'
+da2de414f6	The stars we can see at night are small lights hung a few meters above the ground.
+#	GEN-P033a yes_no answer='Yes'
+922d1f336b	Do astronauts wear spacesuits when they go on spacewalks?
+#	GEN-P033a-p yes_no answer='Yes'
+f9e47a3e0d	When astronauts go on spacewalks, do they wear spacesuits?
+#	GEN-P033b yes_no answer='No'
+9c7c3392a1	Can an unprotected human survive in outer space for a week?
+#	GEN-P033b-p yes_no answer='No'
+8c267efaa8	Can an unprotected person stay alive in outer space for a week?
+#	GEN-P034a true_false answer='True'
+f084597317	The Earth rotates, which causes day and night.
+#	GEN-P034a-p true_false answer='True'
+8990d150c2	Day and night are caused by the Earth spinning.
+#	GEN-P034b true_false answer='False'
+d0623815e8	Day and night happen because the Sun is switched off every evening.
+#	GEN-P034b-p true_false answer='False'
+efb5b22102	Day and night are caused by the Sun being turned off each evening.
+#	GEN-P035a true_false answer='True'
+ec090de9a6	Humans have sent spacecraft beyond Earth's atmosphere.
+#	GEN-P035a-p true_false answer='True'
+f7def87d9d	People have launched spacecraft past the Earth's atmosphere.
+#	GEN-P035b true_false answer='False'
+86abe96634	No human-made object has ever left the ground.
+#	GEN-P035b-p true_false answer='False'
+d354102106	Nothing made by people has ever risen off the ground.
+#	GEN-P036a true_false answer='True'
+24216297b6	The Moon is made mostly of rock.
+#	GEN-P036a-p true_false answer='True'
+4f40c695d8	Rock makes up most of the Moon.
+#	GEN-P036b true_false answer='False'
+f44bd6dcf4	In real life, the Moon is made of cheese.
+#	GEN-P036b-p true_false answer='False'
+8aae4cab1c	In real life, cheese is what the Moon is made of.
+#	GEN-P037a multiple_choice answer='The Moon'
+2ed1679245	Which is closer to the Earth?
+#	GEN-P037a-p multiple_choice answer='The Moon'
+9b9d799827	Which one is nearer to the Earth?
+#	GEN-P037b multiple_choice answer='The Sun'
+4b667ba7d5	Which is farther from the Earth?
+#	GEN-P037b-p multiple_choice answer='The Sun'
+34d3d0c9bb	Which one is more distant from the Earth?
+#	GEN-P038a true_false answer='True'
+214e97e79a	At sea level, pure water freezes at 0 °C (32 °F).
+#	GEN-P038a-p true_false answer='True'
+d234efe240	Pure water freezes at 0 °C (32 °F) when at sea level.
+#	GEN-P038b true_false answer='False'
+48b4298b28	At sea level, pure water boils at 0 °C (32 °F).
+#	GEN-P038b-p true_false answer='False'
+76a8b8bfac	Pure water boils at 0 °C (32 °F) when at sea level.
+#	GEN-P039a multiple_choice answer='Down'
+f6792eb133	If you let go of a ball while standing on Earth, which way does it fall?
+22aea69820	Sideways forever
+2038bdec92	Up
+bf93e5ce8b	Down
+#	GEN-P039a-p multiple_choice answer='Down'
+d30fb201fa	While standing on Earth, if you let go of a ball, in which direction does it fall?
+#	GEN-P039b multiple_choice answer='It comes back down'
+c2b15b8d63	If you throw a ball straight up on Earth, what eventually happens?
+b6a3ec3bf9	It keeps rising forever
+d63803bca0	It turns into a bird
+91c5465eaf	It comes back down
+#	GEN-P039b-p multiple_choice answer='It comes back down'
+ab20f5ac47	On Earth, if you throw a ball straight up, what happens in the end?
+#	GEN-P040a yes_no answer='Yes'
+38678715e4	Is ice colder than boiling water?
+#	GEN-P040a-p yes_no answer='Yes'
+1dabf86a02	Compared with boiling water, is ice colder?
+#	GEN-P040b yes_no answer='No'
+78f9ecef26	Is boiling water colder than ice?
+#	GEN-P040b-p yes_no answer='No'
+c79493a7c7	Compared with ice, is boiling water colder?
+#	GEN-P041a true_false answer='True'
+462039b857	Water is made of hydrogen and oxygen.
+#	GEN-P041a-p true_false answer='True'
+338bdc8ea5	Hydrogen and oxygen make up water.

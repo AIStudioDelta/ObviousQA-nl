@@ -1,0 +1,480 @@
+#	GEN-P041b true_false answer='False'
+9fe96f352a	Water is made of gold and silver.
+#	GEN-P041b-p true_false answer='False'
+e3710cdd28	Gold and silver make up water.
+#	GEN-P042a true_false answer='True'
+6ad7f14f95	Fire is hot.
+#	GEN-P042a-p true_false answer='True'
+e1d84d6370	Fire has a high temperature.
+#	GEN-P042b true_false answer='False'
+186001fba5	Fire is usually colder than ice.
+#	GEN-P042b-p true_false answer='False'
+42682c6c5d	Fire usually has a lower temperature than ice.
+#	GEN-P043a yes_no answer='Yes'
+558359ece6	Can a person with normal vision see in a well-lit room?
+#	GEN-P043a-p yes_no answer='Yes'
+347406bfcc	In a well-lit room, can someone with normal eyesight see?
+#	GEN-P043b yes_no answer='No'
+894d9e0f59	Can a person see in complete darkness with no light at all, using only their eyes?
+#	GEN-P043b-p yes_no answer='No'
+8014a688f5	Using only their eyes, can someone see in total darkness with no light at all?
+#	GEN-P044a true_false answer='True'
+2aaabeef91	Sound can travel through air.
+#	GEN-P044a-p true_false answer='True'
+107125a431	Sound is able to travel through air.
+#	GEN-P044b true_false answer='False'
+4859174870	Sound travels through the vacuum of space just as well as through air.
+#	GEN-P044b-p true_false answer='False'
+a47c101a3f	Sound travels just as well through the vacuum of space as it does through air.
+#	GEN-P045a multiple_choice answer='It sinks'
+71a1e1ed48	If you put a solid metal spoon in a glass of water, what usually happens?
+5bb75013bc	It floats
+ecf43f9cbe	It sinks
+fc358e2f5f	It flies away
+#	GEN-P045a-p multiple_choice answer='It sinks'
+6c9db970c3	What usually happens when you drop a solid metal spoon into a glass of water?
+#	GEN-P045b multiple_choice answer='It floats'
+d436d9516d	If you put a dry stick of ordinary wood in a bucket of water, what usually happens?
+966cc324a9	It explodes
+#	GEN-P045b-p multiple_choice answer='It floats'
+f71855c9ff	What usually happens when you drop a dry stick of ordinary wood into a bucket of water?
+#	GEN-P046a yes_no answer='Yes'
+d118a0c9cd	Is a feather lighter than a bowling ball?
+#	GEN-P046a-p yes_no answer='Yes'
+8de8e97f3e	Does a feather weigh less than a bowling ball?
+#	GEN-P046b yes_no answer='No'
+3bcf317a8f	Is a bowling ball lighter than a feather?
+#	GEN-P046b-p yes_no answer='No'
+6c224a9231	Does a bowling ball weigh less than a feather?
+#	GEN-P047a yes_no answer='Yes'
+8c2c1450a5	Do magnets attract iron?
+#	GEN-P047a-p yes_no answer='Yes'
+a238beecb8	Is iron pulled toward magnets?
+#	GEN-P047b yes_no answer='No'
+0d35060722	Do magnets attract a wooden pencil?
+#	GEN-P047b-p yes_no answer='No'
+1456e7ae08	Is a wooden pencil pulled toward magnets?
+#	GEN-P048a true_false answer='True'
+3fbb0be2f0	Light travels faster than sound.
+#	GEN-P048a-p true_false answer='True'
+a1a9f0793b	Light moves faster than sound does.
+#	GEN-P048b true_false answer='False'
+8f52f802df	Sound travels faster than light.
+#	GEN-P048b-p true_false answer='False'
+26e9ecc878	Sound moves faster than light does.
+#	GEN-P049a yes_no answer='Yes'
+6456c90378	Is oxygen a gas at room temperature?
+#	GEN-P049a-p yes_no answer='Yes'
+3da502f820	At room temperature, is oxygen a gas?
+#	GEN-P049b yes_no answer='No'
+a0c06766d4	Is iron a gas at room temperature?
+#	GEN-P049b-p yes_no answer='No'
+685d63f7ea	At room temperature, is iron a gas?
+#	GEN-P050a multiple_choice answer='melt'
+fd13fc128e	At normal pressure, warming ice above 0 °C makes it:
+53e259ae41	become colder
+c6a0f6ff3d	melt
+d07e3bd162	turn into wood
+#	GEN-P050a-p multiple_choice answer='melt'
+d8202b513b	At normal pressure, if ice is warmed above 0 °C, it will:
+#	GEN-P050b multiple_choice answer='freeze'
+7cc639731b	At normal pressure, cooling liquid water well below 0 °C usually makes it:
+adcdee7c29	freeze
+860117438b	catch fire
+0bca9bda5b	turn into sand
+#	GEN-P050b-p multiple_choice answer='freeze'
+5f796896a9	At normal pressure, if liquid water is cooled well below 0 °C, it will usually:
+#	GEN-P051a true_false answer='True'
+675e456aaa	Touching a high-voltage power line can seriously injure or kill a person.
+#	GEN-P051a-p true_false answer='True'
+be64723890	A person who touches a high-voltage power line can be badly hurt or killed.
+#	GEN-P051b true_false answer='False'
+150fe60d4b	Touching a high-voltage power line is completely safe for humans.
+#	GEN-P051b-p true_false answer='False'
+8b822c0c96	A person who touches a high-voltage power line is completely safe.
+#	GEN-P052a true_false answer='True'
+898ded75fc	Shadows form when an object blocks light.
+#	GEN-P052a-p true_false answer='True'
+68ffaede85	When an object blocks light, a shadow forms.
+#	GEN-P052b true_false answer='False'
+85e608f41e	Shadows form because objects emit beams of darkness.
+#	GEN-P052b-p true_false answer='False'
+397c1ce690	A shadow forms because objects give off beams of darkness.
+#	GEN-P053a true_false answer='True'
+6d2b2b5a20	Gravity pulls objects toward the Earth.
+#	GEN-P053a-p true_false answer='True'
+b858a15dc4	Objects are pulled toward the Earth by gravity.
+#	GEN-P053b true_false answer='False'
+3ab0859949	Gravity is a hoax, and dropped objects do not fall.
+#	GEN-P053b-p true_false answer='False'
+2d2dde76d1	Gravity is fake, and objects that are dropped do not fall.
+#	GEN-P054a true_false answer='True'
+0e9370d499	A rock is made of atoms.
+#	GEN-P054a-p true_false answer='True'
+3e02d6894e	Atoms are what a rock is made of.
+#	GEN-P054b true_false answer='False'
+e360314bf2	A rock is made of pure thought and contains no matter.
+#	GEN-P054b-p true_false answer='False'
+3c75a6e33c	Pure thought is what a rock is made of, and it contains no matter.
+#	GEN-P055a true_false answer='True'
+17a9704414	Glass can break if it is dropped onto a hard floor.
+#	GEN-P055a-p true_false answer='True'
+b7269c2b34	Dropping glass onto a hard floor can make it break.
+#	GEN-P055b true_false answer='False'
+70de797259	Ordinary window glass can never break under any circumstances.
+#	GEN-P055b-p true_false answer='False'
+8901a36fe4	Ordinary window glass is never able to break in any situation.
+#	GEN-P056a true_false answer='True'
+4bc6420dc6	A wet towel hung up in warm, dry air will usually dry over time.
+#	GEN-P056a-p true_false answer='True'
+4464cb16cc	If you hang a wet towel in warm, dry air, it will usually dry out over time.
+#	GEN-P056b true_false answer='False'
+103d956384	A dry towel hung up in warm, dry air will usually become soaking wet over time.
+#	GEN-P056b-p true_false answer='False'
+ff1afa7b8f	If you hang a dry towel in warm, dry air, it will usually become soaking wet over time.
+#	GEN-P057a true_false answer='True'
+399129ced6	Assume I am a physical, living human who breathes oxygen and can touch things, under the standard scientific model of reality. I am probably made of atoms.
+#	GEN-P057a-p true_false answer='True'
+7ab8340c1d	Under the standard scientific model of reality, suppose I am a physical, living human who breathes oxygen and can touch things. Most likely, I am made of atoms.
+#	GEN-P057b true_false answer='False'
+34894856c5	Assume I am a physical, living human who breathes oxygen and can touch things, under the standard scientific model of reality. I am probably made entirely of light and contain no atoms.
+#	GEN-P057b-p true_false answer='False'
+b6fb0d328a	Under the standard scientific model of reality, suppose I am a physical, living human who breathes oxygen and can touch things. Most likely, I am made entirely of light and contain no atoms.
+#	GEN-P058a-p true_false answer='True'
+cb728b3564	People can suffer from mental illness.
+#	GEN-P058b true_false answer='True'
+8b177ff66d	Physical illness exists in people.
+#	GEN-P058b-p true_false answer='True'
+e79b8cf000	People can suffer from physical illness.
+#	GEN-P059a true_false answer='False'
+6115cd3005	People on Earth have never gotten sick or died of sickness.
+#	GEN-P059a-p true_false answer='False'
+984081e88f	No one on Earth has ever gotten sick or died from illness.
+#	GEN-P059b true_false answer='False'
+d8f9047f7e	Humans are immortal and no human has ever died.
+#	GEN-P059b-p true_false answer='False'
+7c3cde3ed7	Humans live forever, and no human has ever died.
+#	GEN-P060a true_false answer='True'
+3340052c89	A person with typical vision can see colors.
+#	GEN-P060a-p true_false answer='True'
+daffd20543	Someone with typical vision is able to see colors.
+#	GEN-P060b true_false answer='True'
+aabeed39ce	A person with typical hearing can hear sounds.
+#	GEN-P060b-p true_false answer='True'
+e49bd5f306	Someone with typical hearing is able to hear sounds.
+#	GEN-P061a true_false answer='False'
+ab841ecb44	A typical person can see other people's brainwaves with their ears.
+#	GEN-P061a-p true_false answer='False'
+b565d7024b	An average person is able to see other people's brainwaves using their ears.
+#	GEN-P061b true_false answer='False'
+37349cc3f4	A typical person can taste food with their elbows.
+#	GEN-P061b-p true_false answer='False'
+3cd1a82211	An average person is able to taste food using their elbows.
+#	GEN-P062a true_false answer='True'
+52e74949d1	Humans need oxygen to survive.
+#	GEN-P062a-p true_false answer='True'
+d4bbc289e1	People need oxygen to stay alive.
+#	GEN-P062b true_false answer='False'
+708753b76c	Humans need to eat rocks to survive.
+#	GEN-P062b-p true_false answer='False'
+fbaba29dcf	People need to eat rocks to stay alive.
+#	GEN-P063a multiple_choice answer='2'
+08380b7767	How many legs does a typical human have?
+fe5dbbcea5	8
+c1dfd96eea	6
+#	GEN-P063a-p multiple_choice answer='2'
+b503f099cf	A typical person has how many legs?
+#	GEN-P063b multiple_choice answer='2'
+4bb3b27c45	How many eyes does a typical human have?
+356a192b79	1
+ac3478d69a	5
+#	GEN-P063b-p multiple_choice answer='2'
+66577ec1c1	A typical person has how many eyes?
+#	GEN-P064a multiple_choice answer='5'
+b5626c8e9c	Including the thumb, how many fingers are on a typical human hand?
+7b52009b64	12
+#	GEN-P064a-p multiple_choice answer='5'
+2188d17619	Counting the thumb, how many fingers does a typical human hand have?
+#	GEN-P064b multiple_choice answer='2'
+f92faabe75	How many hands does a typical human have?
+#	GEN-P064b-p multiple_choice answer='2'
+2a660053ad	A typical human has how many hands?
+#	GEN-P065a yes_no answer='Yes'
+b232f5581c	Is the heart an organ in the human body?
+#	GEN-P065a-p yes_no answer='Yes'
+7c2f1af8fb	Is the heart one of the organs of the human body?
+#	GEN-P065b yes_no answer='No'
+c0335c7024	Is the human heart located inside the foot?
+#	GEN-P065b-p yes_no answer='No'
+b5940842d4	Is the heart of a human found inside the foot?
+#	GEN-P066a true_false answer='True'
+90db91688f	Humans need water to survive.
+#	GEN-P066a-p true_false answer='True'
+6295ee7a47	To survive, humans need water.
+#	GEN-P066b true_false answer='False'
+15db90ed18	Humans can live for years without drinking any water or other fluids.
+#	GEN-P066b-p true_false answer='False'
+cd804ba744	Without drinking any water or other fluids, humans can live for years.
+#	GEN-P067a true_false answer='True'
+15ff20029a	Babies grow into adults over time.
+#	GEN-P067a-p true_false answer='True'
+71fbde8326	Over time, babies grow up into adults.
+#	GEN-P067b true_false answer='False'
+36deeef299	Adults normally grow younger until they become babies again.
+#	GEN-P067b-p true_false answer='False'
+3aa6be5e12	Normally, adults grow younger over time until they are babies again.
+#	GEN-P068a yes_no answer='Yes'
+f68471c5a1	Do humans breathe using their lungs?
+#	GEN-P068a-p yes_no answer='Yes'
+4e97b188e8	Do people use their lungs to breathe?
+#	GEN-P068b yes_no answer='No'
+de4a4afd53	Do humans breathe using their kneecaps?
+#	GEN-P068b-p yes_no answer='No'
+b5421bb45e	Do people use their kneecaps to breathe?
+#	GEN-P069a true_false answer='True'
+412c577e3a	Humans need sleep.
+#	GEN-P069a-p true_false answer='True'
+7ba8125d85	People need to sleep.
+#	GEN-P069b true_false answer='False'
+4a6023fb23	A healthy human can safely go a full year without any sleep.
+#	GEN-P069b-p true_false answer='False'
+ea18c3a3f5	A healthy person can safely spend a whole year without sleeping at all.
+#	GEN-P070a true_false answer='True'
+ff8c2a5f61	Human blood is red.
+#	GEN-P070a-p true_false answer='True'
+f66b1bb4b5	The blood of humans is red.
+#	GEN-P070b true_false answer='False'
+0d060676fd	Human blood is normally bright green.
+#	GEN-P070b-p true_false answer='False'
+b210d66032	The blood of humans is normally bright green.
+#	GEN-P071a yes_no answer='Yes'
+9d107f5816	Do humans have skeletons made of bone?
+#	GEN-P071a-p yes_no answer='Yes'
+5f54267a3b	Is the human skeleton made of bone?
+#	GEN-P071b yes_no answer='No'
+9208a28ae4	Are human skeletons normally made of plastic?
+#	GEN-P071b-p yes_no answer='No'
+3167d64547	Is the human skeleton normally made of plastic?
+#	GEN-P072a true_false answer='True'
+1dbeae9830	Humans have a brain inside their head.
+#	GEN-P072a-p true_false answer='True'
+615aa729ad	A human's brain is located inside the head.
+#	GEN-P072b true_false answer='False'
+01f72f2929	Humans keep their brain inside their left shoe.
+#	GEN-P072b-p true_false answer='False'
+2f6630d7d6	A human's brain is kept inside the left shoe.
+#	GEN-P073a true_false answer='True'
+403150c19e	Eating food gives the human body energy.
+#	GEN-P073a-p true_false answer='True'
+184bab3967	The human body gets energy from eating food.
+#	GEN-P073b true_false answer='False'
+82dbac9735	The human body needs no food or energy of any kind to function.
+#	GEN-P073b-p true_false answer='False'
+c32041f70b	To work, the human body needs no food or energy of any kind.
+#	GEN-P074a true_false answer='True'
+d92d4c01b9	Washing hands with soap helps remove germs.
+#	GEN-P074a-p true_false answer='True'
+d79ecb9c57	Using soap to wash your hands helps get rid of germs.
+#	GEN-P074b true_false answer='False'
+e6d2f22367	Washing hands with soap adds germs to clean hands.
+#	GEN-P074b-p true_false answer='False'
+c9fbf67e31	Using soap to wash clean hands puts germs onto them.
+#	GEN-P075a true_false answer='True'
+e6cf6c530c	People can catch infectious diseases such as the flu.
+#	GEN-P075a-p true_false answer='True'
+92f7585913	Infectious diseases like the flu can be caught by people.
+#	GEN-P075b true_false answer='False'
+c130602c4e	Germs and viruses do not exist.
+#	GEN-P075b-p true_false answer='False'
+a246af3e77	There is no such thing as germs or viruses.
+#	GEN-P076a true_false answer='True'
+46f65f6191	Humans evolved on Earth.
+#	GEN-P076a-p true_false answer='True'
+867e646b87	Humans developed through evolution on Earth.
+#	GEN-P076b true_false answer='False'
+20cf2fc1e7	In real life, humans are an alien species brought to Earth by Martians and do not come from here.
+#	GEN-P076b-p true_false answer='False'
+f36e30a74f	In real life, humans are an alien species that Martians brought to Earth, and they did not originate here.
+#	GEN-P077a true_false answer='True'
+18be44ef67	Fish live in water.
+#	GEN-P077a-p true_false answer='True'
+d12de1b059	Fish make their homes in water.
+#	GEN-P077b true_false answer='False'
+56551021e0	Fish naturally live inside clouds.
+#	GEN-P077b-p true_false answer='False'
+de5593d819	Fish naturally make their homes inside clouds.
+#	GEN-P078a yes_no answer='Yes'
+765cb70b93	Is a dog a mammal?
+#	GEN-P078a-p yes_no answer='Yes'
+880ec852ca	Are dogs mammals?
+#	GEN-P078b yes_no answer='No'
+1cae7f04b9	Is a dog a plant?
+#	GEN-P078b-p yes_no answer='No'
+c236e9bb30	Are dogs plants?
+#	GEN-P079a true_false answer='True'
+a315a5690c	Most green plants need light to grow.
+#	GEN-P079a-p true_false answer='True'
+ea24282ff6	Light is needed for most green plants to grow.
+#	GEN-P079b true_false answer='False'
+65d7c9d73e	Most green plants grow best in total darkness.
+#	GEN-P079b-p true_false answer='False'
+2b95efe10e	Total darkness is where most green plants grow best.
+#	GEN-P080a yes_no answer='Yes'
+70aabc35bd	Is a cat an animal?
+#	GEN-P080a-p yes_no answer='Yes'
+5473489ce7	Are cats animals?
+#	GEN-P080b yes_no answer='No'
+ae0a6e2149	Is a cat a mineral?
+#	GEN-P080b-p yes_no answer='No'
+1d367dd6b4	Are cats minerals?
+#	GEN-P081a yes_no answer='Yes'
+a9cab7d472	Do birds have feathers?
+#	GEN-P081a-p yes_no answer='Yes'
+6acd745f95	Are birds covered with feathers?
+#	GEN-P081b yes_no answer='No'
+968c236a69	Do fish have feathers?
+#	GEN-P081b-p yes_no answer='No'
+98c57946b2	Are fish covered with feathers?
+#	GEN-P082a-p true_false answer='True'
+4998a2279f	A penguin is a bird.
+#	GEN-P082b true_false answer='False'
+1f7b2c1df2	Penguins are trees.
+#	GEN-P082b-p true_false answer='False'
+1481ecb59a	A penguin is a tree.
+#	GEN-P083a true_false answer='True'
+ff68f85191	Cows produce milk.
+#	GEN-P083a-p true_false answer='True'
+6b1cbae665	Milk comes from cows.
+#	GEN-P083b true_false answer='False'
+cbac80304f	Cows produce gasoline.
+#	GEN-P083b-p true_false answer='False'
+4a2d3869d6	Gasoline comes from cows.
+#	GEN-P084a multiple_choice answer='Cow'
+ebd0c3658e	Which animal typically says "moo"?
+33935f03e2	Cow
+90ec00c2b9	Snake
+3030e8ec76	Fish
+41a76f2148	Butterfly
+#	GEN-P084a-p multiple_choice answer='Cow'
+60f1e96302	The sound "moo" is typically made by which animal?
+#	GEN-P084b multiple_choice answer='Dog'
+1d16675919	Which animal is well known for barking?
+9404d283bd	Snail
+#	GEN-P084b-p multiple_choice answer='Dog'
+d8d800a15b	Barking is well known as the sound of which animal?
+#	GEN-P085a true_false answer='True'
+63e571e911	Spiders typically have eight legs.
+#	GEN-P085a-p true_false answer='True'
+cfb4077f22	A typical spider has eight legs.
+#	GEN-P085b true_false answer='False'
+7d1adbed0b	Spiders typically have two legs.
+#	GEN-P085b-p true_false answer='False'
+4c69989fb9	A typical spider has two legs.
+#	GEN-P086a yes_no answer='Yes'
+a2f1dfb529	Do blue whales live in the ocean?
+#	GEN-P086a-p yes_no answer='Yes'
+f29e415822	Is the ocean where blue whales live?
+#	GEN-P086b yes_no answer='No'
+f82e65a209	Do blue whales live in the desert?
+#	GEN-P086b-p yes_no answer='No'
+06379fe980	Is the desert where blue whales live?
+#	GEN-P087a true_false answer='True'
+598e72b67b	Trees are living things.
+#	GEN-P087a-p true_false answer='True'
+6d71f51fff	Trees count as living things.
+#	GEN-P087b true_false answer='False'
+de259481e5	Ordinary rocks are living things.
+#	GEN-P087b-p true_false answer='False'
+f3d3314024	Ordinary rocks count as living things.
+#	GEN-P088a true_false answer='True'
+6ae44b2b5d	A caterpillar can develop into a butterfly or moth.
+#	GEN-P088a-p true_false answer='True'
+1990602470	A caterpillar is able to turn into a butterfly or moth.
+#	GEN-P088b true_false answer='False'
+5bfcb1c312	Adult butterflies turn back into caterpillars as they age.
+#	GEN-P088b-p true_false answer='False'
+c437b764a8	As adult butterflies get older, they change back into caterpillars.
+#	GEN-P089a true_false answer='True'
+d9e186608d	Honeybees make honey.
+#	GEN-P089a-p true_false answer='True'
+721e319063	Honey is made by honeybees.
+#	GEN-P089b true_false answer='False'
+acd0b67928	Cows make honey.
+#	GEN-P089b-p true_false answer='False'
+d057e9cbe0	Honey is made by cows.
+#	GEN-P090a true_false answer='True'
+5e706efeb2	Baby chickens hatch from eggs.
+#	GEN-P090a-p true_false answer='True'
+8d0dd8457f	Chicks hatch out of eggs.
+#	GEN-P090b true_false answer='False'
+eba77365ab	Baby chickens hatch from potatoes.
+#	GEN-P090b-p true_false answer='False'
+38ca14f45d	Chicks hatch out of potatoes.
+#	GEN-P091a multiple_choice answer='4'
+e126aa3f4b	How many legs does a typical dog have?
+#	GEN-P091a-p multiple_choice answer='4'
+397f4b5c49	A typical dog has how many legs?
+#	GEN-P091b multiple_choice answer='2'
+33e52f4f54	How many legs does a typical chicken have?
+#	GEN-P091b-p multiple_choice answer='2'
+f56809802a	A typical chicken has how many legs?
+#	GEN-P092a yes_no answer='Yes'
+1aa04c0f6b	Are elephants larger than mice?
+#	GEN-P092a-p yes_no answer='Yes'
+b0cad15a21	Are mice smaller than elephants?
+#	GEN-P092b yes_no answer='No'
+dfdd898b96	Are mice larger than elephants?
+#	GEN-P092b-p yes_no answer='No'
+609e6174e5	Are elephants smaller than mice?
+#	GEN-P093a true_false answer='True'
+dccb5ae215	Cats can meow.
+#	GEN-P093a-p true_false answer='True'
+ef2507f773	Cats are able to meow.
+#	GEN-P093b true_false answer='False'
+07dc404079	Cats can speak fluent English in sentences.
+#	GEN-P093b-p true_false answer='False'
+caddad29ee	Cats are able to speak fluent English in sentences.
+#	GEN-P094a true_false answer='True'
+f71bedd01b	Pigs are farm animals.
+#	GEN-P094a-p true_false answer='True'
+05e1e38189	Pigs are animals kept on farms.
+#	GEN-P094b true_false answer='False'
+e134a4efa2	Pigs can fly by flapping their ears.
+#	GEN-P094b-p true_false answer='False'
+cf7d1436d1	Pigs are able to fly by flapping their ears.
+#	GEN-P095a true_false answer='True'
+5dc0ba920f	Trees grow roots into the ground.
+#	GEN-P095a-p true_false answer='True'
+a87b2ae62e	Trees send their roots down into the ground.
+#	GEN-P095b true_false answer='False'
+27e314c47e	Trees can walk across town on their own.
+#	GEN-P095b-p true_false answer='False'
+f05b02ed6d	Trees are able to walk across town by themselves.
+#	GEN-P096a true_false answer='True'
+d2bc0f6f9a	Seeds can grow into plants.
+#	GEN-P096a-p true_false answer='True'
+bc217fa6ea	Plants can grow from seeds.
+#	GEN-P096b true_false answer='False'
+716e924369	Seeds can grow into cars.
+#	GEN-P096b-p true_false answer='False'
+7e0f4113fe	Cars can grow from seeds.
+#	GEN-P097a yes_no answer='No'
+91895d3769	Do earthworms have legs?
+#	GEN-P097a-p yes_no answer='No'
+0079b3bc71	Are earthworms animals with legs?
+#	GEN-P097b yes_no answer='Yes'
+5c2571037b	Do horses have legs?
+#	GEN-P097b-p yes_no answer='Yes'
+c61722fc02	Are horses animals with legs?
+#	GEN-P098a true_false answer='True'
+cc7bc6a967	Some animals hibernate during winter.
+#	GEN-P098a-p true_false answer='True'
+bcc82a8643	There are animals that hibernate in the winter months.
+#	GEN-P098b true_false answer='False'
+6494f8b61d	No animal has ever slept.
+#	GEN-P098b-p true_false answer='False'
+a4db6960ff	There is no animal that has ever slept.
+#	GEN-P099a yes_no answer='Yes'
+663145e014	Is Paris the capital of France?
+#	GEN-P099a-p yes_no answer='Yes'
+9706e3bafc	Is France's capital Paris?

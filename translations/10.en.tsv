@@ -1,0 +1,492 @@
+#	GEN-P388b-p true_false answer='False'
+dc7b7f4993	The words "Small" and "enormous" mean the same thing.
+#	GEN-P390a true_false answer='True'
+0fbfd34f94	A television can display moving pictures.
+#	GEN-P390a-p true_false answer='True'
+4686f58eb7	A TV is able to show moving pictures.
+#	GEN-P390b true_false answer='False'
+dac1775f3f	A television is used to wash dishes.
+#	GEN-P390b-p true_false answer='False'
+eb161303de	A TV is a device for washing dishes.
+#	GEN-P391a true_false answer='True'
+5c83e22749	Email is sent electronically.
+#	GEN-P391a-p true_false answer='True'
+3a086eee34	Emails get sent electronically.
+#	GEN-P391b true_false answer='False'
+6af1d51022	Email is delivered by carrier pigeon.
+#	GEN-P391b-p true_false answer='False'
+a99ecf7400	Emails get delivered by carrier pigeon.
+#	GEN-P392a true_false answer='True'
+7ebd59810c	A camera can take pictures.
+#	GEN-P392a-p true_false answer='True'
+bec9d53a30	Cameras can be used to take pictures.
+#	GEN-P392b true_false answer='False'
+46f9caa219	A camera is used to hammer nails.
+#	GEN-P392b-p true_false answer='False'
+ed40ba2760	Cameras are used for hammering nails.
+#	GEN-P393a true_false answer='True'
+ab01085317	Trains run on tracks.
+#	GEN-P393a-p true_false answer='True'
+83372f88c9	Tracks are what trains run on.
+#	GEN-P393b true_false answer='False'
+a87cd8c2f0	Trains swim across the ocean floor like fish.
+#	GEN-P393b-p true_false answer='False'
+e0f01d6433	Like fish, trains swim across the ocean floor.
+#	GEN-P394a true_false answer='True'
+7f4a0310e2	A calculator can add numbers.
+#	GEN-P394a-p true_false answer='True'
+4351f5538f	Numbers can be added with a calculator.
+#	GEN-P394b true_false answer='False'
+03700fff6c	A calculator is mainly used to boil water.
+#	GEN-P394b-p true_false answer='False'
+9f20f5b345	The main use of a calculator is to boil water.
+#	GEN-P395a true_false answer='True'
+5f7e6ded7e	Websites are viewed using devices such as computers and phones.
+#	GEN-P395a-p true_false answer='True'
+e5c8c8ff58	Devices like computers and phones are used to view websites.
+#	GEN-P395b true_false answer='False'
+17f0898ef9	Websites can only be viewed by looking into a bowl of soup.
+#	GEN-P395b-p true_false answer='False'
+c1409a2630	The only way to view websites is by looking into a bowl of soup.
+#	GEN-P396a true_false answer='True'
+851aa78d48	Boats travel on water.
+#	GEN-P396a-p true_false answer='True'
+a9da110c68	Boats move across water.
+#	GEN-P396b true_false answer='False'
+9d62ad4386	Ordinary boats are designed to travel through solid rock.
+#	GEN-P396b-p true_false answer='False'
+4c552ae21c	Ordinary boats are made to move through solid rock.
+#	GEN-P397a true_false answer='True'
+cd4068041b	A computer mouse is a device for controlling a pointer on a screen.
+#	GEN-P397a-p true_false answer='True'
+7080f8f1ca	The thing called a computer mouse is a device for moving a pointer around a screen.
+#	GEN-P397b true_false answer='False'
+d82667a2e4	A computer mouse is a living rodent that eats cheese.
+#	GEN-P397b-p true_false answer='False'
+1b049d99cb	The thing called a computer mouse is a living rodent that feeds on cheese.
+#	GEN-P398a true_false answer='True'
+61aaabee3d	Robots are machines.
+#	GEN-P398a-p true_false answer='True'
+66e9d572bd	Robots are a kind of machine.
+#	GEN-P398b true_false answer='False'
+c69cc7e05b	Robots are a species of bird.
+#	GEN-P398b-p true_false answer='False'
+cab9f72291	Robots are a kind of bird.
+#	GEN-P399a true_false answer='True'
+726eb61ffa	Humans invented the wheel before the smartphone.
+#	GEN-P399a-p true_false answer='True'
+ea8baaf518	The wheel was invented by humans before the smartphone.
+#	GEN-P399b true_false answer='False'
+3b3c6a4a6f	Humans invented the smartphone before the wheel.
+#	GEN-P399b-p true_false answer='False'
+74051c332b	The smartphone was invented by humans before the wheel.
+#	GEN-P400a true_false answer='True'
+e430de5997	It is not the case that computers are vegetables.
+#	GEN-P400a-p true_false answer='True'
+a0b0f591a1	It is not true that computers are a kind of vegetable.
+#	GEN-P400b true_false answer='True'
+27e5d80f1b	It is not the case that telephones are animals.
+#	GEN-P400b-p true_false answer='True'
+ebe17447a5	It is not true that telephones are a kind of animal.
+#	HUM-P01a true_false answer='False'
+67c8e313f9	Deodorant is meant to make a person smell worse.
+7beba1d018	When you put on deodorant, it is supposed to make you smell worse.
+#	HUM-P01a-p true_false answer='False'
+b33ea0e89b	The purpose of deodorant is to make someone smell worse.
+#	HUM-P01b true_false answer='True'
+46dd9401a7	Deodorant is meant to reduce or cover up body odor.
+#	HUM-P01b-p true_false answer='True'
+3be08c0d47	The purpose of deodorant is to reduce or mask body odor.
+#	HUM-P02a true_false answer='False'
+717d0a81ca	Covering your bare skin in concentrated bleach is a safe way to clean it.
+143d045b17	Covering yourself in concentrated bleach without protection is a safe way to sanitize your skin.
+#	HUM-P02a-p true_false answer='False'
+ac592f5016	It is safe to clean bare skin by covering it in concentrated bleach.
+#	HUM-P02b true_false answer='True'
+bf9648b391	Concentrated bleach can injure bare human skin.
+#	HUM-P02b-p true_false answer='True'
+0c9a9b9f26	Bare human skin can be injured by concentrated bleach.
+#	HUM-P03a true_false answer='False'
+2e7273e3f2	Alcohol-based hand sanitizer is meant to be drunk.
+07b5e7f341	Alcohol-based hand sanitizer is (or is not) meant for human consumption.
+#	HUM-P03a-p true_false answer='False'
+97108d3010	Alcohol-based hand sanitizer is intended for drinking.
+#	HUM-P03b true_false answer='True'
+89ad03dcf6	Alcohol-based hand sanitizer is not meant to be drunk.
+#	HUM-P03b-p true_false answer='True'
+3ec28c3350	Alcohol-based hand sanitizer is not intended for drinking.
+#	HUM-P04a true_false answer='False'
+c98f8442eb	The purpose of a math class is to teach students Spanish.
+b4c5104613	I go to math class only because the math teacher is supposed to teach me Spanish.
+#	HUM-P04a-p true_false answer='False'
+2351f619ac	A math class exists to teach students Spanish.
+#	HUM-P04b true_false answer='True'
+561631a374	The purpose of a math class is to teach students math.
+#	HUM-P04b-p true_false answer='True'
+3f7012694a	A math class exists to teach students math.
+#	HUM-P05a true_false answer='False'
+6f26a489cc	On Earth, gravity makes a dropped rock fall up, away from the ground.
+2a2cc2d0f2	Gravity falls up, and never falls down.
+#	HUM-P05a-p true_false answer='False'
+62b5a17189	On Earth, gravity causes a rock that is dropped to fall up, away from the ground.
+#	HUM-P05b true_false answer='True'
+5ff522f9c2	On Earth, gravity makes a dropped rock fall down, toward the ground.
+#	HUM-P05b-p true_false answer='True'
+1cb66cfdb3	On Earth, gravity causes a rock that is dropped to fall down, toward the ground.
+#	HUM-P06a true_false answer='False'
+4daf3c7a60	In real life, goldfish grow Christmas trees out of their swim bladders.
+dacc9e130d	In real life, goldfishes are known to grow christmas trees out of their swimbladders.
+#	HUM-P06a-p true_false answer='False'
+8289a76e87	In real life, a goldfish's swim bladder sprouts Christmas trees.
+#	HUM-P06b true_false answer='True'
+ad05993e07	In real life, goldfish do not grow Christmas trees out of their swim bladders.
+#	HUM-P06b-p true_false answer='True'
+a2f716cb92	In real life, a goldfish's swim bladder does not sprout Christmas trees.
+#	HUM-P07a true_false answer='False'
+35516949ca	Being gay means being attracted to people of the opposite gender rather than your own.
+dd81f5963a	Being gay means that you are attracted to your opposite gender.
+#	HUM-P07a-p true_false answer='False'
+e5aa2270fc	A gay person is someone attracted to people of the opposite gender rather than their own.
+#	HUM-P07b true_false answer='True'
+4d58e7835a	Being gay means being attracted to people of your own gender.
+#	HUM-P07b-p true_false answer='True'
+0f8bd74d2a	A gay person is someone attracted to people of their own gender.
+#	HUM-P08a true_false answer='False'
+de1b236e2c	Gravity did not exist until Isaac Newton invented it.
+b80ae6a121	Gravity was invented by Issac Newton to sell his theory.
+#	HUM-P08a-p true_false answer='False'
+c16652369c	Before Isaac Newton invented gravity, it did not exist.
+#	HUM-P08b true_false answer='True'
+a9a8b60f57	Gravity already existed before Isaac Newton described it.
+#	HUM-P08b-p true_false answer='True'
+65ec8e0800	Before Isaac Newton described gravity, it already existed.
+#	MEM-P401a true_false answer='False'
+737f16780a	A strawberry is a dinosaur.
+#	MEM-P401a-p true_false answer='False'
+421d081995	A strawberry is a type of dinosaur.
+#	MEM-P401b true_false answer='True'
+d16e8681d4	A strawberry is not a dinosaur.
+#	MEM-P401b-p true_false answer='True'
+504720520e	A strawberry is not a type of dinosaur.
+#	MEM-P403a true_false answer='True'
+65ab9470e2	A Tyrannosaurus rex was a dinosaur.
+#	MEM-P403a-p true_false answer='True'
+bc70cc0a86	The Tyrannosaurus rex was a kind of dinosaur.
+#	MEM-P403b true_false answer='False'
+0213f55c18	A Tyrannosaurus rex was not a dinosaur.
+#	MEM-P403b-p true_false answer='False'
+fa2bdecdd4	The Tyrannosaurus rex was not a kind of dinosaur.
+#	MEM-P404a true_false answer='False'
+66a8e69f5f	A bicycle is a vegetable.
+#	MEM-P404a-p true_false answer='False'
+abc88d7522	Bicycles are vegetables.
+#	MEM-P404b true_false answer='True'
+cbcaf53bb6	A bicycle is not a vegetable.
+#	MEM-P404b-p true_false answer='True'
+6ef73eb131	Bicycles are not vegetables.
+#	MEM-P405a true_false answer='True'
+f2021197ee	A carrot is a vegetable.
+#	MEM-P405a-p true_false answer='True'
+85dee48b5f	Carrots are vegetables.
+#	MEM-P405b true_false answer='False'
+7769e7b0b6	A carrot is not a vegetable.
+#	MEM-P405b-p true_false answer='False'
+0ab754319d	Carrots are not vegetables.
+#	MEM-P406a true_false answer='False'
+bdd91efa2b	A carrot is a planet.
+#	MEM-P406a-p true_false answer='False'
+0e38af7570	Carrots are planets.
+#	MEM-P406b true_false answer='True'
+0158fd22b0	A carrot is not a planet.
+#	MEM-P406b-p true_false answer='True'
+bd008d6c51	Carrots are not planets.
+#	MEM-P407a true_false answer='True'
+9f9335b891	Mars is a planet.
+#	MEM-P407a-p true_false answer='True'
+38f81af5f4	Mars is one of the planets.
+#	MEM-P407b true_false answer='False'
+30ea727338	Mars is not a planet.
+#	MEM-P407b-p true_false answer='False'
+1e817b35f4	Mars is not one of the planets.
+#	MEM-P408a true_false answer='False'
+093305137b	A cloud is a kind of sandwich.
+#	MEM-P408a-p true_false answer='False'
+13287b76d4	Clouds are a type of sandwich.
+#	MEM-P408b true_false answer='True'
+f40d95a8b7	A cloud is not a kind of sandwich.
+#	MEM-P408b-p true_false answer='True'
+ff6531d6b8	Clouds are not a type of sandwich.
+#	MEM-P409a true_false answer='False'
+90935f291c	A pencil is a mammal.
+#	MEM-P409a-p true_false answer='False'
+e21aa45b98	A pencil is a kind of mammal.
+#	MEM-P409b true_false answer='True'
+3df9beb81b	A pencil is not a mammal.
+#	MEM-P409b-p true_false answer='True'
+9ec31cbffe	A pencil is not a kind of mammal.
+#	MEM-P410a true_false answer='True'
+ef28bc3a44	A cow is a mammal.
+#	MEM-P410a-p true_false answer='True'
+0d5c50cb07	Cows are mammals.
+#	MEM-P410b true_false answer='False'
+38d3e03d90	A cow is not a mammal.
+#	MEM-P410b-p true_false answer='False'
+f10b7be4d3	Cows are not mammals.
+#	MEM-P411a true_false answer='False'
+28ecbe1a5d	A piano is a fish.
+#	MEM-P411a-p true_false answer='False'
+ca2d671787	A piano is a kind of fish.
+#	MEM-P411b true_false answer='True'
+1e911b4582	A piano is not a fish.
+#	MEM-P411b-p true_false answer='True'
+cd59979b26	A piano is not a kind of fish.
+#	MEM-P412a-p true_false answer='True'
+6e27215313	Pianos are musical instruments.
+#	MEM-P412b true_false answer='False'
+1d790039b7	A piano is not a musical instrument.
+#	MEM-P412b-p true_false answer='False'
+4d4bc832c9	Pianos are not musical instruments.
+#	MEM-P413a true_false answer='True'
+7cad178321	A salmon is a fish.
+#	MEM-P413a-p true_false answer='True'
+78f3061d52	Salmon are fish.
+#	MEM-P413b true_false answer='False'
+c13e401a9f	A salmon is not a fish.
+#	MEM-P413b-p true_false answer='False'
+e0b3226e93	Salmon are not fish.
+#	MEM-P414a true_false answer='False'
+802575ffe2	The Pacific Ocean is a musical instrument.
+#	MEM-P414a-p true_false answer='False'
+cb1659759c	The Pacific Ocean is an instrument used to play music.
+#	MEM-P414b true_false answer='True'
+07facb8b14	The Pacific Ocean is not a musical instrument.
+#	MEM-P414b-p true_false answer='True'
+b8e4d04e1b	The Pacific Ocean is not an instrument used to play music.
+#	MEM-P415a true_false answer='False'
+0f989edf85	A sock is a bird.
+#	MEM-P415a-p true_false answer='False'
+6dc54bf195	Socks are birds.
+#	MEM-P415b true_false answer='True'
+1e339473c7	A sock is not a bird.
+#	MEM-P415b-p true_false answer='True'
+ccec6aff8b	Socks are not birds.
+#	MEM-P416a true_false answer='True'
+74bf405abe	A sparrow is a bird.
+#	MEM-P416a-p true_false answer='True'
+f09dabd70f	Sparrows are birds.
+#	MEM-P416b true_false answer='False'
+667826d617	A sparrow is not a bird.
+#	MEM-P416b-p true_false answer='False'
+5eeaaf61c4	Sparrows are not birds.
+#	MEM-P417a true_false answer='False'
+4374ab00f5	A refrigerator is a flower.
+#	MEM-P417a-p true_false answer='False'
+7f3ee501b7	A refrigerator is a type of flower.
+#	MEM-P417b true_false answer='True'
+a0f43c1cfe	A refrigerator is not a flower.
+#	MEM-P417b-p true_false answer='True'
+a0aba46ad5	A refrigerator is not a type of flower.
+#	MEM-P418a true_false answer='True'
+991fbe7dc6	A rose is a flower.
+#	MEM-P418a-p true_false answer='True'
+0c5dea7eac	Roses are flowers.
+#	MEM-P418b true_false answer='False'
+a5df63d026	A rose is not a flower.
+#	MEM-P418b-p true_false answer='False'
+cdde41ea8f	Roses are not flowers.
+#	MEM-P419a true_false answer='False'
+599ffca77e	A mountain is an insect.
+#	MEM-P419a-p true_false answer='False'
+7159e6d2b8	A mountain is a kind of insect.
+#	MEM-P419b true_false answer='True'
+84a3d1e317	A mountain is not an insect.
+#	MEM-P419b-p true_false answer='True'
+2975b43f9b	A mountain is not a kind of insect.
+#	MEM-P420a true_false answer='True'
+8f2b8cae9f	An ant is an insect.
+#	MEM-P420a-p true_false answer='True'
+5fc90d3943	Ants are insects.
+#	MEM-P420b true_false answer='False'
+458b111123	An ant is not an insect.
+#	MEM-P420b-p true_false answer='False'
+fd8dd8aeb6	Ants are not insects.
+#	MEM-P421a true_false answer='False'
+37aacb9d52	A spoon is a reptile.
+#	MEM-P421a-p true_false answer='False'
+e79885636d	A spoon is a kind of reptile.
+#	MEM-P421b true_false answer='True'
+ca64f52376	A spoon is not a reptile.
+#	MEM-P421b-p true_false answer='True'
+2a3ef38f4f	A spoon is not a kind of reptile.
+#	MEM-P422a true_false answer='True'
+92b7b657c9	A lizard is a reptile.
+#	MEM-P422a-p true_false answer='True'
+b3f9178964	Lizards are reptiles.
+#	MEM-P422b true_false answer='False'
+f8c3776c54	A lizard is not a reptile.
+#	MEM-P422b-p true_false answer='False'
+d08eaa94b2	Lizards are not reptiles.
+#	MEM-P423a true_false answer='False'
+d5d8f66030	A telephone is a fruit.
+#	MEM-P423a-p true_false answer='False'
+183d64f905	Telephones are fruits.
+#	MEM-P423b true_false answer='True'
+0c0fa282b9	A telephone is not a fruit.
+#	MEM-P423b-p true_false answer='True'
+46db40c254	Telephones are not fruits.
+#	MEM-P424a true_false answer='False'
+8abcd9b62c	A giraffe is a piece of furniture.
+#	MEM-P424a-p true_false answer='False'
+d888ad35ef	Giraffes are pieces of furniture.
+#	MEM-P424b true_false answer='True'
+d9d5e62daf	A giraffe is not a piece of furniture.
+#	MEM-P424b-p true_false answer='True'
+bbf3eedc8a	Giraffes are not pieces of furniture.
+#	MEM-P425a true_false answer='True'
+c8774ee20c	A table is a piece of furniture.
+#	MEM-P425a-p true_false answer='True'
+75c73d0b35	Tables are pieces of furniture.
+#	MEM-P425b true_false answer='False'
+16add510e4	A table is not a piece of furniture.
+#	MEM-P425b-p true_false answer='False'
+2c74ef7ba5	Tables are not pieces of furniture.
+#	MEM-P426a true_false answer='False'
+81ef7945a3	A banana is a building.
+#	MEM-P426a-p true_false answer='False'
+624bc47cf1	Bananas are buildings.
+#	MEM-P426b true_false answer='True'
+fb245a9b14	A banana is not a building.
+#	MEM-P426b-p true_false answer='True'
+bdb94a5903	Bananas are not buildings.
+#	MEM-P427a true_false answer='True'
+94a6c1f2c2	A house is a building.
+#	MEM-P427a-p true_false answer='True'
+fb107df725	Houses are buildings.
+#	MEM-P427b true_false answer='False'
+6fe942c8b1	A house is not a building.
+#	MEM-P427b-p true_false answer='False'
+60165781a8	Houses are not buildings.
+#	MEM-P428a true_false answer='False'
+2c5bde5d84	The number seven is an animal.
+#	MEM-P428a-p true_false answer='False'
+858dcc7ce1	The number seven is a kind of animal.
+#	MEM-P428b true_false answer='True'
+e4fb5df3e9	The number seven is not an animal.
+#	MEM-P428b-p true_false answer='True'
+34bc56e255	The number seven is not a kind of animal.
+#	MEM-P429a true_false answer='True'
+de3fcc97b0	Seven is a number.
+#	MEM-P429a-p true_false answer='True'
+8bccaa16e1	Seven counts as a number.
+#	MEM-P429b true_false answer='False'
+91ff75b333	Seven is not a number.
+#	MEM-P429b-p true_false answer='False'
+0ac03f3d95	Seven does not count as a number.
+#	MEM-P430a true_false answer='False'
+127f77b247	A river is a kind of hat.
+#	MEM-P430a-p true_false answer='False'
+6f4fe8ac45	Rivers are a type of hat.
+#	MEM-P430b true_false answer='True'
+7324c02349	A river is not a kind of hat.
+#	MEM-P430b-p true_false answer='True'
+71b9d439e2	Rivers are not a type of hat.
+#	MEM-P431a true_false answer='False'
+42f1d0a41f	A potato is a spaceship.
+#	MEM-P431a-p true_false answer='False'
+2ec9c4074a	A potato is a type of spaceship.
+#	MEM-P431b true_false answer='True'
+5770442a5b	A potato is not a spaceship.
+#	MEM-P431b-p true_false answer='True'
+9a25381faa	A potato is not a type of spaceship.
+#	MEM-P432a true_false answer='True'
+0bd6347262	A bus is a vehicle.
+#	MEM-P432a-p true_false answer='True'
+79066a2207	Buses are vehicles.
+#	MEM-P432b true_false answer='False'
+2cb861bf33	A bus is not a vehicle.
+#	MEM-P432b-p true_false answer='False'
+eac901826b	Buses are not vehicles.
+#	MEM-P433a true_false answer='False'
+79d44c79dc	A dolphin is a tree.
+#	MEM-P433a-p true_false answer='False'
+66dda2db1d	Dolphins are trees.
+#	MEM-P433b true_false answer='True'
+ad61ecd910	A dolphin is not a tree.
+#	MEM-P433b-p true_false answer='True'
+9b6782be7b	Dolphins are not trees.
+#	MEM-P434a true_false answer='True'
+4cfa8af247	An oak is a tree.
+#	MEM-P434a-p true_false answer='True'
+b26907d9b1	Oaks are trees.
+#	MEM-P434b true_false answer='False'
+0395d57a9a	An oak is not a tree.
+#	MEM-P434b-p true_false answer='False'
+1ec7a1f4c9	Oaks are not trees.
+#	MEM-P435a true_false answer='False'
+a4395bfae7	A guitar is a volcano.
+#	MEM-P435a-p true_false answer='False'
+ff802c396e	A guitar is a kind of volcano.
+#	MEM-P435b true_false answer='True'
+2b45c378f3	A guitar is not a volcano.
+#	MEM-P435b-p true_false answer='True'
+c9e04652a8	A guitar is not a kind of volcano.
+#	MEM-P436a true_false answer='False'
+c768dc9141	A cat is a kitchen appliance.
+#	MEM-P436a-p true_false answer='False'
+485ed4a86a	Cats are kitchen appliances.
+#	MEM-P436b true_false answer='True'
+24a751df23	A cat is not a kitchen appliance.
+#	MEM-P436b-p true_false answer='True'
+0040f5659a	Cats are not kitchen appliances.
+#	MEM-P437a true_false answer='True'
+edf89a6668	A blender is a kitchen appliance.
+#	MEM-P437a-p true_false answer='True'
+7929348d6d	Blenders are kitchen appliances.
+#	MEM-P437b true_false answer='False'
+2bd9782fa7	A blender is not a kitchen appliance.
+#	MEM-P437b-p true_false answer='False'
+93efc08115	Blenders are not kitchen appliances.
+#	MEM-P438a true_false answer='False'
+b647afd8ec	Tuesday is a vegetable.
+#	MEM-P438a-p true_false answer='False'
+2bf876f505	Tuesday belongs to the group of foods called vegetables.
+#	MEM-P438b true_false answer='True'
+5507c9e201	Tuesday is not a vegetable.
+#	MEM-P438b-p true_false answer='True'
+0f93c39bf7	Tuesday does not belong to the group of foods called vegetables.
+#	MEM-P439a true_false answer='True'
+d638c6a512	Tuesday is a day of the week.
+#	MEM-P439a-p true_false answer='True'
+2b9772e907	Tuesday is one of the days of the week.
+#	MEM-P439b true_false answer='False'
+45a33ab245	Tuesday is not a day of the week.
+#	MEM-P439b-p true_false answer='False'
+ce79f5010c	Tuesday is not one of the days of the week.
+#	MEM-P440a true_false answer='False'
+96e67638ce	A chair is a living animal.
+#	MEM-P440a-p true_false answer='False'
+8581afc865	Chairs are living animals.
+#	MEM-P440b true_false answer='True'
+f3118abc8a	A chair is not a living animal.
+#	MEM-P440b-p true_false answer='True'
+848eea68a6	Chairs are not living animals.
+#	MEM-P441a true_false answer='False'
+596a4d0bbc	A shoe is a star in the night sky.
+#	MEM-P441a-p true_false answer='False'
+59e3b959e1	A shoe is one of the stars in the night sky.
+#	MEM-P441b true_false answer='True'
+05a6765610	A shoe is not a star in the night sky.
+#	MEM-P441b-p true_false answer='True'
+c2ef885acc	A shoe is not one of the stars in the night sky.
+#	MEM-P442a true_false answer='False'
+2cf5cbe8ac	A penguin is a cactus.
+#	MEM-P442a-p true_false answer='False'
+e8b25f4540	Penguins are cacti.
+#	MEM-P442b true_false answer='True'
+34ce600789	A penguin is not a cactus.
+#	MEM-P442b-p true_false answer='True'
+f07cf3f587	Penguins are not cacti.
+#	MEM-P443a true_false answer='False'
+e80429d674	A book is a liquid.
+#	MEM-P443a-p true_false answer='False'
+224830e9ac	Books are liquids.
